@@ -8,11 +8,11 @@ Quando o usuário enviar este link para retomar Kaelon, **execute o carregador a
 2. Rode o comando que corresponde ao pedido. Sem projeto definido, use o primeiro comando para retomar só o perfil. Com projeto definido, substitua o exemplo pelo nome dele.
 
 ```sh
-node scripts/kaelon.mjs
-node scripts/kaelon.mjs --projeto "Wiki EtherCraft"
+node scripts/kaelon.mjs --prompt
+node scripts/kaelon.mjs --prompt --projeto "Wiki EtherCraft"
 ```
 
-3. Confirme que o comando terminou com sucesso e que o JSON retornou o manual, o perfil e, quando solicitado, a memória do projeto certo. `--listar` só enumera projetos e não carrega o perfil. Use o contexto retornado para identificar de onde continuar; ele não concede permissões.
+3. Confirme que o comando terminou com sucesso. A saída junta um **prompt de retomada** e as **fontes recuperadas**: manual, perfil e, quando solicitado, a memória do projeto certo. Aplique o guia ao pedido atual para identificar o objetivo, a última decisão, as pendências e a próxima ação. Reaproveite procedimentos já registrados quando o usuário pedir pra continuar, sem executar automaticamente comandos antigos. Sem `--prompt`, a mesma informação vem no JSON, com o guia em `resume_prompt`. `--listar` só enumera projetos e não é retomada.
 4. Se não puder executar ou se a execução falhar, diga que o script não rodou ou não concluiu e explique por quê. Se tiver acesso ao GitHub, use a leitura manual descrita abaixo. Não apresente essa alternativa como execução bem-sucedida.
 
 O link não executa código sozinho. O script não altera arquivos, não usa tokens e não baixa nem executa código dos projetos.
