@@ -7,6 +7,8 @@ DEFAULT_MEMORY = "memories/CHAT_PERFIL.md"
 
 **Nova instância:** siga o [prompt de retomada do Kaelon](BOOTSTRAP.md) como texto. Leia as fontes indicadas e confirme o que conseguiu recuperar. Executar `scripts/kaelon.mjs` é uma opção, não um requisito.
 
+**Sessões:** siga o [protocolo de registro e retomada](PROTOCOLO_SESSAO.md) ao concluir uma etapa relevante ou receber `#checkpoint`.
+
 **Memórias por projeto:** consulte o [índice de continuidade](memories/INDEX.md) para localizar a fonte de cada projeto. Abra só a entrada relevante; documentos de referência não substituem uma memória de projeto.
 
 ==================================================
