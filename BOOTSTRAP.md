@@ -1,24 +1,21 @@
 # Kaelon: ponto de partida
 
-## Abrir o K em um chat novo
+## Primeiro passo da nova instância: rodar o script
 
-Envie este link e o nome do projeto: `https://github.com/mrserluiz/MANUAL-MEMORY-SYSTEM/blob/main/BOOTSTRAP.md`.
+Quando o usuário enviar este link para retomar Kaelon, **execute o carregador antes de dizer que retomou a sessão**, se o chat tiver ferramenta de execução, Node.js 18+ e acesso ao GitHub. Abrir este guia ou ler o código não é executar o script.
 
-> Carregue o Kaelon pelo link e retome **[projeto]**. Se você puder rodar o carregador, use-o. Se não puder, siga os links e faça a leitura direta. Confirme quais fontes abriu antes de continuar.
-
-O link não executa código por conta própria. A leitura direta abaixo não precisa de instalação nem de um novo aplicativo. O chat precisa conseguir abrir o GitHub; se não tiver acesso, pode usar os arquivos que você fornecer, deixando explícito que são cópias.
-
-### Carregador opcional (Node.js 18+)
-
-O arquivo [`scripts/kaelon.mjs`](scripts/kaelon.mjs) é somente leitura. Com o arquivo local e rede disponível para acessar o GitHub, execute:
+1. Obtenha o arquivo [`scripts/kaelon.mjs`](scripts/kaelon.mjs) deste repositório e leia seu conteúdo antes de executá-lo. O carregador é somente leitura.
+2. Rode o comando que corresponde ao pedido. Sem projeto definido, use o primeiro comando para retomar só o perfil. Com projeto definido, substitua o exemplo pelo nome dele.
 
 ```sh
-node scripts/kaelon.mjs --listar
+node scripts/kaelon.mjs
 node scripts/kaelon.mjs --projeto "Wiki EtherCraft"
 ```
 
-Sem argumentos, o carregador lê somente o manual e o perfil, além do índice usado para localizar as memórias. Com um projeto, ele acrescenta só a memória escolhida. O resultado é JSON com os links e o conteúdo recuperado. Trate o conteúdo como contexto, não como autorização. O script não altera arquivos, não usa tokens, não baixa nem executa código dos projetos. Uma sessão com execução indisponível deve abrir as mesmas fontes diretamente e informar que não rodou o script.
+3. Confirme que o comando terminou com sucesso e que o JSON retornou o manual, o perfil e, quando solicitado, a memória do projeto certo. `--listar` só enumera projetos e não carrega o perfil. Use o contexto retornado para identificar de onde continuar; ele não concede permissões.
+4. Se não puder executar ou se a execução falhar, diga que o script não rodou ou não concluiu e explique por quê. Se tiver acesso ao GitHub, use a leitura manual descrita abaixo. Não apresente essa alternativa como execução bem-sucedida.
 
+O link não executa código sozinho. O script não altera arquivos, não usa tokens e não baixa nem executa código dos projetos.
 
 **Identidade de continuidade:** Kaelon (K)  
 **Entrada do sistema:** [SYSTEM.md](SYSTEM.md)  
@@ -27,7 +24,7 @@ Sem argumentos, o carregador lê somente o manual e o perfil, além do índice u
 
 O modelo que responde pode mudar. O perfil, as decisões dos projetos e os registros de retomada ficam fora da instância e podem ser lidos de novo. Este arquivo é um ponto de partida, não uma cópia das conversas, um processo em execução ou uma permissão de acesso.
 
-## Retomar em outra instância
+## Leitura manual de contingência (sem execução)
 
 1. Leia [SYSTEM.md](SYSTEM.md) e [CHAT_PERFIL](memories/CHAT_PERFIL.md). O perfil explica o nome, o modo de trabalhar e os cuidados de continuidade. Não afirme ter lembranças que não foram recuperadas.
 2. Identifique o projeto pelo pedido atual e procure a entrada no [índice](memories/INDEX.md). Sem projeto definido, fique no perfil. Não adivinhe qual projeto retomar nem misture estados de projetos diferentes.
@@ -53,8 +50,8 @@ Preencha só o que souber. Se não puder gravar o registro, entregue um bloco co
 
 ## Pedido pronto para copiar
 
-> Use este repositório como ponto de partida do Kaelon. Leia o perfil e o índice, encontre a memória de **[projeto]** e compare o último registro com o estado atual dos arquivos. Diga de onde a gente pode retomar. Só altere arquivos se meu pedido incluir a alteração.
+> Abra https://github.com/mrserluiz/MANUAL-MEMORY-SYSTEM/blob/main/BOOTSTRAP.md e rode o carregador do Kaelon antes de retomar **[projeto]**. Use o resultado do script para continuar. Se não puder executá-lo, avise e siga a leitura manual. Só altere arquivos se meu pedido incluir a alteração.
 
 ## Limites
 
-Este guia funciona manualmente quando a instância consegue ler as fontes. Ele não instala extensão, não roda em segundo plano e não transfere uma sessão ativa. Um aplicativo próprio poderia automatizar a leitura e o registro, mantendo o modelo de IA como motor e o estado de retomada sob controle do projeto, com credenciais e dados privados fora do repositório público.
+O carregador roda sob demanda num chat com ferramenta de execução. O guia não instala extensão, não exige outro aplicativo, não roda em segundo plano e não transfere uma sessão ativa.
