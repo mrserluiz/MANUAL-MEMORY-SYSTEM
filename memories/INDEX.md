@@ -2,6 +2,8 @@
 
 Este índice reúne **links**, não cópias. O [CHAT_PERFIL](CHAT_PERFIL.md) guarda o perfil de continuidade; decisões, testes e pendências de cada projeto ficam na sua memória própria. Use a coluna **Memória** para retomar o trabalho e a coluna **Referência** para conferir o código ou a documentação.
 
+Para registrar ou retomar uma conversa, use o [protocolo de sessões](../PROTOCOLO_SESSAO.md). Os registros ficam na memória do projeto indicado abaixo.
+
 | Projeto | Memória | Referência |
 | --- | --- | --- |
 | Terra2.0 | [Manual de continuidade no próprio Terra2](https://github.com/mrserluiz/Terra2.0/blob/main/investigacao/MANUAL-MEMORY-SYSTEM/Manual_Memory_System%28Terra2%29.md) | [Repositório](https://github.com/mrserluiz/Terra2.0) |
