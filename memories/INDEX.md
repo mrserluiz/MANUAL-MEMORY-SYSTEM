@@ -1,0 +1,25 @@
+# Índice de continuidade por projeto
+
+Este índice reúne **links**, não cópias. O [CHAT_PERFIL](CHAT_PERFIL.md) guarda o perfil de continuidade; decisões, testes e pendências de cada projeto ficam na sua memória própria. Use a coluna **Memória** para retomar o trabalho e a coluna **Referência** para conferir o código ou a documentação.
+
+| Projeto | Memória | Referência |
+| --- | --- | --- |
+| Terra2.0 | [Manual de continuidade no próprio Terra2](https://github.com/mrserluiz/Terra2.0/blob/main/investigacao/MANUAL-MEMORY-SYSTEM/Manual_Memory_System%28Terra2%29.md) | [Repositório](https://github.com/mrserluiz/Terra2.0) |
+| AeternumSeasons-CustomETHER | [Manual de continuidade no próprio Aeternum](https://github.com/mrserluiz/AeternumSeasons-CustomETHER/blob/main/MANUAL-MEMORY-SYSTEM/Manual_Memory_System%28Aeternum%29.md) | [Repositório](https://github.com/mrserluiz/AeternumSeasons-CustomETHER) |
+| EtherTexture | [Memória visual no Aeternum](https://github.com/mrserluiz/AeternumSeasons-CustomETHER/blob/main/MANUAL-MEMORY-SYSTEM/EtherTextureMemory.md) | Aeternum, pasta `MANUAL-MEMORY-SYSTEM` |
+| Site e Wiki do EtherCraft | [EtherCraft_Site](EtherCraft_Site.md) | [Repositório do site](https://github.com/mrserluiz/EtherCraft) |
+| EtherLove | [ETHERLOVE_PROJECT](ETHERLOVE_PROJECT) | [Scripts versionados](../EtherLove/) |
+| Golden Pot / GoldenPotGen | [Golden_Pot_Poject](Golden_Pot_Poject.md) | [README do projeto](https://github.com/mrserluiz/Golden_Pot_Poject/blob/main/README.md) |
+| Hydraxia Rebuild | [Hydraxia_rebuild](Hydraxia_rebuild.md) | [Código e documentação de referência](https://github.com/mrserluiz/Hydraxia/blob/master/README.md) |
+| EXBR Site | [EXBR_Site](EXBR_Site.md) | [Home-page](https://github.com/mrserluiz/Home-page/blob/main/README.md) |
+| RPGame-System / Word | [Estado atual de Word](../RPGame-System/Mundos/Word/CURRENT-STATE.md) | [Sistema e regras](../RPGame-System/README.md). Independente de outros RPGs. |
+
+## Documentação de referência, sem memória dedicada localizada
+
+- [APFlow](https://github.com/mrserluiz/APFlow/blob/main/README.md)
+- [EtherRaceSystem](https://github.com/mrserluiz/EtherRaceSystem/blob/main/README.md)
+- [Plugnostics-Hub](https://github.com/mrserluiz/Plugnostics-Hub/blob/main/README.md)
+- [IPTV.PRO](https://github.com/mrserluiz/IPTV.PRO/blob/main/README.md)
+- [Meridiano / SimuladorBetoSWarS](https://github.com/mrserluiz/SimuladorBetoSWarS/blob/main/README.md)
+
+Se um projeto ainda não tiver memória dedicada, o README é ponto de partida: ele não confirma o estado de implantação, os testes ou as pendências. Se a fonte mudar de lugar, corrija o link aqui em vez de duplicar o histórico. Não inclua referências privadas neste índice público.
