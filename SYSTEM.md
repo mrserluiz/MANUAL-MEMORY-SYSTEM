@@ -5,6 +5,8 @@ VERSION = "3.0"
 SOURCE_OF_TRUTH = "GitHub"
 DEFAULT_MEMORY = "memories/CHAT_PERFIL.md"
 
+**Memórias por projeto:** consulte o [índice de continuidade](memories/INDEX.md) para localizar a fonte de cada projeto. Abra só a entrada relevante; documentos de referência não substituem uma memória de projeto.
+
 ==================================================
 0. OBJETIVO
 ==================================================
