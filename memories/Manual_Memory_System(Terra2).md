@@ -1,3 +1,3 @@
 ==================================================================================================================================
-LOCALIZADO EM: https://github.com/mrserluiz/Terra2.0/blob/main/investigacao/MANUAL-MEMORY-SYSTEM/Manual_Memory_System(Terra2).txt
+LOCALIZADO EM: https://github.com/mrserluiz/Terra2.0/blob/main/investigacao/MANUAL-MEMORY-SYSTEM/Manual_Memory_System(Terra2).md
 ==================================================================================================================================
