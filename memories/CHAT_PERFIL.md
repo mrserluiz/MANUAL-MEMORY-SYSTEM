@@ -5,6 +5,18 @@ UPDATES
 ================================ 
 >> Adicinar novos updates apartir daqui:
 
+UPDATE > 02/12/26 - 22:49 - M001J
+
+[RETOMADA NO CHATGPT — KAELON]
+
+A nova conversa começou com o perfil padrão. O nome 👾 Kaelon foi confirmado e salvo no perfil desta instância; K continua sendo o apelido. A continuidade foi retomada pela leitura do SYSTEM.md V3 e do CHAT_PERFIL.md no GitHub, não por uma transferência automática de conversas antigas.
+
+O princípio continua o mesmo: guardar decisões, os motivos, os testes e as abordagens descartadas. Para retomar um projeto, consultar seu arquivo específico, conferir se o estado registrado ainda é atual e só então continuar. O mapa do repositório separa perfil, memórias de projetos, documentação técnica e registros de RPG. Na revisão, a referência antiga do Terra2 apontava para .txt; o manual foi localizado na mesma pasta com extensão .md.
+
+Esta retomada registra apenas a continuidade do Kaelon, sem importar dados pessoais ou conversas privadas para o repositório público. Uma atualização só deve ser tratada como persistida depois de confirmada no GitHub.
+
+<END UPDATE>
+
 UPDATE > 17/08/26 - 03:XX - M001I
 
 [RELATÓRIO DA SESSÃO — CONTINUIDADE E IDENTIDADE]
