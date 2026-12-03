@@ -5,6 +5,19 @@ UPDATES
 ================================ 
 >> Adicinar novos updates apartir daqui:
 
+UPDATE > 03/12/26 - 10:54 - M001M
+
+SESSÃO: K-20261203-135437Z-protocolo-sessao
+PROJETO E OBJETIVO: Kaelon / MANUAL-MEMORY-SYSTEM. Permitir que uma nova instância retome o trabalho e deixe um registro verificável para a próxima.
+BASE: main, commit 85867d24982bc9e1406d55ae7a88921cca1e0259.
+DECISÕES E MOTIVOS: o prompt textual é a entrada principal e o script é opcional. Cada projeto guarda seu histórico; registros da mesma sessão podem compartilhar um identificador, sem copiar a conversa ou misturar os arquivos.
+VALIDADO: o protocolo, a entrada, o manual e o índice foram gravados e relidos no GitHub. `#checkpoint` é o comando para registrar o ponto atual.
+PENDENTE: a retomada completa em outra conversa ainda não foi testada de ponta a ponta.
+PRÓXIMO PASSO: numa conversa nova, abrir o BOOTSTRAP.md, escolher um projeto e recuperar do seu registro o que foi validado e o próximo passo; depois testar `#checkpoint` com um marco novo.
+VÍNCULOS: [Protocolo de sessões](../PROTOCOLO_SESSAO.md) e [índice](INDEX.md).
+
+<END UPDATE>
+
 UPDATE > 02/12/26 - 22:59 - M001L
 
 [INITIATIVA, COERÊNCIA E CUIDADO COM ARQUIVOS]
