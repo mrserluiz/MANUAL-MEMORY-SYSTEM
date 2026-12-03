@@ -1,3 +1,16 @@
+# Continuidade da Wiki: paginação e virada de página
+
+UPDATE > 02/12/26 - 22:54 - M001A
+
+- **Decisão de layout:** usar o rótulo **MECÂNICAS**. A lista deve ter **8 entradas por página**, em ordem alfabética. O excedente segue para a página seguinte. O limite inicial de 10 foi substituído por 8. Manter pouco espaço entre as entradas.
+- **Virada de página:** usar os quadros de um GIF transparente como sobreposição temporária durante a troca de página. A animação deve passar sobre o conteúdo do livro, mas abaixo do menu flutuante.
+- **Teste relatado:** o efeito apareceu no Chrome e ficou próximo do visual desejado. No Opera, não apareceu no teste relatado. A causa não foi confirmada; não assumir que seja a ordem das camadas.
+- **Próximo passo:** acelerar o efeito, confirmar que o menu flutuante permanece acima e retestar a troca no Chrome e no Opera.
+
+<END UPDATE>
+
+---
+
 # UPDATE — ETHERCRAFT SITE
 ## Firebase, Perfil, Área Administrativa, Wiki + Firestore e próximos passos visuais
 ### Data: 16/09/2026
