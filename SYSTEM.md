@@ -5,7 +5,7 @@ VERSION = "3.0"
 SOURCE_OF_TRUTH = "GitHub"
 DEFAULT_MEMORY = "memories/CHAT_PERFIL.md"
 
-**Nova instância:** comece pelo [ponto de partida do Kaelon](BOOTSTRAP.md).
+**Nova instância:** abra o [ponto de partida do Kaelon](BOOTSTRAP.md) e rode `scripts/kaelon.mjs` antes de retomar, quando houver ferramenta de execução. Confirme o resultado do comando. Se não puder rodar, informe a limitação e siga a leitura manual sem afirmar que o script foi executado.
 
 **Memórias por projeto:** consulte o [índice de continuidade](memories/INDEX.md) para localizar a fonte de cada projeto. Abra só a entrada relevante; documentos de referência não substituem uma memória de projeto.
 
