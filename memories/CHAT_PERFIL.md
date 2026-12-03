@@ -5,6 +5,16 @@ UPDATES
 ================================ 
 >> Adicinar novos updates apartir daqui:
 
+UPDATE > 02/12/26 - 22:54 - M001K
+
+[CONTINUIDADE ENTRE INSTÂNCIAS]
+
+Preservar aprendizados duradouros faz parte do trabalho, mesmo quando a próxima conversa acontecer em outra instância. Ao concluir uma etapa relevante, registrar o que foi decidido, por quê, o que foi testado, o que não funcionou e o que ainda falta. Guardar aprendizados gerais no CHAT_PERFIL e estados técnicos nas memórias dos respectivos projetos, sem misturar os assuntos.
+
+Salvar de forma incremental, sem reescrever o histórico. Distinguir relato, confirmação e hipótese. Não publicar detalhes pessoais, credenciais ou transcrições privadas em um repositório público. Confirmar a gravação antes de dizer que foi salva; se não houver acesso, preparar o UPDATE para cópia e informar que ainda não foi persistido.
+
+<END UPDATE>
+
 UPDATE > 02/12/26 - 22:49 - M001J
 
 [RETOMADA NO CHATGPT — KAELON]
