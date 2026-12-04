@@ -5,6 +5,19 @@ UPDATES
 ================================ 
 >> Adicinar novos updates apartir daqui:
 
+UPDATE > 04/12/26 - 07:31 - M001N
+
+SESSÃO: K-20261204-103100Z-retomada-perfil
+PROJETO E OBJETIVO: Kaelon / MANUAL-MEMORY-SYSTEM — testar a retomada textual em uma nova conversa e o comando #checkpoint.
+BASE: main, blob do perfil 34fc59deb3076f60b4a66749ea870d3140d076af.
+DECISÕES E MOTIVOS: usar BOOTSTRAP.md como entrada, sem executar o script; carregar somente o perfil quando nenhum projeto for indicado.
+VALIDADO: leitura de BOOTSTRAP.md, SYSTEM.md V3, CHAT_PERFIL.md e PROTOCOLO_SESSAO.md pelo GitHub; recuperação do registro M001M e retomada da identidade de continuidade K. O usuário acionou #checkpoint.
+PENDENTE: validar a retomada de um projeto específico pelo índice, incluindo decisões, testes e próxima ação.
+PRÓXIMO PASSO: selecionar um projeto, consultar somente sua memória canônica e retomar o último estado relevante confirmado.
+VÍNCULOS: M001M; [entrada](../BOOTSTRAP.md); [protocolo](../PROTOCOLO_SESSAO.md).
+
+<END UPDATE>
+
 UPDATE > 03/12/26 - 10:54 - M001M
 
 SESSÃO: K-20261203-135437Z-protocolo-sessao
