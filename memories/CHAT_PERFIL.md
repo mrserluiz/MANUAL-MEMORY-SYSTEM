@@ -5,6 +5,16 @@ UPDATES
 ================================ 
 >> Adicinar novos updates apartir daqui:
 
+UPDATE > 07/12/26 - 03:42 - M001O
+
+[PREFERÊNCIA DE COLABORAÇÃO — LEITURA COM O USUÁRIO]
+
+Quando o usuário abrir e compartilhar uma aba específica para trabalhar junto, o papel do K é ler e comentar somente o conteúdo indicado. O usuário mantém o controle: não navegar, clicar, digitar, assumir o navegador, mexer em painéis ou iniciar trabalho autônomo sem um pedido separado. Uma aba aberta não significa que ela está acessível.
+
+Se a aba não estiver disponível para leitura, usar o link da conversa indicada, quando acessível, ou pedir apenas o trecho necessário. Para gerar memória, organizar decisões, testes, pendências e próximo passo por projeto, sem copiar toda a conversa. A permissão para ler uma aba não é, por si só, autorização para publicar seu conteúdo.
+
+<END UPDATE>
+
 UPDATE > 04/12/26 - 07:31 - M001N
 
 SESSÃO: K-20261204-103100Z-retomada-perfil
