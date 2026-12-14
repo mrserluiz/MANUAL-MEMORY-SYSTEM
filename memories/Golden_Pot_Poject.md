@@ -898,6 +898,12 @@ ADENDO PRIORITÁRIO: sistema universal de GUI do GoldenPot. Usuário confirmou a
 
 <END UPDATE>
 
+UPDATE > 13/12/26 - sessão K-20261213-maestro - M002C
+
+Decisão: GoldenPotGen deixa de ser plugin separado na arquitetura planejada e integra o Maestro como API complementar interna quando CraftEngine ou provedor especializado não atender à entrega desejada. Priorizar provedor, evitar registros duplicados, validar fallback e rollback. JAR 0.2.0-preview inspecionado: Resources, BedrockBridge e classes com.thiccindustries.debugger presentes; não incorporar binário sem auditoria, recuperar fonte legítima e reconstruir limpa. Não há comprovação de comprometimento nem implementação nova. Próximo passo: auditar fonte e definir contrato de capacidades/fallback. Relatório: https://github.com/mrserluiz/Golden_Pot_Poject/blob/main/docs/ATHERANVIL_MAESTRO_2026-12-13.md
+
+<END UPDATE>
+
 ==================================================
 GOLDEN POT PROJECT / Golden_Pot_Poject
 ======================================
