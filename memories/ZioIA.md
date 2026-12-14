@@ -181,3 +181,23 @@ Usuário pediu ampliar situações e perguntas e alimentar este Markdown antes d
 - Resgate: testar parado, parede comum, colisão real, recinto fechado, combate, região protegida, tutorial, montaria, mudança de mundo, desconexão, reinício/cooldown, destino inseguro, Bedrock e tentativas simultâneas. Manter desativado até revisão.
 - Próxima sessão: revisar currículo, aprovar fatos e exemplos, conferir estado do build instalado, executar regressão V5.4 e só então autorizar V5.5. Não houve treinamento de pesos, importação Firebase ou mudança funcional nesta sessão de documentação.
 <END UPDATE>
+
+
+UPDATE > 14/12/26 13:50 BRT - M001E
+SESSÃO: K-20261214-zioia-integracao
+## Direção aprovada: administradora autônoma sob identidade de aventureira
+Separar interface conversacional primária das ferramentas operacionais. A validação de identidade deve ser ferramenta independente, utilizável sem Llama. Java e serviços autorizados validam e executam; modelo interpreta e comunica; Firebase registra; administração supervisiona. Não expor detalhes administrativos reservados ao jogador nem conceder console arbitrário.
+## Natal: primeira prova de integração Site + Minecraft + Zio
+Dois eventos existentes relatados pelo usuário: Amigo Secreto e presentes de Natal encontrados pelo site. Um presente especial concede emblema no perfil e item no jogo. Objetivo: identidade e progresso compartilhados, entrega verificável e consulta pela Zio. Futuramente reutilizar infraestrutura para Passe de Batalha na área do cliente.
+- Amigo Secreto: inscrição, sorteio e consulta privada; preservar segredo e não revelar sorteios de terceiros.
+- Presentes: registrar conquista, emblema e recompensa pendente; entregar item somente à identidade elegível, confirmar entrega e impedir duplicação, inclusive após falhas e reconexões. Proposta: identificador único de recompensa, estados pendente/processando/entregue/revisão, reconciliação de falhas; não presumir atomicidade entre inventário e Firebase.
+- Identidade: usuário aprovou apenas um UUID válido ativo por conta do site de cada vez, somente contas verificadas no servidor; consultar plugin de gerenciamento para contas alternativas. Propostas complementares: unicidade inversa UUID→conta, prova de posse por código temporário, histórico de vínculos e elegibilidade resistente a troca de UUID; verificar Java/Floodgate e política de alternativas antes de implementar. Não confiar em nick ou UUID informado pelo cliente.
+## Ferramentas propostas (nomes provisórios)
+ZioIdentity: validação de conta e vínculo; ZioEvents: eventos e recompensas; ZioRescue: resgate controlado; ZioSupport: denúncias e suporte; ZioKnowledge: conhecimento; ZioNavigation: locais; ZioBattlePass: futuro progresso. Gerenciador comum com permissões por operação, entradas validadas, auditoria e resultados estruturados. Não exige JAR separado para cada módulo. A interface primária recebe somente dados necessários e autorizados.
+## Autonomia proposta
+1 observação; 2 investigação; 3 validação; 4 execução de operações previamente autorizadas (resgate e entrega elegível); 5 aprovação humana para bans permanentes, mudanças econômicas, permissões e demais ações críticas. Nenhuma acusação equivale a prova.
+Novo caso de educação: “Zio, Zezim roubou meu item” → perguntar qual item, onde e quando; coletar evidências, consultar registros autorizados quando disponíveis, não presumir culpa, punir ou devolver itens automaticamente. Não afirmar que abriu chamado sem ferramenta efetiva.
+## Próximos passos
+Inspecionar implementação real dos dois eventos no site, regras Firebase, vinculação atual, plugin de gerenciamento e APIs disponíveis; definir contrato de identidade e recompensa, testar Java/Bedrock, duplicação, contas alternativas, inventário cheio, offline, interrupções e privacidade. Integrar consultas da Zio e só então validar evento ponta a ponta. Passe de Batalha posterior.
+Estado: decisões e propostas documentadas, não implementação. V5.5 permanece aguardando autorização; nenhum código, Firebase ou servidor alterado neste checkpoint. O repositório de memória é público: sem credenciais, identificadores operacionais ou dados pessoais.
+<END UPDATE>
