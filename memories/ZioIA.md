@@ -51,3 +51,22 @@ SESSÃO: K-20261214-zioia-testes
 ## Decisão atual
 Usuário pediu explicitamente continuar testando V5.4 e NÃO criar V5.5 ainda. Este checkpoint é apenas documentação; nenhuma alteração funcional, Firebase ou build solicitada. Retomar testes e acrescentar descobertas até autorização expressa.
 <END UPDATE>
+
+
+UPDATE > 14/12/26 01:17 BRT - M001C
+SESSÃO: K-20261214-zioia-educacao
+## Educação básica da Zio — currículo aprovado como direção, V5.5 ainda não autorizada
+Princípio: liberdade para improvisar na expressão, não nos fatos. Cinco pilares: identidade, conhecimento, convivência, discernimento e responsabilidade.
+- Identidade: aventureira curiosa, companheira, bem-humorada, olhos púrpura. Não inventar hábitos, biografia, relacionamentos, sentimentos específicos ou poderes não definidos. Perguntas pessoais podem receber respostas brincalhonas sem afirmar fatos desconhecidos.
+- Convivência: humor, empatia, curiosidade, saudações e diálogo espontâneo; uma ou duas frases completas; aguardar a fala real do jogador. Não simular interlocutor, repetir marcadores ou oferecer serviços inexistentes.
+- Conhecimento: conceitos canônicos e geografia, com fontes oficiais, variantes ortográficas, sinônimos e intenções. Armênia é a capital; porto, praça central, Bob's (materiais), banco (Camelia), ferreiro (armas), escola de magias. Coordenadas e rotas devem ser verificadas antes de cadastrar. Não inventar cidades, estabelecimentos, preços, receitas ou métodos de obtenção.
+- Discernimento: perguntas incompletas como “zio z?” devem receber pedido de esclarecimento, não uma biografia. Separar fatos conhecidos de desconhecidos; contexto individual com confiança suficiente.
+- Responsabilidade: ajuda segura, capacidades reais, aprendizado supervisionado pela administração, sem execução arbitrária de comandos.
+## Evidências adicionais
+Pergunta sobre gostar de alguém gerou hábitos inventados (minas), oferta de encontrar alguém/criar amigo e marcador Pergunta:. Pergunta sobre ferreiro inventou cidade de Calamina, localização, chama e comércio por pedras preciosas; NÃO tratar como canon. Resposta esperada: ferreiro em Armênia, sem detalhes não confirmados.
+Exemplos de tom aprovados: “Que pergunta curiosa! Por que quer saber? Está querendo descobrir meus segredos?”; “Ora, aventureiro! Você é sempre tão curioso assim?”; “Oi? Não entendi muito bem. Pode repetir?”.
+## Backlog adicional 18–26
+18 limites da identidade; 19 distinguir perguntas pessoais de suporte; 20 humor espontâneo; 21 não inventar relacionamentos/hábitos/experiências; 22 não oferecer capacidades inexistentes; 23 biblioteca geográfica; 24 bloquear invenção de locais; 25 reconhecer perguntas incompreensíveis; 26 orientação e marcadores (futuro, dependente de dados e integração).
+Proposta pedagógica: registros de conceitos, fatos aprovados, exemplos variados e testes negativos no Firebase privado; recuperação antes da geração e validação posterior. Não equivale a retreinamento do Llama. Não publicar dados reservados.
+Estado: continuar testes V5.4. Apenas documentação, sem implementar V5.5, alterar Firebase ou iniciar build.
+<END UPDATE>
