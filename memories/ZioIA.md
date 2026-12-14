@@ -201,3 +201,7 @@ Novo caso de educação: “Zio, Zezim roubou meu item” → perguntar qual ite
 Inspecionar implementação real dos dois eventos no site, regras Firebase, vinculação atual, plugin de gerenciamento e APIs disponíveis; definir contrato de identidade e recompensa, testar Java/Bedrock, duplicação, contas alternativas, inventário cheio, offline, interrupções e privacidade. Integrar consultas da Zio e só então validar evento ponta a ponta. Passe de Batalha posterior.
 Estado: decisões e propostas documentadas, não implementação. V5.5 permanece aguardando autorização; nenhum código, Firebase ou servidor alterado neste checkpoint. O repositório de memória é público: sem credenciais, identificadores operacionais ou dados pessoais.
 <END UPDATE>
+
+UPDATE > 14/12/26 - M001F
+Correção arquitetural aprovada pelo usuário: ZioRescue deixa de ser módulo independente e passa a integrar ZioSupport como operação interna de resgate, preservando todas as validações, permissões, restrições e auditoria. ZioSupport reúne resgate, denúncias, investigação, diagnóstico, suporte e encaminhamento administrativo. Estrutura planejada: ZioIdentity, ZioEvents, ZioSupport, ZioKnowledge, ZioNavigation e ZioBattlePass (futuro). Esta decisão substitui a separação de Rescue proposta em M001E. Nenhuma alteração de código autorizada neste checkpoint.
+<END UPDATE>
