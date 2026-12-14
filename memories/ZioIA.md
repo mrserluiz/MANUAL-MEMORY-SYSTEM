@@ -28,3 +28,26 @@ Inspecionar Engine.java, Narrative.java, PrivateKnowledge.java, Wiki.java, plugi
 ## Limites do registro
 Resumo de continuidade, não transcrição integral. Resultados históricos são relatos de sessão; apenas estrutura e versão do código acima foram verificadas nesta gravação. Credenciais, dados pessoais e detalhes administrativos reservados foram omitidos.
 <END UPDATE>
+
+
+UPDATE > 14/12/26 - M001B
+SESSÃO: K-20261214-zioia-testes
+## V5.4 — implementação e testes
+- Implementados Intent.java, Rescue.java, /zioia como alias administrativo, normalização inicial, chat presencial e resgate conservador desativado por padrão. Build 49206362874 confirmado bem-sucedido após corrigir variável duplicada em Engine.java. Alterações posteriores: indicadores administrativos (28b4d423) e integração NpcPlugin (01b188ab); não confundir o build anterior com validação dessas alterações.
+- NpcPlugin-Paper 3.6.4: UUID interno da NPC não encontrado por /data get entity; integração direta por reflexão à API substituiu busca Bukkit. Teste presencial posterior mostrou resposta efetiva. Raio 5 blocos; revalidação antes da resposta generativa; tags de tutorial/cenas ainda precisam integração. Não publicar UUID operacional.
+- Servidor relatou 49 artigos e 36 perguntas Firebase. Testes aprovados pelo usuário: identidade, abreviações, lore Minecraft como RPG de tabuleiro, cavalo/berrante, conversa cotidiana e chat próximo. Quatro testes complementares (distância, /zio global, permissão admin, tutorial) não confirmados; UI mostrou Falhou nos quatro, requer reteste e diagnóstico.
+- Resgate: 20 s, tentativas em múltiplas direções, colisão corporal, ausência de deslocamento, combate recente 60 s, cooldown 30 min, destino seguro, zona revisada. Desativado até testes controlados. Limitações: recintos sem colisão corporal não detectados; cooldown em memória; WorldGuard e tutorial pendentes; validar Bedrock. Não liberar em produção sem revisão.
+- Indicadores: /zioia carregar valida binário/modelo e habilita inferência sob demanda, não mantém modelo na RAM; /zioia sincronizar acompanha Wiki e Firebase. Alteração enviada, validação específica pendente.
+## Descobertas e backlog V5.5 (não implementar até autorização)
+1. Resposta presencial apareceu antes da mensagem do jogador; provável ordem assíncrona do chat. Atraso natural proposto 1–2 s biblioteca, 1–3 s Wiki; revalidar proximidade e estado antes do envio.
+2. Pergunta “zio cavalos” gerou lore não fundamentada e simulou a próxima fala do jogador (“Sim, quero saber mais sobre eles”). Delimitar turno único, remover marcadores Pergunta/Jogador e impedir diálogo autogerado.
+3. Respostas longas, repetidas ou truncadas: limitar a duas frases curtas completas, revisar saída e usar fallback seguro.
+4. “oq é magya” e “zio magyas” acionaram geração inventada: magia descrita como energia/minério encontrado em minas, usado para armas. Isso NÃO é lore oficial. Reconhecer magya/magyas/majia/magias, cavalos/cavlo e variantes com limiar de confiança.
+5. Biblioteca de conceitos canônicos: magia é arte desenvolvida e estudada pelos grandes magos; escola em Armênia. Associar sinônimos, variantes, intenções, fatos autorizados e restrições. Não inventar feitiços, receitas ou obtenção.
+6. Pipeline proposto: normalizar → contexto individual → consultar Firebase/Wiki → Llama apenas quando necessário → validar saída. Diferenciar definição, construção, uso e pedido de ajuda. Aprendizado supervisionado pela administração, nunca aceitar afirmações de jogadores como fatos automaticamente.
+7. Contexto por jogador para referências como “como chamo o meu?” após falar de cavalos. Respostas oficiais têm prioridade.
+8. Integrar tags do tutorial/cenas, testar permissões e raio, validar resgate, considerar olhar natural para interlocutor sem interromper rotas.
+9. Revisar privacidade: não inserir registros reservados no prompt público; separar fatos aprovados de dados internos. Importador Markdown no site foi implementado anteriormente, mas não validado em produção.
+## Decisão atual
+Usuário pediu explicitamente continuar testando V5.4 e NÃO criar V5.5 ainda. Este checkpoint é apenas documentação; nenhuma alteração funcional, Firebase ou build solicitada. Retomar testes e acrescentar descobertas até autorização expressa.
+<END UPDATE>
