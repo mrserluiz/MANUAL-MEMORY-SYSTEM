@@ -853,6 +853,38 @@ A primeira versão deverá apenas analisar e reportar diferenças, sem modificar
 
 <END UPDATE>
 
+UPDATE > 13/12/26 - sessão K-20261213-maestro - M002A
+
+SESSÃO: K-20261213-maestro
+PROJETO E OBJETIVO: GoldenPot — AtherAnvil (módulo interno) e Maestro de encantamentos CE/SE/vanilla; continuidade EtherCraft Paper 26.3 Java+Bedrock.
+BASE: `mrserluiz/Golden_Pot_Poject`, branch `main`; relatório técnico da sessão em https://github.com/mrserluiz/Golden_Pot_Poject/blob/main/docs/ATHERANVIL_MAESTRO_2026-12-13.md. O repositório registra Rebirth 0.3.0 em planejamento; as builds 0.8.0 a 0.8.5 citadas foram artefatos da conversa e NÃO foram verificadas/versionadas como releases nesse `main`.
+
+DECISÕES E MOTIVOS:
+- GoldenPot é o Maestro, um JAR; AtherAnvil e eventual EnchantRouter são módulos INTERNOS. Não duplicar motores de renderização nem separar o plugin.
+- Estender a bigorna para vanilla, CrazyEnchantments (CE), SuperEnchants (SE) preservando lore, probabilidades, compatibilidade, XP, NBT, Theosis, Java e Bedrock.
+- Encantamentos homônimos NÃO são necessariamente equivalentes: Berserk CE no machado (força/fadiga por chance) difere de Berserk SE no peitoral (força ao receber dano). Lore: civilizações distintas inventaram soluções semelhantes; não apagar históricos nem bloquear apenas por nome.
+- CE conserva nomes/texturas; SE recebeu aprovação para 18 aliases visíveis: Berserk→Bloodrage; Overload→Soulguard; Ninja→Shipudem; Lightweight→Windstep; Enlightened→Wisdom; Freeze→Cryostasis; Fortify→Ironwill; Adrenaline→Desperation; Shockwave→Repulsion; Harvester→Abundance; Venom→Toxic Blade; Blindness→Darkveil; AutoSmelt→Pyroforge; Lightning→Thunderstrike; Decapitation→Headhunter; Confusion→Mindwarp; VeinMiner→Earthpulse; Tiller→Earthshaper. Preservar IDs internos; aliases ainda NÃO aplicados.
+- VeinMiner tem 3 origens informadas: CE, SE Earthpulse e plugin independente. APROVADO: livros preservam identidade e textura, mas AO APLICAR o Maestro roteia o efeito ao motor VeinMiner independente; evitar execução tripla. JAR/API desse terceiro plugin e regras de conversão de níveis ainda faltam.
+- PDNs `CrazyEnchantments(1).pdn` e `SuperEnchants(1).pdn` recebidos (16×16, multicamada); extrair camadas automaticamente, não exigir exportação manual; livros SE sem textura usam genéricos provisórios. Renderização/catálogo de camadas ainda NÃO executados.
+
+VALIDADO / EVIDÊNCIAS:
+- Inspeção estática dos JARs anexados: 105 entradas CE e 130 definições YAML SE por default, 18 nomes homônimos (não equivale a 'todos ativos').
+- Paper registrou resultado válido slot 2 em teste diamante + Sharpness V (custo 5), mas Bedrock mostrava X vermelho; Topaz original operou em combinações pontuais. Problema vanilla Bedrock NÃO comprovadamente resolvido.
+- Série experimental de investigação relatada: GoldenPotScan 0.7.x; GoldenPot 0.8.0 alpha, 0.8.1 ForceOutput (ineficaz), 0.8.2 DeepInspector, 0.8.3 Forensics, 0.8.4 VanillaBridge (ainda falhou no teste), 0.8.5 Stable-RC (arquivo presente, validação integral pendente). GoldenClone não resolveu o caso e foi suspenso. Extensão CraftEngine-Geyser EtherFix-05 removeu erros binários observados e permitiu Topaz + Disarm III, sem corrigir o vanilla em todos os casos.
+- Não houve nesta sessão patch de CE/SE, extração PDN, implementação EnchantRouter, implantação no servidor nem commit de código do AtherAnvil; somente registro documental.
+
+PENDENTE:
+- Identificar e inspecionar o plugin VeinMiner independente; comparar mecânicas e mapear níveis.
+- Depurar transação/resultado da bigorna Bedrock em survival com logs e pacotes, conferir 0.8.5 RC.
+- Validar aliases SE em configs reais, migrar preservando encantamentos aplicados, impedir colisões.
+- Extrair sprites PDN e construir catálogo de livros/placeholder.
+- Conciliar código-fonte da série 0.8.x com branch de documentação/projeto, sem reescrever Rebirth.
+
+PRÓXIMO PASSO: obter JAR/config do VeinMiner independente, analisar mecanismo de integração e, em paralelo, fixar matriz de testes controlados de AtherAnvil Bedrock; usar o relatório técnico do GoldenPot como checklist.
+VÍNCULOS: https://github.com/mrserluiz/Golden_Pot_Poject/blob/main/docs/ATHERANVIL_MAESTRO_2026-12-13.md
+
+<END UPDATE>
+
 ==================================================
 GOLDEN POT PROJECT / Golden_Pot_Poject
 ======================================
