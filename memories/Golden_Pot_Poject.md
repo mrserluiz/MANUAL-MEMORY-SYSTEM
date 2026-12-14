@@ -885,6 +885,19 @@ VÍNCULOS: https://github.com/mrserluiz/Golden_Pot_Poject/blob/main/docs/ATHERAN
 
 <END UPDATE>
 
+UPDATE > 13/12/26 - sessão K-20261213-maestro - M002B
+
+ADENDO PRIORITÁRIO: sistema universal de GUI do GoldenPot. Usuário confirmou a importância de documentar a proposta. Ver seção 7 do relatório técnico: https://github.com/mrserluiz/Golden_Pot_Poject/blob/main/docs/ATHERANVIL_MAESTRO_2026-12-13.md#7-sistema-universal-de-gui--prioridade-de-arquitetura-adendo
+
+- Um módulo interno (nome provisório GuiBridge), sem plugin separado; interfaces Java/Bedrock adaptadas à plataforma, regras e transações autoritativas compartilhadas.
+- AtherAnvil é primeiro caso: aparência vanilla, campo editável de nome, slots funcionais de equipamento/material/resultado, preview, XP, reparo, desgaste, compatibilidade CE/SE/vanilla/Theosis, preservação de componentes e texturas.
+- Segurança: validação no servidor, cobrança/consumo únicos, proteção contra dupe, retorno de entradas não utilizadas em fechamento/desconexão/falha; tratar inventário cheio, toque, arraste e cliques rápidos.
+- Investigar Geyser e fluxo de renomeação, JSON UI Bedrock, BedrockGUI/Cumulus e GeyserExtrasFork; JSON UI não cria lógica transacional e formulários não equivalem automaticamente a slots reais. Não incorporar BetterBedrockMenus sem auditoria.
+- Manter bigorna nativa quando funcional; alternativa por plataforma quando necessária. Infraestrutura universal é frente importante, com possíveis usos futuros em lojas, NPCs, acessórios e inventário expandido.
+- Status: arquitetura proposta, não implementada. Próximo passo: POC controlada de interface/transações em survival Java e Bedrock, comparar opções e validar antes de expandir.
+
+<END UPDATE>
+
 ==================================================
 GOLDEN POT PROJECT / Golden_Pot_Poject
 ======================================
