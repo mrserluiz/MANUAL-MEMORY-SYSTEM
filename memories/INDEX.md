@@ -10,6 +10,7 @@ Para registrar ou retomar uma conversa, use o [protocolo de sessões](../PROTOCO
 | AeternumSeasons-CustomETHER | [Manual de continuidade no próprio Aeternum](https://github.com/mrserluiz/AeternumSeasons-CustomETHER/blob/main/MANUAL-MEMORY-SYSTEM/Manual_Memory_System%28Aeternum%29.md) | [Repositório](https://github.com/mrserluiz/AeternumSeasons-CustomETHER) |
 | EtherTexture | [Memória visual no Aeternum](https://github.com/mrserluiz/AeternumSeasons-CustomETHER/blob/main/MANUAL-MEMORY-SYSTEM/EtherTextureMemory.md) | Aeternum, pasta `MANUAL-MEMORY-SYSTEM` |
 | Site e Wiki do EtherCraft | [EtherCraft_Site](EtherCraft_Site.md) | [Repositório do site](https://github.com/mrserluiz/EtherCraft) |
+| Tutorial da Zio no porto | [Zio_Tutorial](Zio_Tutorial.md) | EtherCraft · Skript e NPC Plugin |
 | EtherLove | [ETHERLOVE_PROJECT](ETHERLOVE_PROJECT) | [Scripts versionados](../EtherLove/) |
 | Golden Pot / GoldenPotGen | [Golden_Pot_Poject](Golden_Pot_Poject.md) | [README do projeto](https://github.com/mrserluiz/Golden_Pot_Poject/blob/main/README.md) |
 | ↳ Golden Pot — Localização de plugins | [EtherCraft_Localizacao](EtherCraft_Localizacao.md) | Submemória; arquivos YAML originais dos plugins |
