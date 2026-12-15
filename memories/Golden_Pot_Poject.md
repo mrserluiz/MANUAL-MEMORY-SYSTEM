@@ -945,3 +945,7 @@ Regra fundamental:
 
 ==================================================
 
+
+## Submemórias
+
+- [EtherCraft — Localização de plugins](EtherCraft_Localizacao.md): submemória vinculada por decisão do usuário em 15/12/2026. Mantém histórico e validação próprios; o vínculo organizacional não implica implementação de tradução no código do Golden Pot.
