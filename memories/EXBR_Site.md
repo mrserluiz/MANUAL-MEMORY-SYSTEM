@@ -2181,3 +2181,28 @@ A participação manual foi preservada como alternativa.
 
 <END UPDATE>
 
+
+---
+
+UPDATE > 15/12/26 - M001B
+
+# CHECKPOINT — Planejamento semanal de operações por facção
+
+## CONFIRMADO PELO USUÁRIO
+- Organizar um ciclo semanal de operações em PlanetSide 2, alternando Vanu Sovereignty (vs) e Terran Republic (tr), com prioridade para New Conglomerate (nc).
+- Sexta, sábado e domingo são exclusivos de NC.
+
+## PROPOSTA A VALIDAR
+- Segunda: VS; terça: TR; quarta: VS/TR rotativo; quinta: preparação NC; sexta: operação NC; sábado: operação principal NC; domingo: encerramento NC.
+- Horários, recorrência permanente, critérios de recompensa e formato de cada evento ainda não aprovados.
+
+## INTEGRAÇÃO FUTURA COM EXBR SITE
+- Usar a área de Operações e o sistema Honu já documentado no checkpoint anterior. Considerar identificação da facção por operação e filtro dos personagens vinculados à facção correta, sem duplicar tempo de participação. São propostas técnicas, não funcionalidades implementadas nesta sessão.
+- O continente permanece variável conforme o jogo. Preservar os critérios de presença e coesão existentes.
+- Referências de conteúdo discutidas: Logistics Specialist para spawn de membros do esquadrão em veículos; Vanguard NC, Nimitz Reactor, Forward Vanguard Shield, Titan AP e Enforcer ML85 como tópicos de guia de equipamento. Mecânicas, valores, slots e meta precisam de validação em fontes atuais antes de publicação; não reproduzir como fatos as afirmações não verificadas da conversa.
+
+## ESTADO E PRÓXIMO PASSO
+- Planejamento apenas; nenhuma mudança no código do site, mapa de arquivos ou Firebase nesta sessão. Referência técnica e mapa permanecem os do histórico anterior, sem nova verificação nesta etapa.
+- Validar a distribuição de segunda a quinta e os horários; depois conferir o editor de operações atual e implementar a agenda por facção se solicitado.
+
+<END UPDATE>
