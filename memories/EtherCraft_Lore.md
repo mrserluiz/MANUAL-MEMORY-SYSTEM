@@ -2,6 +2,16 @@
 
 ## UPDATES
 
+UPDATE > 15/12/26 - horário não aferido - M001B
+
+PROJETO: EtherCraft — Lore & Mitologia.
+DECISÃO: usuário oficializou Odin e Lindisei no panteão e dedicou esta instância à lore.
+VALIDAÇÃO DA GRAFIA: o código do site EtherCraft, branch main, arquivo js/wiki-content.js, usa "Guardiã, Deusa Lindisei" e "Conselho da Deusa Lindisei", associando-a a raças e relacionamentos. O arquivo pages/eventos.html também menciona uma Deusa Lysandra no evento de amor; não presumir que sejam a mesma entidade.
+PENDENTE: domínios divinos definitivos, hierarquia, genealogia e relação com as Valquírias; identidade de Lysandra a esclarecer.
+PRÓXIMO PASSO: construir o panteão com o usuário.
+
+<END UPDATE>
+
 UPDATE > 15/12/26 - 00:53 - M001A
 
 SESSÃO: K-20261215-035300Z-valquirias
@@ -33,6 +43,11 @@ As três administradoras são denominadas Valquírias:
 - **A Valquíria Celeste**
 - **A Valquíria do Conhecimento**
 - **A Valquíria da Bondade**
+
+## Panteão — cânone confirmado
+
+- **Odin** — divindade oficial; atribuições ainda não definidas.
+- **Lindisei** — divindade oficial; grafia confirmada no [site](https://github.com/mrserluiz/EtherCraft/blob/main/js/wiki-content.js), onde aparece como guardiã associada a raças e relacionamentos. Domínio definitivo pendente.
 
 ## Áreas a desenvolver
 
