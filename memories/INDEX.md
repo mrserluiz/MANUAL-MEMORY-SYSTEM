@@ -30,4 +30,6 @@ Para registrar ou retomar uma conversa, use o [protocolo de sessões](../PROTOCO
 | ZioIA / Zio.Bot-DSEth | [ZioIA](ZioIA.md) | [Branch zioia-engine](https://github.com/mrserluiz/Zio.Bot-DSEth/tree/zioia-engine) |
 | neTV (instalação Windows) | [neTV](neTV.md) | [Projeto de terceiros](https://github.com/jvdillon/netv) — instalação sem Docker e diagnóstico de categorias |
 
+| Projeto Kitnets / Bonsai BIM | [Projeto_Kitnets_Bonsai](Projeto_Kitnets_Bonsai.md) | Estudo preliminar de implantação e modelagem IFC |
+
 Se um projeto ainda não tiver memória dedicada, o README é ponto de partida: ele não confirma o estado de implantação, os testes ou as pendências. Se a fonte mudar de lugar, corrija o link aqui em vez de duplicar o histórico. Não inclua referências privadas neste índice público.
