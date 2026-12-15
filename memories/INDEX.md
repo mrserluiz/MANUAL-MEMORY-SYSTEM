@@ -6,6 +6,7 @@ Para registrar ou retomar uma conversa, use o [protocolo de sessões](../PROTOCO
 
 | Projeto | Memória | Referência |
 | --- | --- | --- |
+| O Rato Misterioso (TikTok / radionovelas investigativas) | [O_Rato_Misterioso](O_Rato_Misterioso.md) | Pauta, roteiro, narração, bordão, verificação e produção audiovisual |
 | EtherMagica (bosses e rituais) | [Memória EtherMagica](EtherMagica.md) | [Repositório de código privado](https://github.com/mrserluiz/EtherMagica) — requer acesso autorizado |
 | Diagnóstico Android / adware via ADB | [Android_Adware_ADB](Android_Adware_ADB.md) | Casos Xiaomi, evidências, comandos e pendências |
 | Terra2.0 | [Manual de continuidade no próprio Terra2](https://github.com/mrserluiz/Terra2.0/blob/main/investigacao/MANUAL-MEMORY-SYSTEM/Manual_Memory_System%28Terra2%29.md) | [Repositório](https://github.com/mrserluiz/Terra2.0) |
