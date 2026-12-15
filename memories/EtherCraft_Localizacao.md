@@ -19,4 +19,7 @@ PRÓXIMO PASSO: ler o original integral, traduzir todos os valores humanos e com
 <END UPDATE>
 
 ## Escopo
+
+Submemória do [Golden Pot](Golden_Pot_Poject.md), conforme decisão do usuário em 15/12/2026. O vínculo é organizacional; não confirma integração técnica.
+
 Memória exclusiva de localização de plugins do EtherCraft, independente do site e dos projetos de desenvolvimento. Não registrar credenciais ou configurações privadas.
