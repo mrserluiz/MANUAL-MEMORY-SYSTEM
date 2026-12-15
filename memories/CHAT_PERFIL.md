@@ -5,6 +5,20 @@ UPDATES
 ================================ 
 >> Adicinar novos updates apartir daqui:
 
+UPDATE > 15/12/26 - 00:09 - M001P
+
+SESSÃO: K-20261215-030913Z-retomada-desenvolvimento
+PROJETO E OBJETIVO: Kaelon / MANUAL-MEMORY-SYSTEM. Testar a ativação por link e a criação de checkpoint ao retomar uma conversa de desenvolvimento.
+BASE: main, commit fdda5629fab51b4396b886fad070e6771664ad1c antes deste registro. O perfil canônico estava acessível, mas ainda não registrava as mudanças de retomada desta sessão.
+AUTORIA E ORIGEM: o usuário definiu o cumprimento breve e pediu checagem de memória, atualidade e autoria nos chats de desenvolvimento. Kaelon implementou a documentação; os commits registram o trabalho, sem atribuir autoria com base apenas na conta que publicou.
+DECISÕES E MOTIVOS: link sozinho em chat novo sem projeto carrega só o perfil e responde com um cumprimento. Em chat de desenvolvimento, identificar o projeto no histórico visível, comparar a memória com a versão atual, conferir autoria e preparar o checkpoint das mudanças novas sem duplicar histórico. Gravar só no destino autorizado.
+VALIDADO: README.md, BOOTSTRAP.md e PROTOCOLO_SESSAO.md foram relidos em main. O teste neste chat identificou o projeto, localizou o perfil pelo índice, comparou o histórico disponível com os arquivos publicados e encontrou mudanças ainda não registradas. Nenhum script foi executado.
+PENDENTE: verificar, em um chat novo independente, se o link sozinho produz só o cumprimento.
+PRÓXIMO PASSO: enviar apenas a URL da raiz em um chat novo e conferir a primeira resposta.
+VÍNCULOS: [entrada](../BOOTSTRAP.md), [protocolo](../PROTOCOLO_SESSAO.md), [índice](INDEX.md).
+
+<END UPDATE>
+
 UPDATE > 07/12/26 - 03:42 - M001O
 
 [PREFERÊNCIA DE COLABORAÇÃO — LEITURA COM O USUÁRIO]
