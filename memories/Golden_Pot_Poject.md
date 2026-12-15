@@ -904,6 +904,20 @@ Decisão: GoldenPotGen deixa de ser plugin separado na arquitetura planejada e i
 
 <END UPDATE>
 
+UPDATE > 15/12/26 - M002D
+
+SESSÃO: K-20261215-glacialis
+PROJETO: GoldenPotScan — Entity Model Bridge / Glacialis, Coração do Inverno.
+BASE: sessão de desenvolvimento de outubro de 2026; GoldenPotScan 0.5.0 experimental, BetterModel 3.5.1-SNAPSHOT-526 Paper, AeternumSeasons 4.7, Paper 26.2 à época. Não substituir as versões mais recentes do GoldenPot por essa build antiga.
+DECISÕES: usuário quer substituir exclusivamente a aparência do boss Glacialis do AeternumSeasons, preservando IA, vida, dano, drops e hitbox do Wither original. Withers comuns e outros bosses devem permanecer intactos. Usar GoldenPotScan como ponte visual, API pública do BetterModel como dependência opcional, sem modificar JARs externos. Diagnóstico pertence ao projeto independente Plugnostics-Hub.
+VALIDADO NA SESSÃO: modelo Blockbench Glacialis_original.bbmodel, ID BetterModel glacialis_original. Textura inicialmente roxa/preta; build.zip instalado manualmente no cliente resolveu. /bm spawn glacialis_original mostrou o modelo independente, pequeno mas funcional. Usuário decidiu manter tamanho atual para testes e editar Blockbench depois. Teste /execute as @e[type=minecraft:wither,distance=..30] run say WITHER ENCONTRADO confirmou presença de Wither perto do boss. /bm spawn não vincula modelo ao boss existente.
+IMPLEMENTAÇÃO RELATADA: build experimental GoldenPotScan-0.5.0.jar com EntityModelBridge e regra inicial ZOMBIE + nome Glacialis; compilação relatada, aplicação em servidor não validada. Não presumir que versões posteriores preservam esse módulo: conferir código atual.
+PENDENTE: inspeção anterior do AeternumSeasons-4.7.jar relatou FrostBossManager, chave PDC glacialis_boss, nome §bGlacialis, Coração do Inverno e frost_variant; detalhes não reinspecionados nesta retomada, confirmar namespace, tipo/valor PDC e nome real antes de implementar. Regra proposta: WITHER + nome exato sem formatação + PDC confirmado. Não usar correspondência por tipo isolado. Ocultar visual vanilla apenas após aplicação bem-sucedida; restaurar ao remover modelo; tratar spawn, carregamento, morte e reload. Escala visual 1.0 no teste; não alterar atributo scale/hitbox. Não remover resource pack existente do server.properties (outros assets dependem dele). Compatibilidade Bedrock não validada.
+PRÓXIMO PASSO: recuperar modelo original e código atual do GoldenPot, verificar API BetterModel e identificação real do boss, implementar/portar regra seletiva e testar primeiro mob controlado, depois Glacialis e Wither comum lado a lado. Não invocar boss automaticamente.
+AUTORIA: decisões e testes de jogo do usuário; implementação experimental e investigação relatadas pelo assistente; autoria dos plugins externos permanece com respectivos criadores. Nenhum binário externo alterado nesta retomada.
+
+<END UPDATE>
+
 ==================================================
 GOLDEN POT PROJECT / Golden_Pot_Poject
 ======================================
