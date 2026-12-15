@@ -1,3 +1,32 @@
+# EtherPark — eventos, minigames e continuidade
+
+UPDATE > 15/12/26 - 00:01 - M002A
+
+**SESSÃO:** K-20261215-030107Z-etherpark
+
+**PROJETO E OBJETIVO:** EtherCraft. Planejar eventos integrados entre site, Discord e Minecraft, preservando a memória do reino e limitando a carga do servidor.
+
+**BASE:** mrserluiz/EtherCraft, branch `planejamento/eventos-e-cronicas`, commit `4a36fbc03173f8fd3c128c5ecdb9efdddd8833c7`. Manter os documentos fora do site. A branch é pública no GitHub.
+
+**DECISÕES E MOTIVOS:**
+
+- Anunciar o fim de semana na segunda-feira pelo site e Discord. Sortear microeventos de terça a quinta. Temporadas têm prioridade e podem coexistir com eventos compatíveis.
+- As Crônicas do Reino ligam resultados medievais a missões futuras. O histórico competitivo é separado. EtherPark é a própria Dimensão dos Jogos.
+- Aproveitar o pavilhão existente. De sexta a domingo, abrir apenas a área restrita para um minigame por fim de semana. Manter as demais atrações desligadas até outro evento autorizado. Fora das sessões, fechar o acesso e descarregar a dimensão se possível.
+- Separar pontos de ranking e fichas acumuláveis. Na volta ao mundo medieval, trocar fichas por roupas e outros prêmios na Loja de Fichas.
+
+**VALIDADO:** 15 jogos catalogados no GitHub. O Esconde-esconde tem proposta detalhada e os outros 14 arquivos foram criados vazios para preenchimento futuro. A equipe relatou que o bloco em queda ficou visível no Java e no Bedrock.
+
+**PENDENTE:** minigames e integração com Maestro, ZioBot e ZioAI em planejamento. Falta validar acertos, desempenho e balanceamento. Sabotagem no EtherPark é um nome provisório. Qualquer uso do parque além do pavilhão precisa respeitar a restrição de acesso.
+
+**PRÓXIMO PASSO:** quando autorizado, testar o Esconde-esconde com escala 0,55 e invisibilidade. Alternar Java e Bedrock nos dois papéis e testar golpes no centro e nas bordas do disfarce contra uma parede. Verificar se o procurador recebe penalidade indevida. Comparar Falling Block e Block Display.
+
+**VÍNCULOS:** [Eventos e Crônicas](https://github.com/mrserluiz/EtherCraft/blob/planejamento/eventos-e-cronicas/docs/planejamento/eventos-e-cronicas.md) · [Pasta dos jogos](https://github.com/mrserluiz/EtherCraft/tree/planejamento/eventos-e-cronicas/docs/planejamento/jogos) · [Esconde-esconde](https://github.com/mrserluiz/EtherCraft/blob/planejamento/eventos-e-cronicas/docs/planejamento/jogos/esconde-esconde.md)
+
+<END UPDATE>
+
+---
+
 # Continuidade da Wiki: paginação e virada de página
 
 UPDATE > 02/12/26 - 22:54 - M001A
