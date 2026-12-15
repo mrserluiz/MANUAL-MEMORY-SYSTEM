@@ -1,0 +1,34 @@
+# EtherCraft — Server Reparos 2.0
+
+UPDATE > 15/12/26 - 00:51 - M001A
+SESSÃO: K-20261215-035100Z-server-reparos
+BASE: conversa de manutenção; Paper 1.21.11, build 46 no log. Configurações e logs fornecidos pelo administrador; código dos plugins não inspecionado. Estado de implantação não verificado.
+
+## Chat e identidade
+- Objetivo: entrada [+]nome, saída [-]nome; usar custom-join-message e custom-quit-message no EssentialsX com {USERNAME}. server.properties não oferece essas chaves nativamente.
+- Remover [default] mantendo [Membro] do LuckPerms e cores do NameColor.
+- Formato original: '{DISPLAYNAME}: &f{MESSAGE}', group-formats vazio. Teste com {PREFIX}{DISPLAYNAME} duplicou [Membro]; {USERNAME} eliminou a cor do NameColor segundo o usuário. Preferir testar {DISPLAYNAME} sozinho e investigar add-prefix-suffix/change-displayname do Essentials, sem apagar metadados ou nicknames dos jogadores.
+- NameColor: prefix vazio, nick-prefix vazio, mode auto, armazenamento yml. O til (~) pode vir de nickname-prefix do Essentials (padrão comum), não necessariamente do formato de chat; verificar antes de alterar.
+- /ess reload para recarregar Essentials; evitar /reload global.
+- Floodgate: username-prefix originalmente "."; proposta de valor vazio "" mantendo require-link: false. O usuário deseja remover somente o ponto, sem exigir conta Java. Reiniciar para aplicar. Nome sem ponto apareceu posteriormente no relato; não há confirmação independente do arquivo final. UUID distinto não impede conflitos em plugins baseados em nomes; testar autenticação, inventário e permissões. Linking vincula conta Bedrock a Java; require-link true pode impedir jogadores sem conta Java de entrar. Não ativar como solução cosmética.
+
+## Diagnóstico
+- Watchdog Paper: 10 s sem resposta; thread principal RUNNABLE em AeternumSeasons-2.9.jar, WinterWorldPainter.startupMeltStep linha 304, chamado por run linha 264 via CraftScheduler. Evidência de tarefa de degelo durante stall, não prova de causa raiz ou corrupção. Investigar JAR/config e perfil de desempenho; alterações de blocos Bukkit devem respeitar thread principal, com lotes limitados por tick. Não mover operações de mundo indiscriminadamente para async.
+- Error Event genérico com identificador: origem não confirmada.
+- HUD “No core active” acima da XP: provável ActionBar; plugin emissor não confirmado. Não confundir com BossBar no topo da tela. Investigar CoreStorm e outros plugins por texto literal, sem inventar chaves/comandos.
+
+## Theosis — inventário de recursos a partir do YAML fornecido
+- Mesa avançada: 9 bibliotecas de um tipo (quanta/etherna/arcana) desbloqueiam 40; dois tipos 9+9 desbloqueiam 60; três 9+9+9 desbloqueiam 80. Slots com níveis 5–7, 7–8, 9–10 e custos 40/60/80; tabela de custos níveis 6–10: 12/18/24/30/36. Semântica exata de XP depende do código.
+- Gemas configuradas: ruby +0,5 dano; sapphire +0,05 velocidade de ataque; topaz teleporta drops de abate; emerald amplia sockets. Limite total 5; comentário indica 3 naturais, mas loot de bosses configura 1–5. auto_socket_if_missing false.
+- IDs observados pelo usuário, funções NÃO confirmadas: crimson_steel, sunstone, bloodstone, moonstone, aegis_cistal, obsidian_shard, cut_emerald, peridot, aquamarine, void_cristal, whiter_shard, cut_ruby, cut_sapphire. Preservar grafia relatada; não inferir efeitos pelos nomes nem remover itens sem verificar receitas e código.
+- Bosses ativos: janela 25–45 min, aviso 15 s, distância 32–50 blocos; mundo box excluído. Tipos skeleton, stray, wither skeleton, zombie, pillager, enderman. Escalas HP/dano por raridade de 1/1 até 2,2/2; encantamentos até nível 10; perks até 4 por item mítico. Anúncios chat, bossbar, feixe, glow, nome, som ativos.
+- Elites: janela 45–60 min, chance 75%, até 2 esquadrões na área; bases zombie, pillager, villager; box excluído.
+- Perks parametrizados: max_health, pegasus_mount, war_mount, endurance_mount, crit, dodge, lifesteal, chest_elytra, berserker_haste, nightwatch, lightweight, enemy_sense, lava_walk, auto_feed, flight, aqua_gills, fire_ward, stonebreaker, slayer_arthropod, slayer_illager, slayer_end, thorns_lite, scholar, scavenger, quickdraw, harvester, slayer_undead, ward, parry, ward_aura, bash, reflect, storm_slam, gravity_crush, overheat. Outros IDs em regras de raridade: clarity, torch_placer, flame_touch, swiftstep, stephigh, telekinesis, area_miner, chainsaw, snow_walk. Flight e chest_elytra exigem MYTHIC; area_miner e flame_touch compartilham grupo mining_mode.
+- Loot mundial ativo: Overworld encantamentos 1–6, Nether 4–9, End 7–10; mochilas RARE/EPIC/MYTHIC de 36/45/54 slots, soulbound padrão, autopick desativado. Spawner de loot ativo, barris, distância mínima 128 blocos, chances por chunk 6/6/7%, filtragem modulo 6.
+- Variantes: web_stalker, storm_rider, arcane_arcanist, brute, mariner, warlord, king, mummified, grabber, warpstalker, toxic, blight_knight, frostbound, venomflame, blooddrinker, rampager, ghastmare, gold_chieftain. Algumas chances elevadas (blooddrinker 100%, toxic/venomflame/rampager/ghastmare 50%) sujeitas a condições e limites. Loot de gemas base 1%. Rampager possui break_radius 2; verificar proteção de regiões.
+- World tweaks ativos: crescimento extra de cana, frio, ventisca, calor visual, água congelada, conforto de fogueira, tempestade de areia. Avaliar sobreposição com AeternumSeasons.
+- Estruturas ativas: vilas 12, templos 35, ruínas Nether 35, postos End 8 por mil chunks; limite 900 blocos/tick. Idioma pt_BR.
+- Pontos de auditoria: rarity_rolls global não contém UNCOMMON; duas tabelas de raridade com pesos diferentes; contagens de loot mítico conflitantes (mínimo 2 vs countByRarity 1); retrofill global false mas configuração aninhada no End true, além de retrofit e end.end. Não assumir precedência sem código. Pesos não são necessariamente porcentagens.
+- Próximo passo: obter JAR exato do Theosis e arquivos de idioma/receitas; mapear registro de itens, PDC, encaixes, efeitos, comandos e drops; testar em ambiente isolado antes de alterar economia ou produção.
+
+<END UPDATE>
