@@ -43,3 +43,9 @@ PRÓXIMA AÇÃO CONCRETA: abrir a versão atual dos arquivos em `mrserluiz/Ether
 VÍNCULOS: [código EtherMagica](https://github.com/mrserluiz/EtherMagica); marcador `#BossSystem`, `#BossSpawnSystem`, `#BossDrop`, `#Ritual`, `#RitualEstados`, `#RitualDetecção`, `#RitualVisual`, `#RitualScript`.
 
 <END UPDATE>
+
+UPDATE > 15/12/26 - M002
+
+Nova prioridade: evento-piloto de exploração de masmorra para testar plugins existentes antes de retomar desenvolvimento próprio. Preservar decisões históricas; a próxima ação anterior de corrigir o código fica adiada até avaliação das integrações. Consultar e atualizar a [checklist de masmorra](EtherMagica-Checklist-Masmorra.md) em cada sessão. 0/21 testes confirmados inicialmente. Nome e regras do mundo são propostas, não decisões finais.
+
+<END UPDATE>
