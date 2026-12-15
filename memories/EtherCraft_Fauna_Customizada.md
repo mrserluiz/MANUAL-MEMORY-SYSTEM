@@ -32,3 +32,8 @@ PROPOSTA DE ESTUDO: cavalo vanilla como base de IA e hitbox; BetterModel para re
 PRÓXIMO PASSO: auditar versões reais instaladas (as versões 26.2/26.20 acima são referências históricas), documentação e APIs de BetterModel, CraftEngine e Geyser; prototipar cervo isolado e validar nos dois clientes antes de expandir a fauna.
 VALIDADO: apenas a escolha de ferramentas pelo usuário. Nenhum teste novo realizado.
 <END UPDATE>
+
+## UPDATE > 15/12/2026 — histórico do leão
+
+CONFIRMAÇÃO DO USUÁRIO: o protótipo anterior do leão falhou na abordagem baseada em comandos vanilla. A causa técnica específica não foi recuperada; não atribuir a falha a BetterModel, CraftEngine ou Geyser. Preservar a possibilidade de reutilizar entidades vanilla como base de IA, com nova representação visual. Retomar o leão usando a nova arquitetura BetterModel + CraftEngine, com validação Java/Bedrock. Nenhum novo teste realizado.
+<END UPDATE>
