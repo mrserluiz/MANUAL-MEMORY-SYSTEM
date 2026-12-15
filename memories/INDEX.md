@@ -35,4 +35,6 @@ Para registrar ou retomar uma conversa, use o [protocolo de sessões](../PROTOCO
 
 | EtherCraft — Server Reparos 2.0 | [EtherCraft_Server_Reparos](EtherCraft_Server_Reparos.md) | Manutenção, chat, Floodgate, diagnóstico e Theosis |
 
+| EtherCraft — Lore & Mitologia | [EtherCraft_Lore](EtherCraft_Lore.md) | Cânone, Valquírias, deuses, tradições e história do universo |
+
 Se um projeto ainda não tiver memória dedicada, o README é ponto de partida: ele não confirma o estado de implantação, os testes ou as pendências. Se a fonte mudar de lugar, corrija o link aqui em vez de duplicar o histórico. Não inclua referências privadas neste índice público.
