@@ -33,4 +33,6 @@ Para registrar ou retomar uma conversa, use o [protocolo de sessões](../PROTOCO
 
 | Projeto Kitnets / Bonsai BIM | [Projeto_Kitnets_Bonsai](Projeto_Kitnets_Bonsai.md) | Estudo preliminar de implantação e modelagem IFC |
 
+| EtherCraft — Server Reparos 2.0 | [EtherCraft_Server_Reparos](EtherCraft_Server_Reparos.md) | Manutenção, chat, Floodgate, diagnóstico e Theosis |
+
 Se um projeto ainda não tiver memória dedicada, o README é ponto de partida: ele não confirma o estado de implantação, os testes ou as pendências. Se a fonte mudar de lugar, corrija o link aqui em vez de duplicar o histórico. Não inclua referências privadas neste índice público.
