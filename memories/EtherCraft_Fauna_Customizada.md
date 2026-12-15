@@ -23,3 +23,12 @@ PENDENTE:
 PRÓXIMO PASSO: criar protótipo isolado `ether_deer`, testar no Java e Bedrock, registrar screenshots e logs; definir arquitetura de renderização depois de validar.
 VÍNCULOS: [índice](INDEX.md), [protocolo](../PROTOCOLO_SESSAO.md).
 <END UPDATE>
+
+## UPDATE > 15/12/2026 — revisão de arquitetura
+
+DECISÃO DO USUÁRIO: adotar BetterModel (referido como Bettelmodels) e CraftEngine para o desenvolvimento futuro da fauna customizada. A abordagem anterior está desatualizada e deve ser preservada apenas como histórico, não como arquitetura vigente.
+REQUISITO MANTIDO: paridade Java e Bedrock via Geyser/Floodgate. Não assumir suporte a modelos/animações sem testes.
+PROPOSTA DE ESTUDO: cavalo vanilla como base de IA e hitbox; BetterModel para representação e animações; CraftEngine para recursos personalizados conforme APIs disponíveis; investigar mapeamento e packs Bedrock. A divisão de responsabilidades é proposta, não integração confirmada.
+PRÓXIMO PASSO: auditar versões reais instaladas (as versões 26.2/26.20 acima são referências históricas), documentação e APIs de BetterModel, CraftEngine e Geyser; prototipar cervo isolado e validar nos dois clientes antes de expandir a fauna.
+VALIDADO: apenas a escolha de ferramentas pelo usuário. Nenhum teste novo realizado.
+<END UPDATE>
