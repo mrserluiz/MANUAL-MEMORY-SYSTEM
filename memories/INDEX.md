@@ -6,6 +6,7 @@ Para registrar ou retomar uma conversa, use o [protocolo de sessões](../PROTOCO
 
 | Projeto | Memória | Referência |
 | --- | --- | --- |
+| Diagnóstico Android / adware via ADB | [Android_Adware_ADB](Android_Adware_ADB.md) | Casos Xiaomi, evidências, comandos e pendências |
 | Terra2.0 | [Manual de continuidade no próprio Terra2](https://github.com/mrserluiz/Terra2.0/blob/main/investigacao/MANUAL-MEMORY-SYSTEM/Manual_Memory_System%28Terra2%29.md) | [Repositório](https://github.com/mrserluiz/Terra2.0) |
 | AeternumSeasons-CustomETHER | [Manual de continuidade no próprio Aeternum](https://github.com/mrserluiz/AeternumSeasons-CustomETHER/blob/main/MANUAL-MEMORY-SYSTEM/Manual_Memory_System%28Aeternum%29.md) | [Repositório](https://github.com/mrserluiz/AeternumSeasons-CustomETHER) |
 | EtherTexture | [Memória visual no Aeternum](https://github.com/mrserluiz/AeternumSeasons-CustomETHER/blob/main/MANUAL-MEMORY-SYSTEM/EtherTextureMemory.md) | Aeternum, pasta `MANUAL-MEMORY-SYSTEM` |
