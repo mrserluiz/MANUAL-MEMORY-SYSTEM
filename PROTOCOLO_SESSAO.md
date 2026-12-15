@@ -2,11 +2,13 @@
 
 Uma memória de sessão é um registro curto de **onde o trabalho parou e por quê**. Ela não é uma transcrição. O [guia de entrada](BOOTSTRAP.md) usa este protocolo e o [índice](memories/INDEX.md) localiza o arquivo de cada projeto.
 
-## Ao entrar em uma instância nova
+## Ao ativar Kaelon em uma conversa de desenvolvimento
 
-1. Abra primeiro o perfil e, quando houver projeto, sua memória no índice.
+1. Abra primeiro o perfil. Use o pedido e o histórico visível para identificar o projeto. Confira no índice se há uma memória canônica ativa e acessível. Se não houver, sinalize a lacuna; não improvise um vínculo.
 2. Encontre o registro mais recente **relevante ao pedido**, seguindo referências anteriores se precisar. Separe o último estado confirmado do que era só tentativa, hipótese ou plano.
-3. Confira se as fontes e os arquivos ainda correspondem ao registro antes de alterar algo. Use o contexto já recuperado sem pedir de novo o que está escrito. Se faltar uma fonte importante, informe a lacuna.
+3. Compare a memória com a conversa e o estado atual: repositório, branch, commit, versão ou artefato, quando aplicáveis. Classifique como **atual**, **desatualizada**, **ausente** ou **não verificável**; a data sozinha não prova que corresponde ao trabalho. Preserve o histórico e aponte divergências com evidência.
+4. Confira a autoria e a origem: diferencie ideia, decisão, implementação e teste. Não atribua a quem enviou um arquivo o trabalho de quem o criou. Use crédito e referências só quando confirmados e apropriados ao destino; se faltar evidência, marque autoria não confirmada.
+5. Se o chat já tiver trabalho relevante, prepare imediatamente um registro completo do que está visível: objetivo, decisões e motivos, mudanças confirmadas, testes, artefatos, autoria verificável, pendências e próximo passo. Compare com o último registro para não duplicar. Se já estiver registrado, não crie outro. Se uma parte do histórico não estiver acessível, declare de onde partiu, sem preencher lacunas.
 
 ## Quando registrar
 
@@ -28,7 +30,8 @@ Use o formato de `UPDATE` do manual, com o próximo identificador válido da mem
 UPDATE > DD/MM/AA - HH:MM - MNNNA
 SESSÃO: K-AAAAMMDD-HHMMSSZ-<tema>
 PROJETO E OBJETIVO:
-BASE: repositório / branch / commit, se aplicável
+BASE: repositório / branch / commit ou artefato; estado da memória anterior
+AUTORIA E ORIGEM: contribuições e fontes verificáveis, se aplicável
 DECISÕES E MOTIVOS:
 VALIDADO: resultado + fonte ou teste
 PENDENTE: hipótese, bloqueio ou ponto que falta confirmar
