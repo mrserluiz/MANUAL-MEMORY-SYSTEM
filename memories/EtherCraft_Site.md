@@ -1,3 +1,22 @@
+# Catálogo de recursos e conteúdo individual da Wiki
+
+UPDATE > 15/12/26 - M002C
+
+SESSÃO: K-20261215-catalogo-wiki
+OBJETIVO: documentar recursos de gameplay do EtherCraft, não simplesmente listar plugins.
+BASE: coleção https://modrinth.com/collection/OSzFS5MZ e site https://github.com/mrserluiz/EtherCraft.
+DECISÕES: usuário aprovou oito agrupamentos editoriais: Sistemas/Mecânicas, Criação e Receitas, Criaturas, Bestiário, Exploração e Dimensões, Encantamentos, Comunidade e Economia. Criaturas/Bestiário e Comunidade/Economia podem compartilhar páginas técnicas existentes; conferir esquema antes de publicar. Separar infraestrutura de gameplay. Registrar nome original, nome público, plugin, efeito, uso/obtenção, fonte, estado de confirmação e pendências. Uma linha por conteúdo individual, não por plugin.
+ARTEFATOS ENTREGUES NO CHAT: EtherCraft_Gestao_Recursos_Wiki.xlsx; EtherCraft_Catalogo_Completo_Mecanicas_Wiki.xlsx; EtherCraft_Catalogo_Conteudo_Individual_Wiki.xlsx. A última entrega relatou 49 registros; arquivos não foram reinspecionados nesta retomada e não estão confirmados no GitHub.
+INVENTÁRIO PRELIMINAR: VeinMiner, TreeTimber, Aeternum Seasons, sono, elevadores, reposição, conquistas, raças; Rituals, FoodCreft, CraftEngine, receitas e acessórios; MyPet, Pet Horse, FarmerGolem, MobSteer; MythicMobs, EliteMobs e bosses; BetterStructures, dungeons, Frost/Heat/Aether, Theosis; CrazyEnchantments, SuperEnchants; eventos, Valentines, GSit, passe sazonal; moeda, profissões e recompensas. São candidatos, não comprovação de instalação ou ativação.
+CONTEÚDOS RELATADOS NA PESQUISA ANTERIOR: tomate, cebola, arroz, salada de tomate, sanduíche, café, chás, composto bruto, terra fértil, estações, Frost/Heat. Conferir documentação da versão e configuração antes de publicar receitas ou efeitos exatos. Extrair individualmente encantamentos, alimentos, plantas, criaturas, estruturas e receitas dos JARs/YAMLs efetivos; não inventar listas.
+EVENTOS EM PLANEJAMENTO: dungeon comunitária de fim de semana, Festival das Rosas Encantadas com cooperação, missões em dupla e solo, correio e cerimônia simbólica. Ideias do assistente, não eventos implantados.
+VALIDADO NESTA RETOMADA: data/wiki/mecanicas.json já contém artigos de BreweryX, Theosis e Aeternum; js/wiki-firestore.js lê Firestore e importa JSON somente se a categoria estiver vazia e o visitante for admin. Alterar JSON não garante publicação em coleção existente. Não sobrescrever artigos ou alterar regras de segurança para contornar isso.
+PRÓXIMO PASSO: recuperar planilha e configurações atuais, comparar IDs/títulos com JSON e entradas reais do Firestore, preparar artigos faltantes e publicar pelo CRUD administrativo autorizado. Preservar oito entradas por página em ordem alfabética conforme M001A.
+AUTORIA: requisitos e aprovação do usuário; organização, propostas de eventos e planilhas produzidas pelo assistente. Fontes de terceiros devem receber crédito.
+<END UPDATE>
+
+---
+
 # Identidade visual — publicidade e eventos EtherCraft
 
 UPDATE > 15/12/26 - horário não aferido - M003A
