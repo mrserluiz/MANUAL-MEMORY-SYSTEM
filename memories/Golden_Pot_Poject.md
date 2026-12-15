@@ -918,6 +918,20 @@ AUTORIA: decisões e testes de jogo do usuário; implementação experimental e 
 
 <END UPDATE>
 
+UPDATE > 15/12/26 - 00:56 - M002E
+
+SESSÃO: K-20261215-035600Z-etherbridge-legado
+PROJETO E OBJETIVO: Registrar a proposta histórica EtherBridge e sua relação com o GoldenPot/Maestro, sem criar arquitetura concorrente.
+BASE: conversa EtherCraft/CrazyEnchantments; memória Golden_Pot_Poject.md em main consultada nesta retomada, incluindo M002A–M002D. Referência de código atual do GoldenPot não inspecionada nesta sessão.
+AUTORIA E ORIGEM: usuário escolheu o nome EtherBridge, pediu experiência mais vanilla, aplicação dos livros exclusivamente na bigorna e futuras integrações entre plugins. Assistente propôs uma ponte modular; não há build do EtherBridge confirmada.
+DECISÕES E MOTIVOS: EtherBridge era proposta de plugin central de interoperabilidade. O primeiro módulo, Anvil, deveria reconhecer livros CrazyEnchantments, impedir aplicação por arraste no inventário, aplicar pela bigorna vanilla com renomeação, custo de XP, reparo/durabilidade, limites, compatibilidade e probabilidades, preservando encantamentos e dados de itens. Suporte pretendido a Java e Bedrock/Geyser. RecipeCrafter foi citado como referência de receitas sem suporte a anvil. Posteriormente, decidiu-se conceitualmente não duplicar núcleos: aproveitar requisitos no GoldenPot Maestro/AtherAnvil já registrado em M002A/M002B. Esta conversa NÃO autoriza substituir a implementação atual nem prova que todos os requisitos estejam implementados.
+VALIDADO: usuário confirmou tradução pt_BR do CrazyEnchantments e correção anterior do limite base de encantamentos de 0 para 3. Nesta conversa foram enviados RecipeCrafter.jar e CrazyEnchantments-26.1.2-cbdc13d.jar; análise anterior relatou CEBook, PreBookApplyEvent e BookApplyEvent, mas as assinaturas/semântica não foram reinspecionadas nesta retomada. Nenhuma build EtherBridge foi produzida ou testada; nenhuma bigorna CE Java/Bedrock foi validada nesta conversa.
+PENDENTE: verificar código atual de AtherAnvil e configuração CE; confirmar bloqueio seguro do arraste, aplicação por API, transações de XP/itens e comportamento Geyser; comparar requisitos históricos com testes mais recentes do Maestro. Os JARs antigos podem precisar ser reenviados para inspeção.
+PRÓXIMO PASSO: continuar no GoldenPot existente, comparar esta lista com o relatório ATHERANVIL_MAESTRO_2026-12-13.md e executar matriz de testes Java/Bedrock sem criar EtherBridge independente.
+VÍNCULOS: M002A e M002B; https://github.com/mrserluiz/Golden_Pot_Poject/blob/main/docs/ATHERANVIL_MAESTRO_2026-12-13.md
+
+<END UPDATE>
+
 ==================================================
 GOLDEN POT PROJECT / Golden_Pot_Poject
 ======================================
