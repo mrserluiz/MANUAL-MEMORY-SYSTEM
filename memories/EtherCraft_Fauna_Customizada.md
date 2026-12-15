@@ -37,3 +37,27 @@ VALIDADO: apenas a escolha de ferramentas pelo usuário. Nenhum teste novo reali
 
 CONFIRMAÇÃO DO USUÁRIO: o protótipo anterior do leão falhou na abordagem baseada em comandos vanilla. A causa técnica específica não foi recuperada; não atribuir a falha a BetterModel, CraftEngine ou Geyser. Preservar a possibilidade de reutilizar entidades vanilla como base de IA, com nova representação visual. Retomar o leão usando a nova arquitetura BetterModel + CraftEngine, com validação Java/Bedrock. Nenhum novo teste realizado.
 <END UPDATE>
+
+
+## UPDATE > 15/12/26 - horário não aferido - M001B
+
+SESSÃO: K-20261215-fauna-moa-pig
+PROJETO E OBJETIVO: consolidar descobertas anteriores sobre os primeiros protótipos de fauna customizada, Moa (montaria) e Treasure Pig (futuro companheiro), com paridade Java/Bedrock.
+BASE: conversa de desenvolvimento anterior à ativação de 15/12; Paper 26.3, BetterModel 3.8.0-SNAPSHOT-553, CraftEngine 26.11, Geyser/Floodgate conforme contexto da sessão, não auditados novamente. A memória anterior estava incompleta quanto aos protótipos já testados.
+AUTORIA: usuário confirmou testes em jogo, definiu mecânicas futuras e levantou hipótese de renomeação de ossos. Assistente propôs diagnóstico, testes e correções híbridas. Autoria dos assets não verificada.
+VALIDADO POR RELATO DO USUÁRIO:
+- Moa com galinha como entidade-base: montaria Java funcional; modelo original visível no Bedrock após override native_entity do CraftEngine; textura, proporções, idle e walk corretos. Porquinho permanece visível. Variante experimental moa.free não visível.
+- Bedrock consegue atacar Moa, mas não aparece botão de interação; interação agachado e mirando hitbox falham. Não consegue montar; controles dependentes de montar ainda não isolados. Jogador Java montado aparece deslocado para observador Bedrock. Caixa preta da imagem anterior era bloco de barreira, não hitbox da Moa.
+- Cabeça imóvel e sela invisível no Bedrock; voo/salto e mecanismos de sela e coloração ainda não validados. Sem travamentos/desconexões no teste final relatado.
+DECISÕES E MOTIVOS:
+- CraftEngine é a ponte de modelos Bedrock; preservar Java e conversão automática que funciona. Corrigir manualmente apenas elementos/referências defeituosos, sem reconstruir conteúdo integral nem criar JAR adicional antes de avaliar necessidade.
+- Configuração relatada: custom-entity.integrations.bettermodel em display_entity, com override native_entity para bettermodel:treasure_pig, bettermodel:treasure_pig_walk, bettermodel:moa e bettermodel:moa.free. Workflow ethercraft-bedrock gera craftengine.cedata para extensão CraftEngine do Geyser. GeyserModelEngineExtension desativada no cenário testado.
+- Não alterar pivot p_seat para compensar visual Bedrock antes de identificar causa, pois Java funciona.
+HIPÓTESE DO USUÁRIO: renomeação de ossos funcionais (h_head, p_seat) para identificadores genéricos pode perder associações na conversão/sincronização. Relato de inspeção anterior de native_models.json do porquinho indicava h_head -> b2; não revalidado nesta sessão. Renomeação isoladamente não prova defeito; conferir referências, transformações, visibilidade, eventos e vínculos de passageiros. Desativar pack.use-obfuscation temporariamente é teste proposto, não solução validada.
+ROADMAP DEFINIDO PELO USUÁRIO:
+- Moa: colocar/retirar sela, troca de coloração, sons próprios; spawn natural no Aether e expansão para outros mobs da dimensão somente em fase posterior.
+- Porquinho: futuro companheiro, variantes climáticas quente/temperada/fria como vanilla; interagir com porco segurando Baú do End para transformá-lo em porquinho com baú inspirado em Minecraft Dungeons. Preservar variante é proposta coerente a validar. Inventário, domesticação e seguimento ainda são propostas, não requisitos confirmados.
+- Teste sonoro proposto: silenciar galinha-base via Silent:1b e reproduzir entity.cat.ambient; execução não confirmada.
+PRÓXIMO PASSO: comparar moa.bbmodel, client.mcpack e craftengine.cedata atuais, auditar BetterModel e extensão CraftEngine/Geyser; conferir mapa de ossos e referências de animação, interação e offset de passageiro. Testar alterações isoladas sem prejudicar Java. Depois validar sela e variantes, companheiro e spawn.
+LIMITAÇÕES: anexos anteriores parcialmente expirados; nenhum JAR, pack ou servidor foi reaberto/modificado nesta gravação. Estado atual de implantação não verificado independentemente. EtherMobs é apenas nome sugerido.
+<END UPDATE>
