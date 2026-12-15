@@ -12,3 +12,15 @@ Sessão K-20261215-zio-porto. Checkpoint dos testes relatados em 06/12. O estado
 - Próximo teste: usar dois jogadores em fases diferentes. Conferir o anfitrião público, o balão da guia individual ao mudar de fase e o retorno do indicador quando ela volta a esperar. Verificar no celular se afastar-se e voltar duplica o balão. A confirmação visual no porto não cobre esses casos. O resultado do teste do título por textura também permanece em aberto.
 
 <END UPDATE>
+
+## UPDATE > 15/12/26 - M001B
+
+SESSÃO: K-20261215-npc-guardiao-addon
+PROJETO E OBJETIVO: preservar aprendizados do NpcPlugin para o tutorial e refinamento futuro do addon EtherNPCplus.
+BASE: conversa histórica sobre Paper 26.2 e NpcPlugin de Eisi05; versão exata do JAR e código do addon não inspecionados nesta sessão.
+AUTORIA: usuário definiu guarda fixo no portão, ataque exclusivo a mobs hostis e limite de perseguição; assistente sugeriu configuração de Goals e predicados.
+VALIDADO POR RELATO DO USUÁRIO: o guarda atacou o jogador mesmo após tentativa com `[if entity @s[type=zombie]]`; posteriormente o menu Goals ficou inacessível. Causa não confirmada. Não tratar o predicado como solução validada.
+DECISÕES E REQUISITOS FUTUROS: refinar EtherNPCplus para separar seleção de alvo, combate, patrulha e retorno ao posto. Guarda deve excluir jogadores e criaturas não hostis, respeitar área fixa independente da posição atual e retornar ao posto após combate. Para tutorial, preservar ações de clique, comandos como jogador e fases individuais; evitar que IA de combate interfira nos NPCs de atendimento. Considerar validação de predicados, recuperação de Goals inválidos, diagnóstico e configuração segura por NPC. São requisitos/propostas, não implementação confirmada.
+PENDENTE: verificar código e versão real do NpcPlugin e do addon; identificar semântica do Target Predicate, prioridade de Goals e formato de persistência. Antes de editar dados, fazer backup e parar servidor; preservar skin, posição e demais configurações. Não há confirmação de recuperação do NPC nesta conversa.
+PRÓXIMO PASSO: auditar addon EtherNPCplus e API do NpcPlugin, reproduzir falha em NPC de teste e validar filtro de hostis, limite territorial, retorno ao posto e ausência de regressão no tutorial em Java/Bedrock.
+<END UPDATE>
