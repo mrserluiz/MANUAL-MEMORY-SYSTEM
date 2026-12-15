@@ -2,6 +2,53 @@
 
 ## UPDATES
 
+UPDATE > 15/12/26 - 06:34 (UTC-3, referência da conversa) - M001D
+
+STATUS: PROPOSTA — NÃO CANÔNICO, exceto Odin e Lindisei já oficializados.
+O usuário preferiu as divindades originais e solicitou salvar as sugestões para discussão futura.
+
+### Primordiais
+- Aetherion — criação e existência
+- Nihvar — vazio e inexistência
+- Kaerion — tempo e eternidade
+- Elyndra — vida e origem das almas
+- Mortharis — morte e passagem das almas
+
+### Natureza
+- Nivarya — inverno e gelo (possível vínculo com Frost Realm)
+- Valthor — fogo e calor (possível vínculo com Heat Realm)
+- Aelyria — céus e ventos (possível vínculo com Aether)
+- Thalassyr — oceanos e marés
+- Sylvaris — florestas e natureza
+- Terrakon — terra, montanhas e minérios
+- Solaryon — sol e luz
+- Nymeris — lua e noite
+
+### Civilização
+- Lindisei — amor (já canônico)
+- Odin — sabedoria e conhecimento ancestral (existência canônica; domínio proposto)
+- Draeven — guerra e conquista
+- Valerius — justiça e honra
+- Eldrak — forja e artesanato
+- Mystralis — magia e conhecimento arcano
+- Aurelis — riqueza e prosperidade
+- Velkarys — caos e trapaça
+- Seraphyne — cura e misericórdia
+- Faeloria — festividades, música e alegria
+- Vaelmir — viagens e liberdade
+- Somnarys — sonhos e pesadelos
+
+### Hipóteses narrativas
+- Primordiais anteriores aos mundos; demais deuses surgem com forças naturais, sentimentos e civilizações.
+- Lindisei poderia ter nascido quando duas almas se amaram pela primeira vez.
+- Divindades esquecidas, aprisionadas ou desaparecidas podem ser descobertas por ruínas, livros e rituais.
+- Hierarquia proposta anteriormente: primordiais, deuses maiores, deuses menores, Valquírias e guardiões, mortais. Não aprovada.
+- Divindades com interesses, alianças e rivalidades próprias; influência em templos, artefatos, festividades e mecânicas.
+
+PRÓXIMO PASSO: selecionar divindades e aprovar nomes, domínios e histórias individualmente. Nenhuma proposta acima altera o cânone existente.
+
+<END UPDATE>
+
 UPDATE > 15/12/26 - horário não aferido - M001C
 
 CÂNONE CONFIRMADO PELO USUÁRIO: Lindisei é a Deusa do Amor e é utilizada no evento de Dia dos Namorados do EtherCraft. A grafia oficial é Lindisei. A referência a Lysandra em pages/eventos.html permanece uma divergência de nomenclatura a esclarecer; não oficializar Lysandra como divindade independente nem alterar o site sem solicitação. Culto, símbolos e origem ainda não definidos.
