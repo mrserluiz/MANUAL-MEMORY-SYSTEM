@@ -2038,3 +2038,146 @@ Nenhuma alteração nas regras do Firestore foi necessária. A concessão pelo P
 - Há timeout, tratamento de indisponibilidade, nova tentativa automática e link direto para o painel completo do Honu.
 - A futura apuração de presença em operações, eliminações e capturas de bases exigirá associar cada perfil do site ao ID/nome do personagem no PlanetSide 2 e registrar os eventos por intervalo da operação em um processo confiável no servidor.
 - Nenhuma mudança nas regras do Firestore foi necessária nesta etapa.
+
+---
+
+UPDATE > 15/12/26 - 00:57 - M001A
+
+# CHECKPOINT — Integração Honu, avatares premium e recompensas automáticas
+
+## REFERÊNCIA TÉCNICA
+
+- Repositório de desenvolvimento: `mrserluiz/Home-page`.
+- Branch de referência: `main`.
+- Commit atual confirmado: `ee3a7c10a8b35fd59dac2a4c97b8507cb518b394` — “Adiciona validação automática de operações pelo Honu”.
+- Repositório público oficial: `EXBRClub/Home-page`.
+- A sincronização automática para o repositório oficial continuou bloqueada pela integração do GitHub com erro 403 `Resource not accessible by integration`; a cópia oficial ainda depende de sincronização manual.
+- As alterações de `firestore.rules` precisam ser publicadas manualmente no Firebase `exbr-0709`.
+
+## CONTAS HONU VINCULADAS E TELEMETRIA REAL
+
+Conjunto implementado entre 13 e 14/09/2026, incluindo os commits:
+
+- `a186611fe805` — vínculo Honu administrativo no perfil;
+- `cb312e56628e` — validação do personagem no Honu;
+- `77f1267c0a8f` e `32225c0f39b7` — janela administrativa e múltiplos personagens por perfil;
+- `77d47bf7373`, `c2203057d759` e `0e0eb31f2577` — telemetria e soma das contas vinculadas;
+- `47c88d701887` — “total de inimigos abatidos” movido para abaixo do bloco do avatar.
+
+Estado confirmado:
+
+- Somente administradores veem o botão de gerenciamento das contas Honu.
+- O administrador pode informar um ID numérico ou colar o link do personagem.
+- O personagem é consultado e validado no Honu antes de ser associado.
+- Um perfil pode possuir mais de uma conta/personagem.
+- Eliminações totais, eliminações do dia, mortes e assistências são somadas entre todos os personagens vinculados.
+- Se uma das contas estiver temporariamente indisponível, o perfil mostra resultado parcial das demais.
+- O modelo mantém compatibilidade com o vínculo único antigo por meio dos campos primários legados.
+
+## AVATARES PREMIUM
+
+Conjunto concluído em 16/09/2026; commit final confirmado:
+
+`75a526ff87050ba179b59b3b91144ae4c93e8052` — “Adiciona gestão de avatares premium”.
+
+- A Área administrativa ganhou uma seção exclusiva para avatares premium.
+- Administradores podem criar, editar e excluir itens do catálogo `premiumAvatarCatalog`.
+- A imagem informada é arquivada pelo fluxo existente do Cloudinary.
+- Cada avatar pode ser concedido ou removido individualmente dos membros.
+- O acesso de cada jogador é persistido em `premiumAvatarIds`, no documento privado e no espelho público.
+- O usuário só pode selecionar um avatar premium que tenha sido liberado para a própria conta.
+- Ao revogar ou excluir um avatar em uso, o perfil volta para um avatar oficial permitido.
+- As regras do Firestore protegem o catálogo e impedem que o membro conceda avatares premium a si mesmo.
+
+## COMUNIDADE NO MENU GLOBAL
+
+Commit confirmado:
+
+`46f17853836595ff29e05f82fb3ef3d73e64df7c` — “Exibe Comunidade no menu de todas as páginas”.
+
+O botão `COMUNIDADE` passou a ficar visível no menu superior em Início, Sobre, Operações, Recrutamento, Login, Perfil, Administração e na própria Comunidade, incluindo o menu responsivo.
+
+## SISTEMA DE OPERAÇÕES BASEADO NO HONU
+
+Commit confirmado:
+
+`ee3a7c10a8b35fd59dac2a4c97b8507cb518b394` — “Adiciona validação automática de operações pelo Honu”.
+
+Novo módulo principal:
+
+`js/honu-operations.js`
+
+### Configuração administrativa
+
+- O editor de operações possui data e hora de início e encerramento.
+- A duração máxima aceita é de 24 horas.
+- Cada operação pode ativar ou desativar recompensas automáticas.
+- Critérios configuráveis:
+  - minutos mínimos online;
+  - percentual mínimo de coesão com a EXBR;
+  - quantidade mínima de membros juntos;
+  - medalha existente vinculada à operação.
+- O administrador pode processar ou reprocessar a apuração após o encerramento.
+
+### Apuração
+
+- Todos os personagens Honu vinculados ao perfil são analisados.
+- Sessões simultâneas de personagens do mesmo membro são mescladas; o tempo sobreposto não é contado duas vezes.
+- A apuração consulta sessões e eventos de experiência no intervalo exato da operação.
+- O tempo é dividido em janelas de cinco minutos.
+- O setor ativo é inferido pelo `zoneId` dos eventos próximos.
+- Coesão significa permanecer no mesmo setor que a quantidade mínima configurada de outros integrantes.
+- São agregados: eliminações, assistências, curas, reanimações, reabastecimentos, spawns e experiência.
+
+### Resultado e persistência
+
+Membros elegíveis recebem registros em:
+
+- `users/{uid}/participations/{operationId}`;
+- `operations/{operationId}/participants/{uid}`.
+
+A auditoria administrativa é gravada em:
+
+- `operations/{operationId}/evaluations/{uid}`.
+
+Quando existe medalha vinculada, a concessão usa o identificador determinístico:
+
+`users/{uid}/medals/auto-operation-{operationId}`
+
+Assim, reprocessar a operação atualiza a concessão em vez de criar duplicatas.
+
+O relatório administrativo mostra:
+
+- elegível ou não elegível;
+- minutos online;
+- percentual de coesão;
+- estatísticas agregadas;
+- motivo da reprovação;
+- estado da recompensa.
+
+A participação manual foi preservada como alternativa.
+
+### Validação executada
+
+- Sintaxe JavaScript verificada.
+- Teste de duas contas simultâneas do mesmo usuário confirmou 60 minutos, sem duplicar para 120.
+- Teste com dois membros confirmou o cálculo de coesão.
+- O botão de processamento permanece bloqueado até o encerramento da operação.
+
+## DECISÕES E LIMITES ATUAIS
+
+- A primeira versão é semiautomática: o administrador inicia `Processar Honu` depois do encerramento.
+- Automação completamente sem clique exige um ambiente de servidor, como Firebase Cloud Functions com Cloud Scheduler; o GitHub Pages sozinho não executa tarefas quando ninguém está com o portal aberto.
+- O continente é variável e definido pelo próprio jogo; por isso, o sistema usa os setores efetivamente registrados no período em vez de exigir continente fixo.
+- Presença não é apenas “estar online”: combina tempo no intervalo e proximidade operacional com outros membros.
+
+## PRÓXIMA AÇÃO CONCRETA
+
+1. Publicar a versão atual de `firestore.rules` no Firebase `exbr-0709`.
+2. Sincronizar `mrserluiz/Home-page` com `EXBRClub/Home-page`.
+3. Criar uma operação de teste curta, com medalha vinculada e pelo menos dois perfis com contas Honu.
+4. Encerrar a operação, executar `Processar Honu` e validar participações, avaliações, medalhas e histórico público.
+5. Depois da validação em produção, decidir se a etapa seguinte será Cloud Functions/Cloud Scheduler para processamento totalmente automático.
+
+<END UPDATE>
+
