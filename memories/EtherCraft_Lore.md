@@ -2,6 +2,12 @@
 
 ## UPDATES
 
+UPDATE > 15/12/26 - horário não aferido - M001C
+
+CÂNONE CONFIRMADO PELO USUÁRIO: Lindisei é a Deusa do Amor e é utilizada no evento de Dia dos Namorados do EtherCraft. A grafia oficial é Lindisei. A referência a Lysandra em pages/eventos.html permanece uma divergência de nomenclatura a esclarecer; não oficializar Lysandra como divindade independente nem alterar o site sem solicitação. Culto, símbolos e origem ainda não definidos.
+
+<END UPDATE>
+
 UPDATE > 15/12/26 - horário não aferido - M001B
 
 PROJETO: EtherCraft — Lore & Mitologia.
@@ -47,7 +53,7 @@ As três administradoras são denominadas Valquírias:
 ## Panteão — cânone confirmado
 
 - **Odin** — divindade oficial; atribuições ainda não definidas.
-- **Lindisei** — divindade oficial; grafia confirmada no [site](https://github.com/mrserluiz/EtherCraft/blob/main/js/wiki-content.js), onde aparece como guardiã associada a raças e relacionamentos. Domínio definitivo pendente.
+- **Lindisei — Deusa do Amor.** Associada ao Dia dos Namorados de EtherCraft, conforme confirmação do usuário. O site também a apresenta como guardiã associada a raças e relacionamentos; outros domínios não foram oficializados.
 
 ## Áreas a desenvolver
 
