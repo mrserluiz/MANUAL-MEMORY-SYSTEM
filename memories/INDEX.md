@@ -12,6 +12,7 @@ Para registrar ou retomar uma conversa, use o [protocolo de sessões](../PROTOCO
 | Terra2.0 | [Manual de continuidade no próprio Terra2](https://github.com/mrserluiz/Terra2.0/blob/main/investigacao/MANUAL-MEMORY-SYSTEM/Manual_Memory_System%28Terra2%29.md) | [Repositório](https://github.com/mrserluiz/Terra2.0) |
 | AeternumSeasons-CustomETHER | [Manual de continuidade no próprio Aeternum](https://github.com/mrserluiz/AeternumSeasons-CustomETHER/blob/main/MANUAL-MEMORY-SYSTEM/Manual_Memory_System%28Aeternum%29.md) | [Repositório](https://github.com/mrserluiz/AeternumSeasons-CustomETHER) |
 | EtherTexture | [Memória visual no Aeternum](https://github.com/mrserluiz/AeternumSeasons-CustomETHER/blob/main/MANUAL-MEMORY-SYSTEM/EtherTextureMemory.md) | Aeternum, pasta `MANUAL-MEMORY-SYSTEM` |
+| Servidor Reparos — EtherCraft | [Servidor_Reparos](Servidor_Reparos.md) | Diagnósticos operacionais, WorldEdit/FAWE, VoxelSniper, correções e incidentes do servidor |
 | Site e Wiki do EtherCraft | [EtherCraft_Site](EtherCraft_Site.md) | [Repositório do site](https://github.com/mrserluiz/EtherCraft) |
 | Fauna customizada EtherCraft (Java + Bedrock) | [EtherCraft_Fauna_Customizada](EtherCraft_Fauna_Customizada.md) | Cervo com entidade vanilla; Geyser/Floodgate; proposta ainda não testada |
 | Tutorial da Zio no porto | [Zio_Tutorial](Zio_Tutorial.md) | EtherCraft · Skript e NPC Plugin |
