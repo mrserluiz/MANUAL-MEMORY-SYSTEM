@@ -932,6 +932,26 @@ VÍNCULOS: M002A e M002B; https://github.com/mrserluiz/Golden_Pot_Poject/blob/ma
 
 <END UPDATE>
 
+UPDATE > 15/12/26 - M002F
+
+SESSÃO: K-20261215-ethertexture-goldenpotscan-legado
+CLASSIFICAÇÃO: HISTÓRICO ANTECESSOR — não representa o estado atual nem uma ordem de retomar builds antigas.
+BASE: conversa de novembro de 2026, EtherCraft Paper 26.3, GoldenPotScan 0.5.0, EtherTexture Java 0.1.5 e Bedrock 0.0.9.2 experimental. Em 15/12/26 o usuário confirmou que o padrão atual é superior, com melhor integração entre plugins clientes; prevalecem a arquitetura Maestro e os registros atuais M002A–M002C. Não reintroduzir arquitetura legada nem substituir builds atuais.
+DESCOBERTAS E TESTES:
+- Conflito real de resource packs: após desativar o envio do pacote oficial elMakers Magic via default_resource_pack: "" no config.yml, o usuário confirmou que as texturas das bebidas BreweryX voltaram. Lição: verificar sobreposição de seletores/modelos e distribuição automática antes de atribuir falha ao plugin de CMD.
+- GoldenPotScan antigo tinha item-manager.enabled: false, enchanted-books: true; livro Saque I inicialmente sem CMD. Após investigação, foi relatado CMD 2418 para Saque. A análise anterior relatou que o registro antigo usava CMD por tipo de encantamento (faixa 2400+) enquanto o pack Java usava modelos por encantamento e nível (1–125). Esses detalhes binários não foram reinspecionados nesta retomada. Lição: contrato único entre catálogo, componentes dos itens, seletores Java e mappings Bedrock; distinguir tipo, nível e origem, inclusive CE, sem alterar IDs arbitrariamente.
+- Preservar nomes e descrições Bedrock ao corrigir aparência Java; separar apresentação por plataforma da lógica de identidade e integração. Bebidas funcionais não deveriam ser renumeradas sem evidência.
+- Plantações Aeternum apareciam com texturas originais no Java mesmo com EtherTexture 0.1.5 ativa, confirmado pelo usuário. Comparação anterior relatou assets Aeternum idênticos entre Java 0.1.2 e 0.1.5; não reinspecionada agora. Sobreposição de packs ou caminhos de modelos eram hipóteses, não diagnóstico confirmado.
+- Bedrock: bloco de luz aparecia como arroz; suspeita histórica de conflito de carrier block/mapping. Não confirmado qual registro causava o problema; não aplicar transparência global nem remover mappings de crops às cegas.
+- Bedrock 0.0.9.2 experimental incluiu recursos de bolo e balões comemorativos, sem associação funcional validada a entidades/itens. Centralização de assets e mappings cumulativos era objetivo; não confundir presença de geometria com integração funcional.
+ESTADO HISTÓRICO: nova build de correção do GoldenPotScan 0.5.0 foi solicitada, mas não concluída nem validada nesta conversa. Não tratar essa pendência como tarefa atual. Não houve alteração de código ou binários nesta retomada.
+AUTORIA: observações em jogo, decisão de retirar pack Magic e direção arquitetural atual fornecidas pelo usuário; diagnósticos e propostas técnicas anteriores do assistente, com limites de verificação acima.
+APROVEITAMENTO ATUAL: conservar aprendizados de conflitos, contratos de identidade visual e integração Java/Bedrock como critérios de regressão do Maestro; priorizar provedores especializados e integração atual. Verificar código e testes contemporâneos antes de reutilizar qualquer CMD, mapping ou configuração histórica.
+VÍNCULOS: M001A, M002A–M002C; memória EtherTexture no repositório AeternumSeasons-CustomETHER.
+
+<END UPDATE>
+
+
 ==================================================
 GOLDEN POT PROJECT / Golden_Pot_Poject
 ======================================
