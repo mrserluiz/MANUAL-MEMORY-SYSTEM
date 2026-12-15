@@ -1,3 +1,35 @@
+# Identidade visual — publicidade e eventos EtherCraft
+
+UPDATE > 15/12/26 - horário não aferido - M003A
+
+SESSÃO: K-20261215-publicidade
+OBJETIVO: preservar a direção artística e os materiais promocionais gerados nesta conversa.
+BASE: memória EtherCraft_Site, blob a5e6d671b5d009fab46be8d466f9b8704b432d85; imagens geradas no chat, não publicadas no repositório.
+
+DECISÕES DO USUÁRIO:
+- Estética Minecraft 3D/voxel, medieval, promocional; cartazes como pergaminhos antigos convocando jogadores, com imagens e texto.
+- Instagram e WhatsApp: formato quadrado 1:1, proporções iguais.
+- Sorteio Central: subtítulo “Sorteio da Casa de Leilões Central”. Foram geradas versões verticais e quadrada, seguida de versão com áreas de texto removidas para edição manual sobre o papiro. O título renderizado contém “SORETEIO”, grafia fornecida pelo usuário; confirmar grafia final antes de publicar. Regras de compra de números e prêmio sugeridas na arte não foram confirmadas.
+- Ether Prêmio: logo do passe de batalha (existência relatada pelo usuário), inicialmente com fundo verde; usuário pediu remoção do papiro inferior e depois fundo vermelho para edição de vídeo. Resultado: emblema isolado, dourado, pedra, esmeraldas, texto ETHER PRÊMIO, sem papiro. Fundo vermelho é a última preferência desta logo, não regra universal.
+- Dia dos Namorados: arte quadrada com coração voxel, casal Minecraft, rosas, dourado e tons rosa/vermelho, texto DIA DOS NAMORADOS e ETHERCRAFT. Foi gerado cartaz completo embora pedido fosse logo; versão isolada ainda pendente se necessária. Benefícios escritos na arte não foram confirmados.
+
+PARÂMETROS REUTILIZÁVEIS (recomendações derivadas dos resultados, não requisitos universais):
+- Render voxel 3D, materiais cúbicos, madeira escura, pedra, metal dourado, iluminação cinematográfica quente, lanternas e brasões medievais; adaptar paleta e símbolos ao evento.
+- Hierarquia: marca EtherCraft, título grande legível, subtítulo, ilustração temática, informações confirmadas e chamada para ação. Não inventar datas, regras, prêmios ou canais.
+- Cartaz 1:1 (preferencialmente 1080 × 1080 para publicação), margens seguras e leitura em celular. Para template, deixar áreas de papiro realmente vazias, sem texto ou ícones não solicitados.
+- Logo para vídeo: emblema isolado, sem cenário ou pergaminho salvo pedido, margens amplas, fundo chroma uniforme sem gradiente/sombra externa, cor ausente no emblema (vermelho para Ether Prêmio por conter verde); PNG transparente como alternativa se solicitado.
+- Conferir ortografia e acentos, contraste, recorte e ausência de elementos inventados antes de publicar. Preservar composição ao editar somente região solicitada.
+- Prompt-base: “Arte promocional EtherCraft, Minecraft voxel 3D medieval cinematográfico, [evento], [título exato], [subtítulo exato], [elementos temáticos], [formato], [fundo], [texto confirmado], composição legível e margens seguras.”
+
+VALIDADO: imagens geradas e exibidas no chat; usuário agradeceu a versão do cartaz com áreas vazias. Não houve teste de chroma key nem confirmação de publicação.
+AUTORIA: direção e revisões pelo usuário; imagens e propostas visuais geradas pelo assistente.
+PENDENTE: arquivar PNGs em destino autorizado; confirmar textos e regras antes de publicação.
+PRÓXIMO PASSO: reutilizar parâmetros para novos eventos, distinguindo logo isolada de cartaz promocional.
+
+<END UPDATE>
+
+---
+
 # Integração SiteSic — site ↔ servidor Minecraft
 
 UPDATE > 15/12/26 - 00:13 - M002B
