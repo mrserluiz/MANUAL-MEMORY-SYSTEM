@@ -12,6 +12,7 @@ Para registrar ou retomar uma conversa, use o [protocolo de sessões](../PROTOCO
 | Site e Wiki do EtherCraft | [EtherCraft_Site](EtherCraft_Site.md) | [Repositório do site](https://github.com/mrserluiz/EtherCraft) |
 | EtherLove | [ETHERLOVE_PROJECT](ETHERLOVE_PROJECT) | [Scripts versionados](../EtherLove/) |
 | Golden Pot / GoldenPotGen | [Golden_Pot_Poject](Golden_Pot_Poject.md) | [README do projeto](https://github.com/mrserluiz/Golden_Pot_Poject/blob/main/README.md) |
+| ↳ Golden Pot — Localização de plugins | [EtherCraft_Localizacao](EtherCraft_Localizacao.md) | Submemória; arquivos YAML originais dos plugins |
 | Hydraxia Rebuild | [Hydraxia_rebuild](Hydraxia_rebuild.md) | [Código e documentação de referência](https://github.com/mrserluiz/Hydraxia/blob/master/README.md) |
 | EXBR Site | [EXBR_Site](EXBR_Site.md) | [Home-page](https://github.com/mrserluiz/Home-page/blob/main/README.md) |
 | RPGame-System / Word | [Estado atual de Word](../RPGame-System/Mundos/Word/CURRENT-STATE.md) | [Sistema e regras](../RPGame-System/README.md). Independente de outros RPGs. |
@@ -22,7 +23,4 @@ Para registrar ou retomar uma conversa, use o [protocolo de sessões](../PROTOCO
 | Meridiano / SimuladorBetoSWarS | [Contexto do projeto](https://github.com/mrserluiz/SimuladorBetoSWarS/blob/main/docs/CONTEXTO.md) | [README](https://github.com/mrserluiz/SimuladorBetoSWarS/blob/main/README.md) |
 
 | ZioIA / Zio.Bot-DSEth | [ZioIA](ZioIA.md) | [Branch zioia-engine](https://github.com/mrserluiz/Zio.Bot-DSEth/tree/zioia-engine) |
-
-| EtherCraft — Localização de plugins | [EtherCraft_Localizacao](EtherCraft_Localizacao.md) | Arquivos YAML originais dos plugins |
-
 Se um projeto ainda não tiver memória dedicada, o README é ponto de partida: ele não confirma o estado de implantação, os testes ou as pendências. Se a fonte mudar de lugar, corrija o link aqui em vez de duplicar o histórico. Não inclua referências privadas neste índice público.
