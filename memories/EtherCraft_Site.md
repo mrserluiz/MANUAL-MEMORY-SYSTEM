@@ -1,3 +1,31 @@
+# Integração SiteSic — site ↔ servidor Minecraft
+
+UPDATE > 15/12/26 - 00:13 - M002B
+
+**SESSÃO:** K-20261215-031300Z-sitesic
+
+**OBJETIVO:** preservar o planejamento histórico de um plugin de integração bidirecional entre o site EtherCraft (GitHub Pages) e o servidor Minecraft, eliminando operações manuais de eventos.
+
+**BASE:** memória EtherCraft_Site, blob d5128e37916af71ebc8d5a54dd4c65bc3d2d39cc; SiteSic é nome provisório usado na conversa. Não foi apresentado código ou repositório próprio do plugin.
+
+**DECISÕES DO USUÁRIO:** sistema híbrido: eventos web concedem itens; jogo confirma missões para futura roleta/passe de temporada. Usar Firebase externo como intermediário, reaproveitando a experiência do site. Plugin consulta dados periodicamente (pull), guarda recompensas pendentes localmente e entrega ao jogador online ou ao entrar. Registrar entrega por UUID e identificador do evento para evitar repetição. Usuário propôs YAML local e descrição de itens em YAML remoto; a alternativa de catálogo local de recompensas por ID foi sugerida pelo assistente, mas não foi aprovada como substituição definitiva.
+
+**IDENTIDADE:** usuário apontou que alternar do jogo para o navegador pode desconectar clientes Bedrock. Considerou cadastro no jogo com posterior login no site, ou associação nome/UUID por arquivo; nenhuma solução final escolhida. Nome sozinho não comprova posse da conta. Vinculação deve considerar Java e Floodgate e não exigir presença simultânea no site e jogo.
+
+**ARQUITETURA PROPOSTA:** GitHub Pages ↔ Firebase ↔ plugin. Plugin lê eventos/solicitações autorizadas e publica progresso e confirmações no Firebase; site lê esses resultados sem precisar acessar diretamente o servidor. Cache local e fila persistente para indisponibilidade. Separar permissões de jogadores, administradores e identidade de serviço; não colocar credenciais privilegiadas no frontend ou JAR distribuído. Não aceitar comandos arbitrários remotos. Operações de rede assíncronas; alterações de inventário no contexto apropriado do servidor. IDs estáveis e reconciliação de entregas após falhas; um booleano YAML isolado não garante entrega exatamente uma vez em caso de crash.
+
+**VALIDADO DOCUMENTALMENTE:** memória anterior do site registra Firebase Authentication e Cloud Firestore com perfis usuarios/{uid}, roles e minecraftNick, e sincronização de perfis testada anteriormente pelo usuário. Não houve teste de integração SiteSic nesta conversa; não afirmar que regras atuais ou plugin foram implementados.
+
+**PENDENTE:** confirmar estado atual do site e regras Firestore, definir autenticação do serviço e vínculo UID↔UUID, contrato de dados, periodicidade, fila/persistência, catálogo de recompensas e política de duplicação. Roletas e passe de temporada ficam em aberto por decisão do usuário.
+
+**PRÓXIMO PASSO:** projetar e testar a comunicação mínima bidirecional com Firebase (leitura de uma solicitação de teste e publicação de confirmação), antes de implementar recompensas reais ou cadastro. Não modificar produção sem autorização.
+
+**AUTORIA:** requisitos e escolhas de funcionamento fornecidos pelo usuário; arquitetura e ressalvas técnicas propostas pelo assistente. Nenhum artefato executável produzido.
+
+<END UPDATE>
+
+---
+
 # EtherPark — eventos, minigames e continuidade
 
 UPDATE > 15/12/26 - 00:01 - M002A
