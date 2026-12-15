@@ -1,3 +1,13 @@
+# Handoff — publicação do catálogo na Wiki
+
+UPDATE > 15/12/26 - M002D
+
+Por decisão explícita do usuário, a instância responsável pelo Site EtherCraft deverá retomar o catálogo M002C quando o Work estiver novamente disponível. Consultar os artigos reais do Firestore pelo painel administrativo autorizado, recuperar a planilha individual, validar fontes e configurações, identificar duplicatas e criar/publicar somente artigos faltantes confirmados. Preservar artigos existentes e regras de segurança. Registrar resultados e pendências. Nesta sessão, somente a memória foi atualizada; nenhum artigo foi publicado. Não há execução automática agendada.
+
+<END UPDATE>
+
+---
+
 # Catálogo de recursos e conteúdo individual da Wiki
 
 UPDATE > 15/12/26 - M002C
