@@ -5,6 +5,22 @@ UPDATE > 00/00/00 - 00:00 - M009A
 [conteúdo]
 <END UPDATE>
 =============================
+UPDATE > 15/12/26 - horário não aferido - M009C
+SESSÃO: K-20261215-ETHERLOVE-AUDITORIA-HISTORICA
+PROJETO: EtherLove — aprendizados de auditoria do protótipo modular anterior ao Rebuild.
+BASE: documento Etherlove_Master_Memory_Doc.docx, seção CONTENTS OF MODULES, e discussão de continuidade. Registro retrospectivo; M009A/B e scripts numerados posteriores prevalecem sobre o protótipo.
+DESCOBERTAS:
+- Contratos precisam definir assinaturas e tipos das APIs, propriedade de variáveis e dependências entre módulos; apenas declarar UUID como padrão não impede incompatibilidade entre player e offline player. Normalizar UUID nas fronteiras e conferir todos os chamadores.
+- No protótipo, updateRelationshipStage podia promover automaticamente para NAMORANDO por XP, contornando consentimento. A aceitação de namoro é uma transição explícita; requisitos de XP e regressão seguem a matriz posterior M008A (400 XP para namoro), não os comentários antigos de 500 XP.
+- No protótipo, BJ escrevia diretamente pedidos, usava expire=now sem created, e a limpeza por wildcard não correspondia às chaves pontuadas. Centralizar criação, validação, expiração e limpeza; impedir sobrescrita de pedido pendente e revalidar condições no aceite. Não presumir que esses defeitos persistem no Rebuild.
+- Iterar apenas jogadores online não equivale a percorrer todas as relações persistidas. Cooldown iniciado antes de confirmar ação elegível pode consumir uso sem benefício. Escopo dos comandos atuais deve seguir a versão posterior, não restaurar RP/AB globais do protótipo.
+- Recusa de proposta e recusa de cerimônia não são necessariamente o mesmo evento. No protótipo, fixar CASE 3 com 250 XP contradizia o limiar de 300; a sugestão de trocar por 300 não constitui nova regra aprovada para o Rebuild. Aplicar matriz vigente e confirmar penalidades por evento.
+- Aceitar convite DATE não equivale a concluir encontro ou avaliar seu resultado. Separar fases conforme regras vigentes.
+CONTINUIDADE: usuário solicitou memória manual autocontida, com arquitetura congelada, snapshot, interfaces, decisões descartadas, pendências e próximo passo. Se enviada em partes, identificar versão e parte X/N; responder "Aguardando parte X" até receber todas, sem gerar código a partir de fragmentos. Registrar a cada marco; distinguir proposto, implementado e validado em servidor. Preferir instruções de correção com bloco antigo e substituto exatos.
+VALIDAÇÃO: análise documental do protótipo; nenhuma execução de Skript ou confirmação das correções locais relatadas nesta conversa. Não declarar módulos estáveis sem reload e testes de regressão.
+PRÓXIMO PASSO: em nova tarefa de desenvolvimento, partir dos scripts numerados e dos registros mais recentes, conferir contratos e testes existentes antes de editar. Não retroceder para o antigo NEXT MODULE DATE.
+<END UPDATE>
+
 # ETHERLOVE PROJECT — UPDATE M009B
 
 **Data:** 2026-09-01
