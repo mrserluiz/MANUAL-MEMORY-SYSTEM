@@ -23,4 +23,6 @@ Para registrar ou retomar uma conversa, use o [protocolo de sessões](../PROTOCO
 
 | ZioIA / Zio.Bot-DSEth | [ZioIA](ZioIA.md) | [Branch zioia-engine](https://github.com/mrserluiz/Zio.Bot-DSEth/tree/zioia-engine) |
 
+| EtherCraft — Localização de plugins | [EtherCraft_Localizacao](EtherCraft_Localizacao.md) | Arquivos YAML originais dos plugins |
+
 Se um projeto ainda não tiver memória dedicada, o README é ponto de partida: ele não confirma o estado de implantação, os testes ou as pendências. Se a fonte mudar de lugar, corrija o link aqui em vez de duplicar o histórico. Não inclua referências privadas neste índice público.
