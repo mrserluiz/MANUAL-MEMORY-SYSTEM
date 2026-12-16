@@ -15,6 +15,7 @@ Para registrar ou retomar uma conversa, use o [protocolo de sessões](../PROTOCO
 | Servidor Reparos — EtherCraft | [Servidor_Reparos](Servidor_Reparos.md) | Diagnósticos operacionais, WorldEdit/FAWE, VoxelSniper, correções e incidentes do servidor |
 | Site e Wiki do EtherCraft | [EtherCraft_Site](EtherCraft_Site.md) | [Repositório do site](https://github.com/mrserluiz/EtherCraft) |
 | Fauna customizada EtherCraft (Java + Bedrock) | [EtherCraft_Fauna_Customizada](EtherCraft_Fauna_Customizada.md) | Cervo com entidade vanilla; Geyser/Floodgate; proposta ainda não testada |
+| EtherNPCplus / EtherGuardNorth | [EtherNPCplus](EtherNPCplus.md) | Addon de orientação e pose; guardas e companheiros no Paper |
 | Tutorial da Zio no porto | [Zio_Tutorial](Zio_Tutorial.md) | EtherCraft · Skript e NPC Plugin |
 | EtherLove | [ETHERLOVE_PROJECT](ETHERLOVE_PROJECT) | [Scripts versionados](../EtherLove/) |
 | Golden Pot / GoldenPotGen | [Golden_Pot_Poject](Golden_Pot_Poject.md) | [README do projeto](https://github.com/mrserluiz/Golden_Pot_Poject/blob/main/README.md) |
