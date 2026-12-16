@@ -5,6 +5,21 @@ UPDATES
 ================================ 
 >> Adicinar novos updates apartir daqui:
 
+UPDATE > 16/12/26 - 13:50 (BRT) - M001R
+
+SESSÃO: K-20261216-reddit-divulgacao-plugins
+PROJETO E OBJETIVO: Divulgação comunitária dos plugins open-source no Reddit; apresentação inicial do Terra2.0.
+BASE: conversa de 16/12/2026; GitHub mrserluiz/Terra2.0; subreddit r/MinecraftPlugins.
+AUTORIA E ORIGEM: usuário é responsável pelos plugins e pela publicação; K preparou rascunhos e orientação, sem publicar em nome dele.
+DECISÕES E MOTIVOS: manter o post original de apresentação do Terra2.0 em inglês para a comunidade internacional; versão portuguesa apenas para leitura, sem substituir o original. Solicitar aprovação genérica como desenvolvedor de vários plugins gratuitos/open-source, não restrita ao Terra2.0. Creditar o legado e os autores do Terra original, esclarecer sucessão não oficial, separar recursos atuais dos planejados.
+VALIDADO: captura enviada pelo usuário mostra que r/MinecraftPlugins é comunidade restrita: só aprovados podem postar, embora comentários sejam permitidos; formulário 'Motivo para aprovação' e botão 'Solicitar aprovação' visíveis. Texto de solicitação genérica foi preparado. O usuário informou que agora é aguardar, mas não houve confirmação independente da decisão dos moderadores nem da publicação do post.
+PENDENTE: resposta/aprovação dos moderadores; publicação do texto em inglês e revisão de eventuais comentários; checar FAQ e versão efetivamente disponibilizada antes de anunciar.
+PRÓXIMO PASSO: em 19/12/2026, lembrar o usuário de verificar a resposta do r/MinecraftPlugins. Automação de lembrete único criada, ID 6b22c23d51c08191ba6098ece1ab8318. Se aprovado, publicar a apresentação; se não, avaliar resposta e alternativas.
+VÍNCULOS: https://www.reddit.com/r/MinecraftPlugins/ ; https://github.com/mrserluiz/Terra2.0 ; memories/INDEX.md.
+
+<END UPDATE>
+
+
 UPDATE > 15/12/26 - horário não aferido - M001Q
 
 [IDENTIDADE PORTÁTIL E INDEPENDÊNCIA DE CHAT]
