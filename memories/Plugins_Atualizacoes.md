@@ -4,6 +4,17 @@
 UPDATES
 ================================
 
+UPDATE > 16/12/26 - horário não aferido - M001B
+
+SESSÃO: K-20261216-planejamento-atualizacoes-plugins
+CORREÇÃO CONFIRMADA PELO USUÁRIO: a versão-alvo é 26.4; "23.4" em M001A foi erro de digitação. A dúvida sobre o número está encerrada.
+OBJETIVO: manter os plugins do EtherCraft atualizados, incluindo a próxima rodada para Minecraft Java Edition/Paper 26.4 e a verificação do suporte ao Java/JDK adequado.
+ORIGEM: Sérgio informou que a 26.4 foi lançada recentemente. O lançamento e a disponibilidade de builds Paper não foram verificados independentemente neste registro.
+DECISÃO: usar 26.4 como alvo do levantamento. Manter a distinção entre versão do jogo e runtime Java/JDK; conferir requisitos e compatibilidade oficialmente antes de compilar ou instalar.
+PENDENTE: inventário atual, disponibilidade de builds Paper 26.4, requisitos Java/JDK e compatibilidade dos plugins, Geyser e Floodgate; testes antes de produção.
+PRÓXIMO PASSO: consultar fontes oficiais para montar a matriz de compatibilidade da 26.4 e priorizar as atualizações. Este registro não cria nova automação nem confirma compatibilidade ou atualização do servidor.
+<END UPDATE>
+
 UPDATE > 16/12/26 - horário não aferido - M001A
 
 SESSÃO: K-20261216-planejamento-atualizacoes-plugins
