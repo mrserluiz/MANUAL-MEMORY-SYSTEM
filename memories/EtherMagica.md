@@ -6,6 +6,12 @@ Fonte de verdade: [repositório privado EtherMagica](https://github.com/mrserlui
 UPDATES
 ================================
 
+UPDATE > 17/12/26 - M012-ARQUIVO-VISUAL
+
+A pedido do usuário, as 15 artes conceituais PNG originais foram arquivadas em [assets/ethercraft-lore](../assets/ethercraft-lore/README.md), com índice de panteão, referências aprovadas dos seis semideuses e estudos anteriores separados. Os desenhos de Terratonic Fortissima e Silvanas Aeterna aprovados em M011 prevalecem sobre os estudos anteriores. Sem alterações de cânone, modelos 3D ou código. Os registros anteriores sobre imagens ainda não publicadas descrevem o estado da época.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M011-SEMIDEUSAS
 
 Usuário aprovou as novas bases visuais de Terratonic Fortissima, A Titã das Montanhas, e Silvanas Aeterna, A Guardiã Eterna. Ambas são semideusas. Terratonic mantém identidade mineral, cristais âmbar, forma de guerreira colossal e martelo; Silvanas substitui Silvanus, assume forma quadrúpede cervídea mística, com galhadas, raízes, folhagens, flores e gema verde. Epítetos femininos Fortissima e Aeterna. Grupo passa a quatro semideuses e duas semideusas, mantendo patronos e gemas. Artes conceituais aprovadas, não modelos 3D funcionais; imagens permanecem na conversa e não foram publicadas no GitHub. Nenhuma alteração de código.
