@@ -2,6 +2,12 @@
 
 ## UPDATES
 
+UPDATE > 17/12/26 - M011-SEMIDEUSAS
+
+Usuário aprovou as novas bases visuais de Terratonic Fortissima, A Titã das Montanhas, e Silvanas Aeterna, A Guardiã Eterna. Ambas são semideusas. Terratonic mantém identidade mineral, cristais âmbar, forma de guerreira colossal e martelo; Silvanas substitui Silvanus, assume forma quadrúpede cervídea mística, com galhadas, raízes, folhagens, flores e gema verde. Epítetos femininos Fortissima e Aeterna. Grupo passa a quatro semideuses e duas semideusas, mantendo patronos e gemas. Artes conceituais aprovadas, não modelos 3D funcionais; imagens permanecem na conversa e não foram publicadas no GitHub. Nenhuma alteração de código.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M010-CONCEPT-ART
 
 Usuário aprovou as representações visuais geradas dos seis campeões: Ignus Invictus (guerreiro elemental de fogo, obsidiana e ouro; duas variantes), Terratonic Fortissimus (colosso mineral), Marinus Dominator (leviatã), Fulmaximion Imperator (entidade elétrica flutuante), Ventus Magnus (grifo celestial), Silvanus Aeternus (árvore ancestral). Artes voxel cinematográficas com títulos e brasões, referências para futura modelagem, wiki e divulgação. Aprovação visual não equivale a validação técnica. Imagens permanecem na conversa; arquivos de imagem não publicados no GitHub. Nenhum modelo 3D ou código implementado.
