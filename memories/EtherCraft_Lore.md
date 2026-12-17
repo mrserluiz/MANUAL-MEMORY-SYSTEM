@@ -2,6 +2,12 @@
 
 ## UPDATES
 
+UPDATE > 17/12/26 - M013-PATRONOS-ORIGINARIOS
+
+PROPOSTA (não canônica, pendente de aprovação do usuário): Os Seis Patronos dos Povos Originários, sem novas divindades. Conferidos README.md e src/main/resources/config.yml do EtherRaceSystem 0.2.1: raças iniciais Humano, Elfo, Fada, Anão, Draconato, Tiefling; vampirismo e licantropia são condições adquiridas; magos e bruxas são papéis. Associações propostas: Humanos/Valerius (justiça e honra); Elfos/Sylvaris (florestas e natureza); Fadas/Mystralis (magia e conhecimento arcano); Anões/Eldrak (forja e artesanato); Draconatos/Valthor (fogo e calor); Tieflings/Vaelmir (viagens e liberdade, sem vincular raça a maldade). Padroeiros culturais, não criadores exclusivos nem culto obrigatório. Nenhuma alteração de código, artes oficiais ou cânone.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M012-ARQUIVO-VISUAL
 
 A pedido do usuário, as 15 artes conceituais PNG originais foram arquivadas em [assets/ethercraft-lore](../assets/ethercraft-lore/README.md), com índice de panteão, referências aprovadas dos seis semideuses e estudos anteriores separados. Os desenhos de Terratonic Fortissima e Silvanas Aeterna aprovados em M011 prevalecem sobre os estudos anteriores. Sem alterações de cânone, modelos 3D ou código. Os registros anteriores sobre imagens ainda não publicadas descrevem o estado da época.
