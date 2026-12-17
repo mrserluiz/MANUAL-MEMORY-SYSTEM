@@ -2,6 +2,12 @@
 
 ## UPDATES
 
+UPDATE > 17/12/26 - M014-MYSTRALIS
+
+CORREÇÃO DO USUÁRIO: Mystralis não pode ser a patrona das Fadas, pois já representa a magia geral. Como a Gema da Sabedoria Arcana é criada pelos magos mortais, não introduzir imediatamente sua associação ritual na lore racial; preservar o desenvolvimento gradual. A associação Fadas/Mystralis de M013 está rejeitada. Sugestão do assistente, pendente de aprovação: Faeloria (festividades, música e alegria) como patrona cultural das Fadas, sem criar nova divindade. Nenhuma alteração de código ou oficialização de Faeloria.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M013-PATRONOS-ORIGINARIOS
 
 PROPOSTA (não canônica, pendente de aprovação do usuário): Os Seis Patronos dos Povos Originários, sem novas divindades. Conferidos README.md e src/main/resources/config.yml do EtherRaceSystem 0.2.1: raças iniciais Humano, Elfo, Fada, Anão, Draconato, Tiefling; vampirismo e licantropia são condições adquiridas; magos e bruxas são papéis. Associações propostas: Humanos/Valerius (justiça e honra); Elfos/Sylvaris (florestas e natureza); Fadas/Mystralis (magia e conhecimento arcano); Anões/Eldrak (forja e artesanato); Draconatos/Valthor (fogo e calor); Tieflings/Vaelmir (viagens e liberdade, sem vincular raça a maldade). Padroeiros culturais, não criadores exclusivos nem culto obrigatório. Nenhuma alteração de código, artes oficiais ou cânone.
