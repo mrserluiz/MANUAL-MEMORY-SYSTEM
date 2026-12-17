@@ -6,6 +6,12 @@ Fonte de verdade: [repositório privado EtherMagica](https://github.com/mrserlui
 UPDATES
 ================================
 
+UPDATE > 17/12/26 - M008-ACESSOS
+
+Sugestão do usuário para microdungeons sandbox: deslocar entradas ou utilizar quatro acessos externos e apenas um ou dois internos, com paredes espessas para tornar escavação menos conveniente sem proibi-la. Propostas do assistente: galeria perimetral, acessos desencontrados, variantes modulares; templo 35x35, arena 15x15, paredes externas 2–3, internas 4–5, galerias 3–4, altura interna 10–15 e teto 4–6 blocos. Dimensões conceituais, sujeitas a ajuste de encaixe e testes; nenhuma construção ou alteração de código realizada.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M007-SANDBOX
 
 Diretriz do usuário: preservar liberdade sandbox do Minecraft, incluindo quebra de blocos e exploração por qualquer lado; expandir liberdade com soluções inteligentes em vez de impor percurso linear. Templos podem ter quatro entradas, coberturas espessas/elevadas que tornam escavar menos conveniente. Propostas do assistente: arquitetura como incentivo, fundações profundas, acessos multidirecionais, detecção de jogadores na arena independente da entrada, recuperação de boss fora do santuário; considerar escavação, construção, baldes e élitros. Não adotar blocos inquebráveis, modo aventura ou paredes invisíveis como padrão. Distinguir criatividade de falhas técnicas. Arquiteturas específicas e mecanismos de recuperação ainda propostas não testadas; nenhuma alteração de código.
