@@ -2,6 +2,12 @@
 
 ## UPDATES
 
+UPDATE > 17/12/26 - M019-LINDISEI-FAELORIA-NIHVAR
+
+DEFINIÇÃO DO USUÁRIO: Lindisei também ama o Vazio (interpretado como Nihvar, Deus do Vazio), embora esse amor lhe cause muito sofrimento. Busca abrigo no domínio das Fadas, junto de Faeloria, para beber e se refugiar. Lindisei e Faeloria são grandes amigas, quase irmãs, pela afinidade entre amor, alegria e festividades. Não assumir parentesco literal, reciprocidade de Nihvar, motivo exato do sofrimento ou exclusividade romântica; outros detalhes permanecem em aberto. Nenhuma alteração de código.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M018-LINDISEI-CORACAO
 
 DEFINIÇÃO DO USUÁRIO: Lindisei ama muitos; sua fraqueza como Deusa do Amor é amar demais e não saber a quem deve seu coração. Tem afetos especiais, entre eles Valerius, conforme M017. Não reduzir sua natureza a um amor único, nem pressupor reciprocidade, exclusividade ou relacionamento. Nenhum outro interesse amoroso nomeado. Nenhuma alteração de código.
