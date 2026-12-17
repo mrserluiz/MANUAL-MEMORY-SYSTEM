@@ -2,6 +2,12 @@
 
 ## UPDATES
 
+UPDATE > 17/12/26 - M023-FAELORIA-ORIGEM-DA-ALEGRIA
+
+DEFINIÇÃO DO USUÁRIO: Faeloria é a Deusa da Alegria porque buscava oferecer a Odin alegria e felicidade longe das batalhas que ele precisou enfrentar. Sua aversão às batalhas deriva dessa origem e do vínculo com seu pai afetivo. Relacionar esta definição ao sacrifício de Odin em M022 e às festividades de M021; não presumir que a aversão signifique incapacidade de lutar, trauma específico ou pacifismo absoluto. Nenhuma alteração de código.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M022-PEQUENA-LUZ-DA-GUERRA
 
 ORIGEM NARRATIVA DO USUÁRIO: Odin já existia quando Faeloria surgiu. Aetherion estava em crise e debilitado após receber um golpe e sofrer roubo de parte de seu poder. Em consequência, alguns seres foram gerados em locais errados ou caíram de sua mão para o mundo. Os Seres do Fracasso são criaturas feitas sem ordens do Deus Criador, por manipulação da criação visando repovoá-la à força. Odin, aos 220 anos, estava em guerra contra eles quando encontrou Faeloria, recém-criada, como uma luz verde minúscula no campo de batalha. Protegeu-a envolvendo-a com seu próprio corpo como escudo; sofreu várias perfurações, mas continuou acalmando-a com uma música calma e serena. Uma Lâmina da Destruição atravessou seu olho, e Odin mesmo assim não saiu do lugar. Perdeu o olho naquele dia e ganhou uma filha que jamais o abandonaria. Confirma relação afetiva de pai e filha entre Odin e Faeloria, sem declarar parentesco biológico. Título literário sugerido pelo assistente: "A Pequena Luz da Guerra". Não definir autores do golpe/roubo, arma específica, cronologia absoluta, identidade dos manipuladores, origem de todos os seres deslocados ou melodia sem decisão do usuário. Nenhuma alteração de código.
