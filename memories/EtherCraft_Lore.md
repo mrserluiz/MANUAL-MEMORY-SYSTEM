@@ -2,6 +2,12 @@
 
 ## UPDATES
 
+UPDATE > 17/12/26 - M025-ODIN-MEDO-DO-PASSADO
+
+DEFINIÇÃO DO USUÁRIO: Faeloria deseja paz, alegria e festas; Odin busca proteger militarmente essas mesmas coisas por medo do retorno das guerras do passado. As Valquírias representam essa diferença de perspectivas. Quando alguém menciona os Seres do Fracasso diante de Odin, ele inicialmente disfarça sua preocupação com risadas e finge indiferença, tratando-os como histórias antigas, lendas que não voltarão. Depois, procura a pessoa em particular, sério, sem testemunhas, e pergunta: "Como obteve esta informação?". Comportamento narrativo confirmado; não presumir que ele sabe de um retorno iminente, que haja uma missão implementada ou que seu medo seja covardia. Nenhuma alteração de código.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M024-VALQUIRIAS-FAELORIA
 
 DEFINIÇÃO DO USUÁRIO: as Valquírias de Odin são representações de sua filha Faeloria, mesmo que ela não goste muito da ideia ou nem repare nisso. Relacionar ao vínculo de pai e filha M022 e à origem das Valquírias M001A; não presumir que os três títulos administrativos sejam literalmente aspectos de Faeloria, que as Valquírias sejam suas filhas ou que façam parte de seu culto. Motivação específica, aparência, função e grau de consciência de Faeloria permanecem em aberto. Nenhuma alteração de código.
