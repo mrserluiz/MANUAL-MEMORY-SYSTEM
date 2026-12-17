@@ -2,6 +2,12 @@
 
 ## UPDATES
 
+UPDATE > 17/12/26 - M018-LINDISEI-CORACAO
+
+DEFINIÇÃO DO USUÁRIO: Lindisei ama muitos; sua fraqueza como Deusa do Amor é amar demais e não saber a quem deve seu coração. Tem afetos especiais, entre eles Valerius, conforme M017. Não reduzir sua natureza a um amor único, nem pressupor reciprocidade, exclusividade ou relacionamento. Nenhum outro interesse amoroso nomeado. Nenhuma alteração de código.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M017-VALERIUS-RELACOES-DIVINAS
 
 DEFINIÇÃO DO USUÁRIO: Valerius de Armenius é o único deus de origem humana no panteão; os demais deuses mantêm rivalidade com ele, salvo as exceções descritas. Faeloria (escrita Fealoria na mensagem) o considera boa companhia para beber e divertir-se; Odin respeita sua fúria e estratégias; Lindisei tem carinho por ele, com discreto componente romântico involuntário, não necessariamente recíproco nem relacionamento estabelecido; Nihvar, Deus do Vazio, respeita sua audácia mas ainda o vê como mero humano que um dia cairá no vazio, como tudo; Aetherion, Deus Criador, ama tudo o que criou independentemente da origem. Não presumir rivalidades individuais, alianças, romance consumado ou mecanismo de ascensão. Interpretação textual: "boba compania" como "boa companhia". Nenhuma alteração de código.
