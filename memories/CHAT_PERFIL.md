@@ -5,6 +5,20 @@ UPDATES
 ================================ 
 >> Adicinar novos updates apartir daqui:
 
+UPDATE > 17/12/26 - horário não aferido - M001S
+
+SESSÃO: K-20261217-retomada-ethercraft
+PROJETO E OBJETIVO: continuidade de Kaelon; registro exclusivo deste chat no contexto 👑 Ethercraft 26.3.
+BASE: mrserluiz/MANUAL-MEMORY-SYSTEM, perfil anterior com blob f0882e518ebbeeeff7c08b6a70a341ef6d655ee7.
+AUTORIA E ORIGEM: o usuário pediu a memória deste chat e autorizou salvá-la no GitHub com uso mínimo de Work; K preparou o registro.
+DECISÕES E MOTIVOS: registrar somente o conteúdo efetivamente desenvolvido nesta conversa, sem importar atividades técnicas de outros chats.
+VALIDADO: BOOTSTRAP.md, SYSTEM.md, CHAT_PERFIL.md e memories/INDEX.md foram lidos na retomada; o perfil foi recuperado sem executar o carregador. Nenhum plugin, configuração, código ou arquivo do servidor foi modificado ou testado nesta conversa.
+ESTADO E PENDÊNCIAS: continuidade do perfil retomada; nenhum subprojeto técnico ativado.
+PRÓXIMO PASSO: quando houver tarefa técnica, consultar a memória correspondente no índice e conferir seu estado atual.
+VÍNCULOS: ../BOOTSTRAP.md; ../PROTOCOLO_SESSAO.md; INDEX.md.
+
+<END UPDATE>
+
 UPDATE > 16/12/26 - 13:50 (BRT) - M001R
 
 SESSÃO: K-20261216-reddit-divulgacao-plugins
