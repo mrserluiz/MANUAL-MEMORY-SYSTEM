@@ -2,6 +2,12 @@
 
 ## UPDATES
 
+UPDATE > 17/12/26 - M022-PEQUENA-LUZ-DA-GUERRA
+
+ORIGEM NARRATIVA DO USUÁRIO: Odin já existia quando Faeloria surgiu. Aetherion estava em crise e debilitado após receber um golpe e sofrer roubo de parte de seu poder. Em consequência, alguns seres foram gerados em locais errados ou caíram de sua mão para o mundo. Os Seres do Fracasso são criaturas feitas sem ordens do Deus Criador, por manipulação da criação visando repovoá-la à força. Odin, aos 220 anos, estava em guerra contra eles quando encontrou Faeloria, recém-criada, como uma luz verde minúscula no campo de batalha. Protegeu-a envolvendo-a com seu próprio corpo como escudo; sofreu várias perfurações, mas continuou acalmando-a com uma música calma e serena. Uma Lâmina da Destruição atravessou seu olho, e Odin mesmo assim não saiu do lugar. Perdeu o olho naquele dia e ganhou uma filha que jamais o abandonaria. Confirma relação afetiva de pai e filha entre Odin e Faeloria, sem declarar parentesco biológico. Título literário sugerido pelo assistente: "A Pequena Luz da Guerra". Não definir autores do golpe/roubo, arma específica, cronologia absoluta, identidade dos manipuladores, origem de todos os seres deslocados ou melodia sem decisão do usuário. Nenhuma alteração de código.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M021-ODIN-PEQUENA-FEA
 
 DEFINIÇÃO DO USUÁRIO: Odin adora visitar a casa de Faeloria e a apelidou de "Pequena Fea". Ela finge odiar o apelido, mas fica tímida e envergonhada, como uma filha diante do pai; dinâmica afetiva paternal, sem estabelecer parentesco biológico. Odin frequentemente convida Faeloria a seus domínios para beber e festejar. Ela não gosta do aspecto bélico do Salão de Valhala (grafia de trabalho para "sao de varala" do usuário): ao cair da noite torna-se campo de batalha em que guerreiros se enfrentam e ressurgem no dia seguinte como se nada tivesse ocorrido. Preservar a inspiração nórdica do apelido mencionada pelo usuário (Fea, referência específica ainda não verificada), sem afirmar genealogia da mitologia histórica. Não presumir que Faeloria lute ou que a dinâmica paternal implique descendência. Nenhuma alteração de código.
