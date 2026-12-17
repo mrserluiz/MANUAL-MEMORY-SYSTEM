@@ -2,6 +2,12 @@
 
 ## UPDATES
 
+UPDATE > 17/12/26 - M005-HONRARIAS
+
+Diretriz do usuário: utilizar grafias e títulos romanos, como Maximus, e referências a honrarias de campeões históricos na nomenclatura dos semideuses. Propostas do assistente, ainda não aprovadas: Ignus Invictus, Terratonic Fortissimus, Marinus Dominator, Fulmaximion Imperator, Ventus Magnus, Silvanus Aeternus. Honrarias concedidas pela divindade patrona durante a ascensão, representando feitos mortais (proposta). Distinguir títulos históricos de epítetos latinos adaptados à ficção. Nenhuma alteração de código ou do panteão.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M004-NOMES
 
 Nomenclatura proposta de fantasia neolatina para os seis semideuses. Sugestões explícitas do usuário: Ignatius -> Ignus (fogo/Valthor), Terranus -> Terratonic (terra/Terrakon), Fulminis/Fulminius -> Fulmaximion (raio/Odin). Demais propostas do assistente: Marinus (água/Thalassyr), Ventus (ar/Aelyria), Silvanus (floresta/Sylvaris). Títulos propostos respectivamente: Portador da Chama Eterna, Titã das Montanhas, Soberano das Profundezas, Arauto da Fúria Celestial, Senhor dos Ventos, Guardião da Vida Ancestral. Nomes ficcionais inspirados em raízes latinas, não necessariamente latim clássico. Aprovação definitiva do conjunto pendente. Nenhuma alteração de código.
