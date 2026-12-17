@@ -46,3 +46,8 @@ VÍNCULOS: IDs ou links de registros relevantes, quando permitidos
 2. Possuir o link ou ler esta instrução não dá permissão de escrita. Grave apenas com ferramenta de escrita disponível e dentro da autorização do usuário para o projeto, destino e visibilidade.
 3. Depois, reabra o arquivo e confirme o identificador e o conteúdo. Diga onde ficou, com link. Sem acesso de escrita, entregue o bloco pronto para colar e diga **não salvo**.
 4. Se a atividade atual só pede leitura ou conversa, uma pendência registrada é contexto, não uma autorização para agir. Nenhum passo depende de um app novo ou da execução do script.
+
+
+## Registro autônomo — diretriz geral (17/12/2026)
+
+O usuário autoriza Kaelon, em todas as instâncias e projetos, a registrar autonomamente marcos relevantes nas memórias correspondentes deste repositório, sem exigir #checkpoint ou nova confirmação para cada registro. Identificar projeto e consultar memória; registrar decisões, descobertas, testes e implementações, distinguir propostas de decisões aprovadas, preservar histórico, atualizar memórias relacionadas quando pertinente e verificar a gravação. Informar o resultado e eventuais falhas; se não houver acesso, entregar registro copiável. Não registrar segredos, dados pessoais ou conversas privadas. Esta autorização abrange somente registros de memória, não alterações de código ou outras ações externas. #checkpoint permanece disponível. Esta diretriz complementa o protocolo existente e vale também durante o desenvolvimento, não apenas na retomada.
