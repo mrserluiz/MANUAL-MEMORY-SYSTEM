@@ -2,6 +2,12 @@
 
 ## UPDATES
 
+UPDATE > 17/12/26 - M027-RETORNO-DE-ODIN
+
+CENA NARRATIVA DO USUÁRIO: após proteger Faeloria no campo de batalha, Odin retorna gravemente ferido. Companheiros o chamam de Senhor Odin e Capitão, clamam por um curandeiro (o melhor), anunciam seu retorno e dizem que pensaram tê-lo perdido, perguntando onde estivera no campo de batalha. Odin responde, mostrando Faeloria: "Vejam... ela não é linda?" O contraste é intencional: a preocupação dos guerreiros com os ferimentos versus o encantamento de Odin pela criança resgatada. Não nomear personagens presentes, curandeiros ou local exato sem autorização. Nenhuma alteração de código.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M026-LAMINA-DA-DESTRUICAO
 
 DEFINIÇÃO NARRATIVA DO USUÁRIO: em seguida ao diálogo privado, Odin revela ao aventureiro uma sala com uma espada no centro, relíquia proibida denominada "Lâmina da Destruição", uma das poucas armas capazes de ferir um deus. Odin aponta para o olho esquerdo, confirmando que foi o olho perdido ao proteger Faeloria (M022). Declara: "Nós, deuses da humanidade, fomos feitos meramente como armas de guerras antigas. Mas nem todos foram feitos para o combate..."; após pausa recorda "A pequena Fea... tão diminuta e frágil... um olho não foi nada para mim." Trata-se da fala de Odin; alcance histórico do grupo e aparente exceção de Valerius, humano ascendido posteriormente, não resolvidos. Não presumir que a espada da sala seja a mesma que feriu Odin, nem autoria, quantidade exata, receita, poderes, posse ou implementação da relíquia. Nenhuma alteração de código.
