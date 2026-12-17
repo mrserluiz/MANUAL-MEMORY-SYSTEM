@@ -2,6 +2,12 @@
 
 ## UPDATES
 
+UPDATE > 17/12/26 - M021-ODIN-PEQUENA-FEA
+
+DEFINIÇÃO DO USUÁRIO: Odin adora visitar a casa de Faeloria e a apelidou de "Pequena Fea". Ela finge odiar o apelido, mas fica tímida e envergonhada, como uma filha diante do pai; dinâmica afetiva paternal, sem estabelecer parentesco biológico. Odin frequentemente convida Faeloria a seus domínios para beber e festejar. Ela não gosta do aspecto bélico do Salão de Valhala (grafia de trabalho para "sao de varala" do usuário): ao cair da noite torna-se campo de batalha em que guerreiros se enfrentam e ressurgem no dia seguinte como se nada tivesse ocorrido. Preservar a inspiração nórdica do apelido mencionada pelo usuário (Fea, referência específica ainda não verificada), sem afirmar genealogia da mitologia histórica. Não presumir que Faeloria lute ou que a dinâmica paternal implique descendência. Nenhuma alteração de código.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M020-NIHVAR-AMOR-NAO-CORRESPONDIDO
 
 DEFINIÇÃO DO USUÁRIO: Nihvar não valoriza o amor. Para ele, tudo é vazio, oco e destinado a um fim inevitável; a passagem do tempo serve a essa finalidade, conforme sua filosofia pessoal (não redefinir objetivamente o domínio de Kaerion). Amar alguém não faz sentido para Nihvar, pois tudo se vai e nada permanece. Lindisei conhece essa visão, mas o ama mesmo assim. O amor não é correspondido: Nihvar oferece a ela intimidade/prazer carnal, sem amor romântico real. Isso esclarece a reciprocidade antes pendente em M019. Não atribuir motivações adicionais, crueldade deliberada, exclusividade ou mudança futura a Nihvar sem aprovação. Nenhuma alteração de código.
