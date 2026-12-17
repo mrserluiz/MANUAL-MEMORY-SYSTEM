@@ -5,6 +5,18 @@ UPDATE > 00/00/00 - 00:00 - M009A
 [conteúdo]
 <END UPDATE>
 =============================
+UPDATE > 17/12/26 - 04:10 - M009D
+SESSÃO: K-20261217-071000Z-LYSANDRA
+PROJETO: EtherCraft — evento Dia dos Namorados, Deusa Lysandra. Registro complementar em EtherLove; integração com o core de relacionamentos não confirmada.
+BASE: conversa de desenvolvimento e memória M009C; scripts locais não versionados nesta sessão. Ambiente informado: alvo 26.1 (build Paper desconhecida), Skript 2.15.2, FancyNpcs 2.10.0, SkBee 3.24.0, skript-particle 1.4.1.
+DECISÕES: NPC Deusa-Lysandra com aparência de aldeão; consumir uma poppy por prêmio aleatório, nomes de exibição em português editáveis (diamond|Diamante). /trocarrosa restrito a operadores; proposta pendente de ação FancyNPC via console com jogador alvo, sem conceder OP aos jogadores. Não presumir que clique Bukkit em villager detecta NPC virtual.
+VISUAL: corações permanentes ao redor de -520 70 929 no world, preferencialmente círculo, sem spam no chat/console. Arquivo local eventos/Dia dos Namorados/coracao.sk.
+TESTES: usuário forneceu comando vanilla /particle heart ~ ~1 ~ 0 0 0 0 1 force. Parser rejeitou draw helix of heart, spawn 3 heart, silently execute console command e play 1 of heart at player. Anéis com sin/cos não funcionaram (causa não isolada). Isso não prova ausência de suporte a partículas; sintaxe do addon não verificada.
+ÚLTIMA PROPOSTA (não validada): every 10 ticks, execute console command "particle heart -520 71 929 1.5 1 1.5 0 8 force". Dispersão gera nuvem, não círculo. Para anel real, usar pontos fixos ou coordenadas locais vanilla; preferir API de partículas após verificar documentação. Silêncio do console não confirmado.
+PRÓXIMO PASSO: verificar documentação/JAR da versão instalada, testar anel e supressão de feedback sem alterar gamerules globais inadvertidamente. Ajustar comando administrativo com jogador alvo, validar permissão e proximidade, sortear item válido antes de consumir rosa e testar com jogador não OP. Nenhum teste final da troca, anel ou silêncio confirmado.
+AUTORIA: requisitos e testes relatados pelo usuário; propostas de código pelo assistente. Nenhum script do core EtherLove alterado.
+<END UPDATE>
+
 UPDATE > 15/12/26 - horário não aferido - M009C
 SESSÃO: K-20261215-ETHERLOVE-AUDITORIA-HISTORICA
 PROJETO: EtherLove — aprendizados de auditoria do protótipo modular anterior ao Rebuild.
