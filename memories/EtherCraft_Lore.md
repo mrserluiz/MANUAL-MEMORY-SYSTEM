@@ -2,6 +2,12 @@
 
 ## UPDATES
 
+UPDATE > 17/12/26 - M015-ABISSAIS-E-FAELORIA
+
+APROVAÇÃO DO USUÁRIO: gostou de Abissais como nome português para Tieflings e aprovou Faeloria como Deusa das Fadas, associando o nome a fae e à alegria e brincadeira das fadas. Mantida grafia Faeloria do panteão (usuário escreveu Fealoria na mensagem de aprovação); Abissais com dois s. Faeloria preserva domínio de festividades, música e alegria, acrescentando patronato das Fadas. Mystralis permanece Deusa da Magia geral. Abissais é nome narrativo aprovado, não alteração técnica: o EtherRaceSystem mantém o identificador tiefling até solicitação de mudança. Não definir origens abissais, poderes ou patronato definitivo de Vaelmir sem confirmação. Nenhuma alteração de código.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M014-MYSTRALIS
 
 CORREÇÃO DO USUÁRIO: Mystralis não pode ser a patrona das Fadas, pois já representa a magia geral. Como a Gema da Sabedoria Arcana é criada pelos magos mortais, não introduzir imediatamente sua associação ritual na lore racial; preservar o desenvolvimento gradual. A associação Fadas/Mystralis de M013 está rejeitada. Sugestão do assistente, pendente de aprovação: Faeloria (festividades, música e alegria) como patrona cultural das Fadas, sem criar nova divindade. Nenhuma alteração de código ou oficialização de Faeloria.
