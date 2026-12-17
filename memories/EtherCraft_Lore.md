@@ -2,6 +2,12 @@
 
 ## UPDATES
 
+UPDATE > 17/12/26 - M028-ULTIMA-MEMORIA-DE-ODIN
+
+DECISÃO DO USUÁRIO: utilizar em futura missão/cinemática dentro do Minecraft a memória da origem de Faeloria (M022, M027), incluindo a pequena dormindo tranquilamente na palma da mão de Odin, após o resgate. Essa é a única memória que Odin deseja salvar antes de se sacrificar pela proteção do mundo. A cena sonora proposta anteriormente, canção "Litla Ljós" em islandês moderno, voz gutural paterna sem instrumentos, introdução de batalha, escudo/espada, breve choro e calma da bebê, pode servir à sequência; áudio ainda não verificado/implementado. Não determinar ameaça, método de salvamento da memória, causa ou resultado definitivo do sacrifício, morte permanente, cronologia, missão ou implementação técnica sem aprovação. Nenhum código alterado.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M027-RETORNO-DE-ODIN
 
 CENA NARRATIVA DO USUÁRIO: após proteger Faeloria no campo de batalha, Odin retorna gravemente ferido. Companheiros o chamam de Senhor Odin e Capitão, clamam por um curandeiro (o melhor), anunciam seu retorno e dizem que pensaram tê-lo perdido, perguntando onde estivera no campo de batalha. Odin responde, mostrando Faeloria: "Vejam... ela não é linda?" O contraste é intencional: a preocupação dos guerreiros com os ferimentos versus o encantamento de Odin pela criança resgatada. Não nomear personagens presentes, curandeiros ou local exato sem autorização. Nenhuma alteração de código.
