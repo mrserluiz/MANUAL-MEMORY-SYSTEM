@@ -2,6 +2,12 @@
 
 ## UPDATES
 
+UPDATE > 17/12/26 - M026-LAMINA-DA-DESTRUICAO
+
+DEFINIÇÃO NARRATIVA DO USUÁRIO: em seguida ao diálogo privado, Odin revela ao aventureiro uma sala com uma espada no centro, relíquia proibida denominada "Lâmina da Destruição", uma das poucas armas capazes de ferir um deus. Odin aponta para o olho esquerdo, confirmando que foi o olho perdido ao proteger Faeloria (M022). Declara: "Nós, deuses da humanidade, fomos feitos meramente como armas de guerras antigas. Mas nem todos foram feitos para o combate..."; após pausa recorda "A pequena Fea... tão diminuta e frágil... um olho não foi nada para mim." Trata-se da fala de Odin; alcance histórico do grupo e aparente exceção de Valerius, humano ascendido posteriormente, não resolvidos. Não presumir que a espada da sala seja a mesma que feriu Odin, nem autoria, quantidade exata, receita, poderes, posse ou implementação da relíquia. Nenhuma alteração de código.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M025-ODIN-MEDO-DO-PASSADO
 
 DEFINIÇÃO DO USUÁRIO: Faeloria deseja paz, alegria e festas; Odin busca proteger militarmente essas mesmas coisas por medo do retorno das guerras do passado. As Valquírias representam essa diferença de perspectivas. Quando alguém menciona os Seres do Fracasso diante de Odin, ele inicialmente disfarça sua preocupação com risadas e finge indiferença, tratando-os como histórias antigas, lendas que não voltarão. Depois, procura a pessoa em particular, sério, sem testemunhas, e pergunta: "Como obteve esta informação?". Comportamento narrativo confirmado; não presumir que ele sabe de um retorno iminente, que haja uma missão implementada ou que seu medo seja covardia. Nenhuma alteração de código.
