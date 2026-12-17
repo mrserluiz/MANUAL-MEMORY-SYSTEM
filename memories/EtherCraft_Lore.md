@@ -2,6 +2,12 @@
 
 ## UPDATES
 
+UPDATE > 17/12/26 - M020-NIHVAR-AMOR-NAO-CORRESPONDIDO
+
+DEFINIÇÃO DO USUÁRIO: Nihvar não valoriza o amor. Para ele, tudo é vazio, oco e destinado a um fim inevitável; a passagem do tempo serve a essa finalidade, conforme sua filosofia pessoal (não redefinir objetivamente o domínio de Kaerion). Amar alguém não faz sentido para Nihvar, pois tudo se vai e nada permanece. Lindisei conhece essa visão, mas o ama mesmo assim. O amor não é correspondido: Nihvar oferece a ela intimidade/prazer carnal, sem amor romântico real. Isso esclarece a reciprocidade antes pendente em M019. Não atribuir motivações adicionais, crueldade deliberada, exclusividade ou mudança futura a Nihvar sem aprovação. Nenhuma alteração de código.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M019-LINDISEI-FAELORIA-NIHVAR
 
 DEFINIÇÃO DO USUÁRIO: Lindisei também ama o Vazio (interpretado como Nihvar, Deus do Vazio), embora esse amor lhe cause muito sofrimento. Busca abrigo no domínio das Fadas, junto de Faeloria, para beber e se refugiar. Lindisei e Faeloria são grandes amigas, quase irmãs, pela afinidade entre amor, alegria e festividades. Não assumir parentesco literal, reciprocidade de Nihvar, motivo exato do sofrimento ou exclusividade romântica; outros detalhes permanecem em aberto. Nenhuma alteração de código.
