@@ -6,6 +6,12 @@ Fonte de verdade: [repositório privado EtherMagica](https://github.com/mrserlui
 UPDATES
 ================================
 
+UPDATE > 17/12/26 - M009-FORMAS-MISTICAS
+
+Diretriz do usuário: bosses semideuses não precisam utilizar skins de jogadores; podem assumir formas de seres místicos. Propostas visuais do assistente: Ignus elemental vulcânico, Terratonic colosso rochoso, Marinus leviatã, Fulmaximion entidade elétrica com armadura flutuante, Ventus grifo celestial, Silvanus árvore ancestral viva. Estética voxel/pixelada próxima ao vanilla, escala sugerida 3–5 blocos, animações e hitboxes coerentes, compatibilidade Java/Bedrock. Avaliar CraftEngine e GeyserModelEngine sem presumir suporte. Formas e tecnologia ainda não aprovadas/testadas; nenhum modelo ou código criado.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M008-ACESSOS
 
 Sugestão do usuário para microdungeons sandbox: deslocar entradas ou utilizar quatro acessos externos e apenas um ou dois internos, com paredes espessas para tornar escavação menos conveniente sem proibi-la. Propostas do assistente: galeria perimetral, acessos desencontrados, variantes modulares; templo 35x35, arena 15x15, paredes externas 2–3, internas 4–5, galerias 3–4, altura interna 10–15 e teto 4–6 blocos. Dimensões conceituais, sujeitas a ajuste de encaixe e testes; nenhuma construção ou alteração de código realizada.
