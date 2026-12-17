@@ -2,6 +2,12 @@
 
 ## UPDATES
 
+UPDATE > 17/12/26 - M016-VALERIUS-DE-ARMENIUS
+
+ORIGEM NARRATIVA PROPOSTA PELO USUÁRIO: Valerius de Armenius, da Casa do Leão, foi outrora aventureiro mortal destinado a ser rei. Em suas aventuras foi subjugado pelos campeões divinos; declarou justiça ao povo humano, enfrentou os deuses, abandonou seu título/destino de realeza e tornou-se deus entre os mortais. Deus da Justiça, ligado à desigualdade de poderes mágicos de nascimento. Interpretação do assistente: defesa dos que nascem com menor poder mágico, não oposição a eles. Valerius como antigo mortal ascendido é distinto de um deus nascido divino. A versão literária e a frase "Se os céus concedem poder por nascimento, que a justiça seja concedida por direito. Nenhuma alma há de valer menos por ter nascido mortal." são criação proposta do assistente, ainda não confirmada. Não presumir datas, mecanismo de ascensão, nomes dos campeões, trono específico ou parentesco além da Casa do Leão. Nenhuma alteração de código.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M015-ABISSAIS-E-FAELORIA
 
 APROVAÇÃO DO USUÁRIO: gostou de Abissais como nome português para Tieflings e aprovou Faeloria como Deusa das Fadas, associando o nome a fae e à alegria e brincadeira das fadas. Mantida grafia Faeloria do panteão (usuário escreveu Fealoria na mensagem de aprovação); Abissais com dois s. Faeloria preserva domínio de festividades, música e alegria, acrescentando patronato das Fadas. Mystralis permanece Deusa da Magia geral. Abissais é nome narrativo aprovado, não alteração técnica: o EtherRaceSystem mantém o identificador tiefling até solicitação de mudança. Não definir origens abissais, poderes ou patronato definitivo de Vaelmir sem confirmação. Nenhuma alteração de código.
