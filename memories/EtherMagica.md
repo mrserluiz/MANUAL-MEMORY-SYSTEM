@@ -6,6 +6,12 @@ Fonte de verdade: [repositório privado EtherMagica](https://github.com/mrserlui
 UPDATES
 ================================
 
+UPDATE > 17/12/26 - M006-MICRODUNGEONS
+
+Diretriz do usuário: microdungeons com arena de boss são suficientes para os semideuses; respeitar limitações do Minecraft e buscar estratégias inteligentes usando recursos do próprio jogo. Propostas não testadas: entrada, corredor, antecâmara e arena compacta (21x21 sugerida); priorizar entidades vanilla, partículas, sons, efeitos, atributos e vetores de velocidade via Paper, com compatibilidade Java/Bedrock. Redemoinhos apenas simulados por partículas em espiral e força de atração, sem alterar física da água. Mecânicas específicas de cada boss e dimensões permanecem sugestões. Nenhum código alterado ou teste executado.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M004-NOMES
 
 Nomenclatura proposta de fantasia neolatina para os seis semideuses. Sugestões explícitas do usuário: Ignatius -> Ignus (fogo/Valthor), Terranus -> Terratonic (terra/Terrakon), Fulminis/Fulminius -> Fulmaximion (raio/Odin). Demais propostas do assistente: Marinus (água/Thalassyr), Ventus (ar/Aelyria), Silvanus (floresta/Sylvaris). Títulos propostos respectivamente: Portador da Chama Eterna, Titã das Montanhas, Soberano das Profundezas, Arauto da Fúria Celestial, Senhor dos Ventos, Guardião da Vida Ancestral. Nomes ficcionais inspirados em raízes latinas, não necessariamente latim clássico. Aprovação definitiva do conjunto pendente. Nenhuma alteração de código.
