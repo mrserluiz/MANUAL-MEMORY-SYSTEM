@@ -11,7 +11,7 @@ Para registrar ou retomar uma conversa, use o [protocolo de sessões](../PROTOCO
 | Diagnóstico Android / adware via ADB | [Android_Adware_ADB](Android_Adware_ADB.md) | Casos Xiaomi, evidências, comandos e pendências |
 | Terra2.0 | [Manual de continuidade no próprio Terra2](https://github.com/mrserluiz/Terra2.0/blob/main/investigacao/MANUAL-MEMORY-SYSTEM/Manual_Memory_System%28Terra2%29.md) | [Repositório](https://github.com/mrserluiz/Terra2.0) |
 | AeternumSeasons-CustomETHER | [Manual de continuidade no próprio Aeternum](https://github.com/mrserluiz/AeternumSeasons-CustomETHER/blob/main/MANUAL-MEMORY-SYSTEM/Manual_Memory_System%28Aeternum%29.md) | [Repositório](https://github.com/mrserluiz/AeternumSeasons-CustomETHER) |
-| EtherTexture | [Memória visual no Aeternum](https://github.com/mrserluiz/AeternumSeasons-CustomETHER/blob/main/MANUAL-MEMORY-SYSTEM/EtherTextureMemory.md) | Aeternum, pasta `MANUAL-MEMORY-SYSTEM` |
+| EtherTexture | [Guia Java e Bedrock via Geyser](https://github.com/mrserluiz/AeternumSeasons-CustomETHER/blob/main/MANUAL-MEMORY-SYSTEM/EtherTexture-Guia-Java-Bedrock.md) · [Memória visual](https://github.com/mrserluiz/AeternumSeasons-CustomETHER/blob/main/MANUAL-MEMORY-SYSTEM/EtherTextureMemory.md) | Packs, mappings, CraftEngine, Rainbow, Golden Pot e diagnóstico |
 | Servidor Reparos — EtherCraft | [Servidor_Reparos](Servidor_Reparos.md) | Diagnósticos operacionais, WorldEdit/FAWE, VoxelSniper, correções e incidentes do servidor |
 | EtherCraft — Economia e Mercado | [EtherCraft_Economia](EtherCraft_Economia.md) | Banco de minérios, preços, mercado e loja do Ferreiro via Skript/Vault |
 | Site e Wiki do EtherCraft | [EtherCraft_Site](EtherCraft_Site.md) | [Repositório do site](https://github.com/mrserluiz/EtherCraft) |
