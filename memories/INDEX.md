@@ -13,6 +13,7 @@ Para registrar ou retomar uma conversa, use o [protocolo de sessões](../PROTOCO
 | AeternumSeasons-CustomETHER | [Manual de continuidade no próprio Aeternum](https://github.com/mrserluiz/AeternumSeasons-CustomETHER/blob/main/MANUAL-MEMORY-SYSTEM/Manual_Memory_System%28Aeternum%29.md) | [Repositório](https://github.com/mrserluiz/AeternumSeasons-CustomETHER) |
 | EtherTexture | [Memória visual no Aeternum](https://github.com/mrserluiz/AeternumSeasons-CustomETHER/blob/main/MANUAL-MEMORY-SYSTEM/EtherTextureMemory.md) | Aeternum, pasta `MANUAL-MEMORY-SYSTEM` |
 | Servidor Reparos — EtherCraft | [Servidor_Reparos](Servidor_Reparos.md) | Diagnósticos operacionais, WorldEdit/FAWE, VoxelSniper, correções e incidentes do servidor |
+| EtherCraft — Economia e Mercado | [EtherCraft_Economia](EtherCraft_Economia.md) | Banco de minérios, preços, mercado e loja do Ferreiro via Skript/Vault |
 | Site e Wiki do EtherCraft | [EtherCraft_Site](EtherCraft_Site.md) | [Repositório do site](https://github.com/mrserluiz/EtherCraft) |
 | Fauna customizada EtherCraft (Java + Bedrock) | [EtherCraft_Fauna_Customizada](EtherCraft_Fauna_Customizada.md) | Cervo com entidade vanilla; Geyser/Floodgate; proposta ainda não testada |
 | Atividades gerais de plugins — EtherCraft | [Atualizações de plugins](Plugins_Atualizacoes.md) | Planejamento de versões, compatibilidade Paper/Minecraft e Java/JDK |
