@@ -2,6 +2,12 @@
 
 ## UPDATES
 
+UPDATE > 17/12/26 - M010-CONCEPT-ART
+
+Usuário aprovou as representações visuais geradas dos seis campeões: Ignus Invictus (guerreiro elemental de fogo, obsidiana e ouro; duas variantes), Terratonic Fortissimus (colosso mineral), Marinus Dominator (leviatã), Fulmaximion Imperator (entidade elétrica flutuante), Ventus Magnus (grifo celestial), Silvanus Aeternus (árvore ancestral). Artes voxel cinematográficas com títulos e brasões, referências para futura modelagem, wiki e divulgação. Aprovação visual não equivale a validação técnica. Imagens permanecem na conversa; arquivos de imagem não publicados no GitHub. Nenhum modelo 3D ou código implementado.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M009-FORMAS-MISTICAS
 
 Diretriz do usuário: bosses semideuses não precisam utilizar skins de jogadores; podem assumir formas de seres místicos. Propostas visuais do assistente: Ignus elemental vulcânico, Terratonic colosso rochoso, Marinus leviatã, Fulmaximion entidade elétrica com armadura flutuante, Ventus grifo celestial, Silvanus árvore ancestral viva. Estética voxel/pixelada próxima ao vanilla, escala sugerida 3–5 blocos, animações e hitboxes coerentes, compatibilidade Java/Bedrock. Avaliar CraftEngine e GeyserModelEngine sem presumir suporte. Formas e tecnologia ainda não aprovadas/testadas; nenhum modelo ou código criado.
