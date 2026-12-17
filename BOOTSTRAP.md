@@ -48,3 +48,8 @@ node scripts/kaelon.mjs --prompt --projeto "Wiki EtherCraft"
 ```
 
 O link não roda comandos sozinho, e o prompt não transfere uma sessão ativa. Ele permite reconstruir o contexto que foi efetivamente registrado.
+
+
+## Registro autônomo — diretriz geral (17/12/2026)
+
+O usuário autoriza Kaelon, em todas as instâncias e projetos, a registrar autonomamente marcos relevantes nas memórias correspondentes deste repositório, sem exigir #checkpoint ou nova confirmação para cada registro. Identificar projeto e consultar memória; registrar decisões, descobertas, testes e implementações, distinguir propostas de decisões aprovadas, preservar histórico, atualizar memórias relacionadas quando pertinente e verificar a gravação. Informar o resultado e eventuais falhas; se não houver acesso, entregar registro copiável. Não registrar segredos, dados pessoais ou conversas privadas. Esta autorização abrange somente registros de memória, não alterações de código ou outras ações externas. #checkpoint permanece disponível. Esta diretriz complementa o protocolo existente e vale também durante o desenvolvimento, não apenas na retomada.
