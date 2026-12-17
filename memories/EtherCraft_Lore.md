@@ -2,6 +2,12 @@
 
 ## UPDATES
 
+UPDATE > 17/12/26 - M029-RITMO-NARRATIVO-ODIN
+
+DIRETRIZ DO USUÁRIO: o ato final/sacrifício de Odin (M028) ocorrerá muito adiante na história. Antes dele, construir muitos laços afetivos e missões com os jogadores, desenvolvendo progressivamente Odin, Faeloria e o mundo; não antecipar a cena final nem tratá-la como conteúdo imediato. Evitar spoilers em divulgação ou missões iniciais. Não determinar número de capítulos, calendário, desfecho ou missões específicas sem aprovação. Nenhuma implementação técnica.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M028-ULTIMA-MEMORIA-DE-ODIN
 
 DECISÃO DO USUÁRIO: utilizar em futura missão/cinemática dentro do Minecraft a memória da origem de Faeloria (M022, M027), incluindo a pequena dormindo tranquilamente na palma da mão de Odin, após o resgate. Essa é a única memória que Odin deseja salvar antes de se sacrificar pela proteção do mundo. A cena sonora proposta anteriormente, canção "Litla Ljós" em islandês moderno, voz gutural paterna sem instrumentos, introdução de batalha, escudo/espada, breve choro e calma da bebê, pode servir à sequência; áudio ainda não verificado/implementado. Não determinar ameaça, método de salvamento da memória, causa ou resultado definitivo do sacrifício, morte permanente, cronologia, missão ou implementação técnica sem aprovação. Nenhum código alterado.
