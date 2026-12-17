@@ -6,6 +6,12 @@ Fonte de verdade: [repositório privado EtherMagica](https://github.com/mrserlui
 UPDATES
 ================================
 
+UPDATE > 17/12/26 - M011-SEMIDEUSAS
+
+Usuário aprovou as novas bases visuais de Terratonic Fortissima, A Titã das Montanhas, e Silvanas Aeterna, A Guardiã Eterna. Ambas são semideusas. Terratonic mantém identidade mineral, cristais âmbar, forma de guerreira colossal e martelo; Silvanas substitui Silvanus, assume forma quadrúpede cervídea mística, com galhadas, raízes, folhagens, flores e gema verde. Epítetos femininos Fortissima e Aeterna. Grupo passa a quatro semideuses e duas semideusas, mantendo patronos e gemas. Artes conceituais aprovadas, não modelos 3D funcionais; imagens permanecem na conversa e não foram publicadas no GitHub. Nenhuma alteração de código.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M009-FORMAS-MISTICAS
 
 Diretriz do usuário: bosses semideuses não precisam utilizar skins de jogadores; podem assumir formas de seres místicos. Propostas visuais do assistente: Ignus elemental vulcânico, Terratonic colosso rochoso, Marinus leviatã, Fulmaximion entidade elétrica com armadura flutuante, Ventus grifo celestial, Silvanus árvore ancestral viva. Estética voxel/pixelada próxima ao vanilla, escala sugerida 3–5 blocos, animações e hitboxes coerentes, compatibilidade Java/Bedrock. Avaliar CraftEngine e GeyserModelEngine sem presumir suporte. Formas e tecnologia ainda não aprovadas/testadas; nenhum modelo ou código criado.
