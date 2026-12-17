@@ -6,6 +6,12 @@ Fonte de verdade: [repositório privado EtherMagica](https://github.com/mrserlui
 UPDATES
 ================================
 
+UPDATE > 17/12/26 - M004-NOMES
+
+Nomenclatura proposta de fantasia neolatina para os seis semideuses. Sugestões explícitas do usuário: Ignatius -> Ignus (fogo/Valthor), Terranus -> Terratonic (terra/Terrakon), Fulminis/Fulminius -> Fulmaximion (raio/Odin). Demais propostas do assistente: Marinus (água/Thalassyr), Ventus (ar/Aelyria), Silvanus (floresta/Sylvaris). Títulos propostos respectivamente: Portador da Chama Eterna, Titã das Montanhas, Soberano das Profundezas, Arauto da Fúria Celestial, Senhor dos Ventos, Guardião da Vida Ancestral. Nomes ficcionais inspirados em raízes latinas, não necessariamente latim clássico. Aprovação definitiva do conjunto pendente. Nenhuma alteração de código.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M003-ARCANA
 
 DECISÕES DO USUÁRIO: não criar novos deuses; reutilizar sempre a divindade existente mais próxima do domínio necessário. Odin é patrono do Raio na mitologia própria de EtherCraft. Preservar seis gemas elementais originais (fogo, terra, água, raio, ar, floresta), obtidas de bosses semideuses, seguidores fiéis das divindades. Gema Arcana e Gema da Sabedoria Arcana são o mesmo artefato, com nome oficial Gema da Sabedoria Arcana, produzido por magos mortais mediante união das seis gemas no altar original; não possui boss próprio. Total: sete gemas. Propostas de associação e nomes: Valthor/Ignar (Chamas), Terrakon/Ghorum (Terra), Thalassyr/Nerevok (Marés), Odin/Volkar (Raio), Aelyria/Zephyron (Ventos), Sylvaris/Tharwyn (Floresta); Mystralis patrona proposta da Sabedoria Arcana. Nomes de semideuses e divindades ainda não oficializadas permanecem propostas. Raethor e Arkanor não são necessários para este ritual. Primeiro mago e detalhes da receita/autorizações pendentes. Nenhuma alteração de código realizada.
