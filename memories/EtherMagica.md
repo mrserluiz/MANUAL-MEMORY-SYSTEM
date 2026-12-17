@@ -6,6 +6,12 @@ Fonte de verdade: [repositório privado EtherMagica](https://github.com/mrserlui
 UPDATES
 ================================
 
+UPDATE > 17/12/26 - M007-SANDBOX
+
+Diretriz do usuário: preservar liberdade sandbox do Minecraft, incluindo quebra de blocos e exploração por qualquer lado; expandir liberdade com soluções inteligentes em vez de impor percurso linear. Templos podem ter quatro entradas, coberturas espessas/elevadas que tornam escavar menos conveniente. Propostas do assistente: arquitetura como incentivo, fundações profundas, acessos multidirecionais, detecção de jogadores na arena independente da entrada, recuperação de boss fora do santuário; considerar escavação, construção, baldes e élitros. Não adotar blocos inquebráveis, modo aventura ou paredes invisíveis como padrão. Distinguir criatividade de falhas técnicas. Arquiteturas específicas e mecanismos de recuperação ainda propostas não testadas; nenhuma alteração de código.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M006-MICRODUNGEONS
 
 Diretriz do usuário: microdungeons com arena de boss são suficientes para os semideuses; respeitar limitações do Minecraft e buscar estratégias inteligentes usando recursos do próprio jogo. Propostas não testadas: entrada, corredor, antecâmara e arena compacta (21x21 sugerida); priorizar entidades vanilla, partículas, sons, efeitos, atributos e vetores de velocidade via Paper, com compatibilidade Java/Bedrock. Redemoinhos apenas simulados por partículas em espiral e força de atração, sem alterar física da água. Mecânicas específicas de cada boss e dimensões permanecem sugestões. Nenhum código alterado ou teste executado.
