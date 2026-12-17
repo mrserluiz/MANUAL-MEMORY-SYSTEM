@@ -6,6 +6,12 @@ Fonte de verdade: [repositório privado EtherMagica](https://github.com/mrserlui
 UPDATES
 ================================
 
+UPDATE > 17/12/26 - M003-ARCANA
+
+DECISÕES DO USUÁRIO: não criar novos deuses; reutilizar sempre a divindade existente mais próxima do domínio necessário. Odin é patrono do Raio na mitologia própria de EtherCraft. Preservar seis gemas elementais originais (fogo, terra, água, raio, ar, floresta), obtidas de bosses semideuses, seguidores fiéis das divindades. Gema Arcana e Gema da Sabedoria Arcana são o mesmo artefato, com nome oficial Gema da Sabedoria Arcana, produzido por magos mortais mediante união das seis gemas no altar original; não possui boss próprio. Total: sete gemas. Propostas de associação e nomes: Valthor/Ignar (Chamas), Terrakon/Ghorum (Terra), Thalassyr/Nerevok (Marés), Odin/Volkar (Raio), Aelyria/Zephyron (Ventos), Sylvaris/Tharwyn (Floresta); Mystralis patrona proposta da Sabedoria Arcana. Nomes de semideuses e divindades ainda não oficializadas permanecem propostas. Raethor e Arkanor não são necessários para este ritual. Primeiro mago e detalhes da receita/autorizações pendentes. Nenhuma alteração de código realizada.
+
+<END UPDATE>
+
 UPDATE > 15/12/26 - 00:32 - M001A
 
 SESSÃO: K-20261215-033200Z-ethermagica-resgate
