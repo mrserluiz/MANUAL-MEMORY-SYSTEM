@@ -2,6 +2,12 @@
 
 ## UPDATES
 
+UPDATE > 17/12/26 - M030-ERAS-SANDBOX
+
+APROVAÇÃO DO USUÁRIO: gostou da divisão narrativa em etapas, exigindo alinhamento ao estilo sandbox do Minecraft. Proposta de organização: I Era dos Aventureiros (povos, reinos, tradições); II Laços Divinos (amizades, festivais); III Campeões (semideuses e gemas); IV Ecos do Passado (ruínas, relíquias, pistas); V Guerras Esquecidas (revelações, expedições e acontecimentos coletivos); VI Última Memória (ato final de Odin, muito distante). Eras como progressão narrativa global, não sequência rígida de missões individuais. Sugestões de design: exploração em qualquer ordem quando coerente; missões e cultos opcionais, múltiplos meios de descobrir pistas, respeitar quebra/construção e liberdade dos templos (M007/M008), preservar a jogabilidade de quem ignora a narrativa e acesso tardio a memórias/cinemáticas; usar pré-requisitos apenas onde causalidade narrativa exigir. Não estabelecer datas, requisitos obrigatórios, quantidade de missões, tecnologia ou eventos implementados. Nenhuma alteração de código.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M029-RITMO-NARRATIVO-ODIN
 
 DIRETRIZ DO USUÁRIO: o ato final/sacrifício de Odin (M028) ocorrerá muito adiante na história. Antes dele, construir muitos laços afetivos e missões com os jogadores, desenvolvendo progressivamente Odin, Faeloria e o mundo; não antecipar a cena final nem tratá-la como conteúdo imediato. Evitar spoilers em divulgação ou missões iniciais. Não determinar número de capítulos, calendário, desfecho ou missões específicas sem aprovação. Nenhuma implementação técnica.
