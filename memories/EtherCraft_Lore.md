@@ -2,6 +2,12 @@
 
 ## UPDATES
 
+UPDATE > 17/12/26 - M006-MICRODUNGEONS
+
+Diretriz do usuário: microdungeons com arena de boss são suficientes para os semideuses; respeitar limitações do Minecraft e buscar estratégias inteligentes usando recursos do próprio jogo. Propostas não testadas: entrada, corredor, antecâmara e arena compacta (21x21 sugerida); priorizar entidades vanilla, partículas, sons, efeitos, atributos e vetores de velocidade via Paper, com compatibilidade Java/Bedrock. Redemoinhos apenas simulados por partículas em espiral e força de atração, sem alterar física da água. Mecânicas específicas de cada boss e dimensões permanecem sugestões. Nenhum código alterado ou teste executado.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M005-HONRARIAS
 
 Diretriz do usuário: utilizar grafias e títulos romanos, como Maximus, e referências a honrarias de campeões históricos na nomenclatura dos semideuses. Propostas do assistente, ainda não aprovadas: Ignus Invictus, Terratonic Fortissimus, Marinus Dominator, Fulmaximion Imperator, Ventus Magnus, Silvanus Aeternus. Honrarias concedidas pela divindade patrona durante a ascensão, representando feitos mortais (proposta). Distinguir títulos históricos de epítetos latinos adaptados à ficção. Nenhuma alteração de código ou do panteão.
