@@ -2,6 +2,12 @@
 
 ## UPDATES
 
+UPDATE > 17/12/26 - M017-VALERIUS-RELACOES-DIVINAS
+
+DEFINIÇÃO DO USUÁRIO: Valerius de Armenius é o único deus de origem humana no panteão; os demais deuses mantêm rivalidade com ele, salvo as exceções descritas. Faeloria (escrita Fealoria na mensagem) o considera boa companhia para beber e divertir-se; Odin respeita sua fúria e estratégias; Lindisei tem carinho por ele, com discreto componente romântico involuntário, não necessariamente recíproco nem relacionamento estabelecido; Nihvar, Deus do Vazio, respeita sua audácia mas ainda o vê como mero humano que um dia cairá no vazio, como tudo; Aetherion, Deus Criador, ama tudo o que criou independentemente da origem. Não presumir rivalidades individuais, alianças, romance consumado ou mecanismo de ascensão. Interpretação textual: "boba compania" como "boa companhia". Nenhuma alteração de código.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M016-VALERIUS-DE-ARMENIUS
 
 ORIGEM NARRATIVA PROPOSTA PELO USUÁRIO: Valerius de Armenius, da Casa do Leão, foi outrora aventureiro mortal destinado a ser rei. Em suas aventuras foi subjugado pelos campeões divinos; declarou justiça ao povo humano, enfrentou os deuses, abandonou seu título/destino de realeza e tornou-se deus entre os mortais. Deus da Justiça, ligado à desigualdade de poderes mágicos de nascimento. Interpretação do assistente: defesa dos que nascem com menor poder mágico, não oposição a eles. Valerius como antigo mortal ascendido é distinto de um deus nascido divino. A versão literária e a frase "Se os céus concedem poder por nascimento, que a justiça seja concedida por direito. Nenhuma alma há de valer menos por ter nascido mortal." são criação proposta do assistente, ainda não confirmada. Não presumir datas, mecanismo de ascensão, nomes dos campeões, trono específico ou parentesco além da Casa do Leão. Nenhuma alteração de código.
