@@ -2,6 +2,12 @@
 
 ## UPDATES
 
+UPDATE > 17/12/26 - M024-VALQUIRIAS-FAELORIA
+
+DEFINIÇÃO DO USUÁRIO: as Valquírias de Odin são representações de sua filha Faeloria, mesmo que ela não goste muito da ideia ou nem repare nisso. Relacionar ao vínculo de pai e filha M022 e à origem das Valquírias M001A; não presumir que os três títulos administrativos sejam literalmente aspectos de Faeloria, que as Valquírias sejam suas filhas ou que façam parte de seu culto. Motivação específica, aparência, função e grau de consciência de Faeloria permanecem em aberto. Nenhuma alteração de código.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M023-FAELORIA-ORIGEM-DA-ALEGRIA
 
 DEFINIÇÃO DO USUÁRIO: Faeloria é a Deusa da Alegria porque buscava oferecer a Odin alegria e felicidade longe das batalhas que ele precisou enfrentar. Sua aversão às batalhas deriva dessa origem e do vínculo com seu pai afetivo. Relacionar esta definição ao sacrifício de Odin em M022 e às festividades de M021; não presumir que a aversão signifique incapacidade de lutar, trauma específico ou pacifismo absoluto. Nenhuma alteração de código.
