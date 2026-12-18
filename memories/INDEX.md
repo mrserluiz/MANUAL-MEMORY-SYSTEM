@@ -40,4 +40,6 @@ Para registrar ou retomar uma conversa, use o [protocolo de sessões](../PROTOCO
 
 | EtherCraft — Lore & Mitologia | [EtherCraft_Lore](EtherCraft_Lore.md) | Cânone, Valquírias, deuses, tradições e história do universo |
 
+| EtherCraft — EtherDragon e Natal 2026 | [EtherDragon_Natal_2026](EtherDragon_Natal_2026.md) | Evento multiplayer, BetterModel, Blockbench, partículas e planejamento natalino |
+
 Se um projeto ainda não tiver memória dedicada, o README é ponto de partida: ele não confirma o estado de implantação, os testes ou as pendências. Se a fonte mudar de lugar, corrija o link aqui em vez de duplicar o histórico. Não inclua referências privadas neste índice público.
