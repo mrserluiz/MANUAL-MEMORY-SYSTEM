@@ -964,6 +964,18 @@ PRÓXIMO PASSO: inspecionar código atual GoldenPot, versão instalada do Aetern
 VÍNCULOS: https://github.com/mrserluiz/AeternumSeasons-CustomETHER/blob/main/MANUAL-MEMORY-SYSTEM/Manual_Memory_System%28Aeternum%29.md ; https://github.com/mrserluiz/MANUAL-MEMORY-SYSTEM/blob/main/memories/Golden_Pot_Poject.md
 <END UPDATE>
 
+UPDATE > 17/12/26 - M002H
+
+SESSÃO: K-20261217-lootbridge
+DECISÃO DO USUÁRIO: BetterStructures permanece responsável pelas dungeons e tabelas de loot; Terra2.0 pelo terreno, biomas e dimensões; CraftEngine pelos itens e blocos personalizados; GoldenPot Maestro complementa e integra os sistemas. Objetivo EtherCraft: experiência server-side modpack Plug & Play, Java e Bedrock, sem mods ou launcher especial instalados manualmente pelo jogador. Resource packs podem ser transferidos automaticamente na conexão; paridade funcional entre plataformas precisa ser testada.
+MÓDULO PROPOSTO: LootBridge interno do GoldenPot. Renovar loot de dungeons existentes sem regenerar terreno, estruturas ou apagar progresso. Administrador delimita região com WorldEdit; GoldenPot localiza CHEST e TRAPPED_CHEST dentro da seleção, contabiliza baús duplos uma única vez e aplica tabela escolhida. Se metade de baú duplo estiver fora da seleção, ignorar ou exigir autorização explícita. Tabelas separadas por dimensão (Tartarus/Purgatório, Aether, Hydraxia, Twilight, Overworld), incluindo gemas, livros encantados e equipamentos personalizados. Preservar componentes, PDC, identidade e comportamento dos itens; exemplos de recompensas não são catálogo implementado.
+FLUXO PROPOSTO: scan, preview, apply com confirmação, backup e undo; modos replace, merge e empty; GUI administrativa opcional. Comandos conceituais /gp loot scan, /gp loot preview tartarus, /gp loot apply tartarus replace|merge|empty, /gp loot undo, /gp loot gui. Não existem ainda. Processamento gradual, permissões, auditoria, versionamento por operação/baú, prevenção de duplicação, proteção de inventários particulares e verificação de mudanças concorrentes. Seleção administrativa não prova propriedade do baú; exigir revisão explícita e respeitar proteções. Não presumir histórico de abertura de baús antigos.
+PENDÊNCIAS: verificar versão instalada e API/código BetterStructures, inclusive possibilidade de invocar geração de loot existente; se indisponível, avaliar adaptador compatível com tabelas sem duplicar lógica desnecessariamente. Validar integração WorldEdit, CraftEngine e demais provedores, serialização, baús duplos, chunks, rollback e Java/Bedrock. Confirmar nome atual do mundo Tartarus (referência histórica aeternum_heat). Nenhuma implementação ou teste de servidor realizado nesta sessão.
+AUTORIA: usuário definiu seleção WorldEdit, renovação sem regenerar dungeons, separação de loot por dimensão e visão Plug & Play; assistente propôs nome LootBridge, comandos, modos e salvaguardas.
+VÍNCULOS: Terra2.0, CraftEngine, BetterStructures, WorldEdit, EtherTexture, Geyser/Floodgate; M002A–M002G. Registro central no GoldenPot por ser o módulo responsável; não implica alterações nos demais projetos.
+<END UPDATE>
+
+
 ==================================================
 GOLDEN POT PROJECT / Golden_Pot_Poject
 ======================================
