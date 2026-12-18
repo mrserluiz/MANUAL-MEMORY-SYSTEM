@@ -30,3 +30,19 @@ Recuperar evento antigo e validar modelo/rig no Blockbench; testar um rugido com
 
 AUTORIA: usuário definiu objetivos, troca temporária de modelo e retorno vanilla; assistente propôs arquitetura, rig, ataques e ordem de validação. Registro independente do EtherMagica, com possibilidade de reaproveitamento futuro sem decidir integração obrigatória.
 <END UPDATE>
+
+UPDATE > 17/12/26 - M001B
+SESSÃO: K-20261217-etherdragon-modelo
+## Resultados da sessão
+- Modelo Ender Dragon obtido via Minecraft Skin no Blockbench e convertido para Generic Model. Textura dragon.png 256x256; Etherdragon.bbmodel salvo. Análise anterior relatou 65 elementos, 36 ossos, 103 keyframes, roar 3,125 s, Play Once, 89 Smooth (catmullrom) e 14 Linear. Mandíbula, cabeça, pescoço, asas/pontas e cauda animados; rotação negativa usada para abrir mandíbula. Osso mouth ainda pendente.
+- BetterModel 3.8.0-SNAPSHOT-553: arquivo em plugins/BetterModel/models/etherdragon.bbmodel; /bm reload carregou 4 modelos e gerou build.zip com 2626 arquivos. /bm spawn etherdragon armor_stand funcionou, inicialmente com textura ausente e depois geometrias de outros modelos.
+- Diagnóstico: CraftEngine importa EtherTexture e BetterModel/build.zip simultaneamente (merge-external-folders e merge-external-zip-files). Log anterior relatou 2541 conflitos de arquivos, incluindo namespace bettermodel. Reinício, F3+T e workflow isoladamente não resolveram. Teste cache-resource-files: false realizado; confirmar configuração atual e restaurar valor anterior se desnecessário.
+- CORREÇÃO VALIDADA VISUALMENTE NO JAVA: mover plugins/EtherTexture/assets/bettermodel inteiro para backup fora da árvore importada, em /home/container/backups/old_bettermodel; manter BetterModel/build.zip como fonte atual e executar /ce workflow default. Capturas confirmam dragão com geometria e textura próprias, e usuário marcou demais móveis/criaturas preservados. Não apagar backup. Confirmar ausência de conflitos no console e validar Bedrock; workflow ethercraft-bedrock disponível, integração bettermodel: display_entity relatada, não prova compatibilidade.
+- Comandos confirmados pelo help da versão: /bm spawn <model> [type] [scale] [location]; /bm test <model> <animation> [player] [location]; /bm play <limb> <animation> [loop_type] [hide] é para jogador, não para mob; disguise/undisguise atuam no próprio jogador. /bm test etherdragon roar executado; capturas mostram asas levantadas e mandíbula aberta, usuário reagiu ao rugido. Fluidez completa não mensurada.
+## Novas ideias aprovadas para exploração
+- land: estender patas, frear com asas, pousar; takeoff: flexionar patas e impulsionar corpo, vento/partículas. Usuário propôs pouso, subida e escalada dos pilares.
+- climb: agarrar pilar de obsidiana, alternar patas, subir com auxílio das asas; perch: vigiar do topo, observar jogadores; dive: saltar e mergulhar. Proposta de defender cristais e perseguir jogadores nas torres. Animação no Blockbench e deslocamento/orientação/seleção de pilares no controlador; não é IA vanilla pronta.
+## Próximo passo
+Criar land e takeoff no Blockbench, depois climb/perch/dive; testar isoladamente com /bm test. Adicionar mouth e validar rastreamento de partículas. Verificar API para vincular modelo a dragão real, alternar aparência e controlar fases sem perder UUID/vida/hitboxes. Validar Bedrock e multiplayer. Amigo Secreto e itens de Natal ainda pendentes. Nove avisos CraftEngine e outros recursos ausentes relatados anteriormente devem ser investigados separadamente. Nenhum código de controlador implementado nesta sessão.
+AUTORIA: usuário criou modelo/animação, executou testes e correção no servidor, propôs pouso/decolagem/escalada; assistente orientou rig, diagnóstico, comandos e propostas de comportamento. Este checkpoint registra progresso, não armazena o arquivo binário bbmodel.
+<END UPDATE>
