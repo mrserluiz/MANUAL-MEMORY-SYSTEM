@@ -6,3 +6,21 @@ Escopo inicial: APIs relevantes ao GiftSystem, não catálogo exaustivo. Novas d
 
 ## Instância especializada
 [Dr. Kaelon — Investigador das APIs](DR_KAELON.md): missão, responsabilidades e fluxo de investigação compartilhada.
+
+## DRK-API-01 — primeira investigação ampliada (19/12/2026)
+Dr. Kaelon ativado em instância dedicada a APIs. Foram lidos os dois JARs completos fornecidos (mesmos SHA-256 dos registros iniciais) por inspeção estática de classfiles, config e bytecode direcionado. As fichas acima receberam novos contratos e evidências; **nenhum runtime ou compilação foi realizado, nenhum código de projeto ou servidor foi alterado.**
+
+| Projeto | Capacidade reutilizável | Prioridade / status |
+|---|---|---|
+| GiftSystem / ZioIA | CE sourceItem + persistentData, ID próprio do presente e remoção sem loot/som; BM DummyTracker e audiência | P0: testar serialização PDC, cancelamento, restart, deduplicação e crash |
+| EtherTexture / Geyser | Ponte CE ↔ BM, geração de .cedata, packs externos, integração Bedrock por modelo e modo display_entity/native_entity | P0: confirmar extensão CE de Geyser, compatibilidade, pack e render em cliente |
+| EtherMagica / EtherDragon / Aether | EntityTracker, animação, hitboxes, ossos, sinais, tint, glow, variantes | P1: testar boss original, timing e limpeza |
+| GoldenPot / AeternumSeasons | Blocos/mobília CE, variantes, eventos, integração BM, ciclo de chunks | P1: planta original, persistência e reconciliação |
+| EtherRaceSystem / EtherNPCplus | Modelos sobre entidade, escala, hideOption, skin, audiência e montagem | P1: colisão, invisibilidade, dano e Java/Bedrock |
+| Terra2.0 | API de estados e blocos CE, packs e loot por dimensão | P2: evitar API Bukkit fora da thread/região; ensaiar aplicação após geração |
+| EtherPark / minigames | DummyTracker, ModelAssetsEvent, efeitos por viewer, animações, MountModelEvent/DismountModelEvent | P2: culling, TPS, visibilidade e montagem |
+| Wiki / economia | loadedItems/Blocks/Furniture/Images, RecipeManager, tags e LootManager | P2: exportar IDs e metadados, sem expor dados internos |
+
+**Compatibilidade estática:** CraftEngine 26.11 major 65 (Java 21), BetterModel 3.8.0-SNAPSHOT-553 major 69 (Java 25). Usar JDK/runtime compatíveis com os dois e Paper alvo; presença de classes NMS e declarativos Folia não confirma que Paper 26.4 ou todos os hooks funcionem. Não ampliar suporte por inferência.
+
+**Próxima pesquisa:** laboratório isolado do GiftSystem e Bedrock, depois aprofundar contratos de registries (item/block behavior, modelo, recipes, loot, pack) conforme tarefa. Reusar os resultados; apresentar provas por versão e não chamar hipótese de runtime confirmado. GoldenPot segue responsável pela integração operacional.
