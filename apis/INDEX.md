@@ -35,3 +35,7 @@ Consultar a ficha analítica primeiro e o inventário somente quando faltar assi
 
 ## Catálogos estáticos por lote — DRK-05 (19/12/2026)
 Para inventários extensos, utilizar o catálogo privado de APIs da biblioteca da equipe (prefixo `DRK-05_Catalogo_APIs`), com índice por arquivo e versões declaradas, hashes, metadados de dependência, classfiles e assinaturas públicas candidatas. O inventário privado não é publicado neste repositório: ele pode revelar a composição de uma infraestrutura. Não confundir identificação criptográfica, análise estática e teste de contrato. Localizar a ficha pela versão e pelo SHA-256, confirmar o contrato em fonte oficial e validar a integração em laboratório antes de promover um resultado para esta biblioteca pública de APIs. Preservar as fichas pequenas já registradas e atualizar somente as APIs necessárias às tarefas de cada projeto.
+
+
+## Dependências legadas
+- **MyPet 3.15.0 — LEGADO (19/12/2026):** preservar assinaturas e referências históricas somente para pesquisa/migração. Não adotar MyPet 4 como dependência nem incluir MyPet em novas integrações do EtherCraft; priorizar soluções próprias. [Decisão do projeto](../memories/EtherCraft_Site.md).
