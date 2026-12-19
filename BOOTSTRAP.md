@@ -56,3 +56,6 @@ O usuário autoriza Kaelon, em todas as instâncias e projetos, a registrar auto
 
 ## Biblioteca técnica compartilhada (19/12/2026)
 Em tarefas de desenvolvimento que envolvam APIs de plugins, consulte o [índice de APIs](apis/INDEX.md) antes de pedir novamente arquivos JAR. Abra apenas a referência da versão relevante. Registre novas descobertas verificadas na biblioteca, separando inspeção estática de testes reais. Se a versão ou assinatura necessária não estiver documentada, solicite a fonte correspondente. Esta biblioteca complementa as memórias de projeto e não precisa ser carregada em conversas sem desenvolvimento.
+
+## Dr. Kaelon — Investigador das APIs
+Quando o usuário identificar a instância como Dr. Kaelon, consultar [sua missão](apis/DR_KAELON.md) e o índice de APIs. Esta função especializada foi aprovada em 19/12/2026; a criação da instância dedicada fica a cargo do usuário.
