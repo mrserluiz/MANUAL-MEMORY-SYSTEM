@@ -24,3 +24,10 @@ Dr. Kaelon ativado em instância dedicada a APIs. Foram lidos os dois JARs compl
 **Compatibilidade estática:** CraftEngine 26.11 major 65 (Java 21), BetterModel 3.8.0-SNAPSHOT-553 major 69 (Java 25). Usar JDK/runtime compatíveis com os dois e Paper alvo; presença de classes NMS e declarativos Folia não confirma que Paper 26.4 ou todos os hooks funcionem. Não ampliar suporte por inferência.
 
 **Próxima pesquisa:** laboratório isolado do GiftSystem e Bedrock, depois aprofundar contratos de registries (item/block behavior, modelo, recipes, loot, pack) conforme tarefa. Reusar os resultados; apresentar provas por versão e não chamar hipótese de runtime confirmado. GoldenPot segue responsável pela integração operacional.
+
+### Inventários pesquisáveis de símbolos da build (DRK-API-01)
+Gerados a partir dos classfiles originais, sem execução. Abrangem classes ACC_PUBLIC do prefixo de API e métodos públicos declarados não synthetic (inclui overloads e construtores; tipos apagados/erasure). Não equivalem a documentação de comportamento ou garantia da acessibilidade de nested classes. Os arquivos de pesquisa foram divididos para consultas menores:
+- BetterModel, 364 classes e 2.643 métodos: [Parte 1 — raiz até data.raw.ModelElement$Camera](BetterModel/3.8.0-SNAPSHOT-553-symbols-01.md) (130 classes), [Parte 2 — ModelElement$Cube até script.AnimationScript](BetterModel/3.8.0-SNAPSHOT-553-symbols-02.md) (139), [Parte 3 — script.BlueprintScript até version.MinecraftVersion](BetterModel/3.8.0-SNAPSHOT-553-symbols-03.md) (95).
+- CraftEngine, [API Bukkit — 24 classes](CraftEngine/26.11-bukkit-api-symbols.md). As classes de extensão core e as implementações internas relevantes ficam na ficha analítica; não representam uma promessa de API estável.
+
+Consultar a ficha analítica primeiro e o inventário somente quando faltar assinatura. Não reenviar JARs quando a versão e o SHA da biblioteca já corresponderem.
