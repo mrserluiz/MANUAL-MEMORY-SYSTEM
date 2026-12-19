@@ -31,3 +31,7 @@ Gerados a partir dos classfiles originais, sem execução. Abrangem classes ACC_
 - CraftEngine, [API Bukkit — 24 classes](CraftEngine/26.11-bukkit-api-symbols.md). As classes de extensão core e as implementações internas relevantes ficam na ficha analítica; não representam uma promessa de API estável.
 
 Consultar a ficha analítica primeiro e o inventário somente quando faltar assinatura. Não reenviar JARs quando a versão e o SHA da biblioteca já corresponderem.
+
+
+## Catálogos estáticos por lote — DRK-05 (19/12/2026)
+Para inventários extensos, utilizar o catálogo privado de APIs da biblioteca da equipe (prefixo `DRK-05_Catalogo_APIs`), com índice por arquivo e versões declaradas, hashes, metadados de dependência, classfiles e assinaturas públicas candidatas. O inventário privado não é publicado neste repositório: ele pode revelar a composição de uma infraestrutura. Não confundir identificação criptográfica, análise estática e teste de contrato. Localizar a ficha pela versão e pelo SHA-256, confirmar o contrato em fonte oficial e validar a integração em laboratório antes de promover um resultado para esta biblioteca pública de APIs. Preservar as fichas pequenas já registradas e atualizar somente as APIs necessárias às tarefas de cada projeto.
