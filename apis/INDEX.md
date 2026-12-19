@@ -3,3 +3,6 @@ Referência transversal para todos os projetos e instâncias Kaelon. Consultar a
 - [BetterModel 3.8.0-SNAPSHOT-553 Paper](BetterModel/3.8.0-SNAPSHOT-553.md) — renderização, trackers, adaptação Bukkit.
 - [CraftEngine 26.11 Paper](CraftEngine/26.11.md) — itens, eventos e persistência de mobília.
 Escopo inicial: APIs relevantes ao GiftSystem, não catálogo exaustivo. Novas descobertas devem ampliar os registros com evidência e preservar histórico.
+
+## Instância especializada
+[Dr. Kaelon — Investigador das APIs](DR_KAELON.md): missão, responsabilidades e fluxo de investigação compartilhada.
