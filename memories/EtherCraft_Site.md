@@ -1194,3 +1194,8 @@ EtherCraft
     ├── novo fundo de livro
     └── mobile página esquerda → direita
 ```
+
+
+---
+# UPDATE — 18/12/2026 — Natal 2026 / coleção exclusiva
+Decisão do usuário: usar agora os ícones originais no site; posteriormente criar pack independente ethercraft_natal_2026 no CraftEngine, preservando 2025. Recebidos 13 itens de inventário e versão 64x64 da lança. Materiais/encantamentos propostos, não aprovados definitivamente: chapéu LEATHER_HELMET Proteção IV; peitoral/calça/botas diamante Proteção IV (botas Peso Pena IV); espada diamante Afiação V; lança DIAMOND_SPEAR a validar; maça MACE Densidade V; picareta diamante Eficiência V Fortuna III; pá/enxada diamante Eficiência V; panetone BREAD, chocotone COOKIE, chocolate quente HONEY_BOTTLE. Durabilidade III e Remendo opcionais; GoldenPot encantamentos futuros. Lore exclusiva Natal 2026, nome personalizado, remetente/destinatário e mensagem do site no presente entregue; integração ainda não implementada. Armadura equipada requer texturas próprias. Java/Bedrock via CraftEngine/EtherTexture. Catálogo atual mantém oito opções autorizadas; pá, enxada e alimentos ainda sem decisão de elegibilidade. PNGs preparados para assets/images/eventos/amigo-secreto/2026/: 01 capacete, 02 peitoral, 03 calça, 04 botas, 0A espada, 0B picareta, 0C lança, 0D maça (chave legada MARTELO), pa, enxada, panetone, chocotone, chocolate-quente. Upload binário pendente; não alterar sorteio ou regras nesta etapa.
