@@ -1,5 +1,28 @@
 # EtherCraft — site publicado em https://ethercraftmc.web.app/
 
+UPDATE > 20/12/26 - K-20261220-encerramento-mobile
+
+## Encerramento da instância — site, ZioIA e Natal 2026
+
+### Domínio e contas
+
+- O Firebase Authentication agora autoriza ethercraftmc.web.app e mrserluiz.github.io. K conferiu ambos no console. O projeto ethercraft-378c3 continua compartilhado, com as mesmas contas, vínculos e inscrições. Preservar o GitHub Pages e o app antigo. No novo endereço, entrar com a mesma conta e conceder as permissões novamente. Não pedir nova inscrição.
+- A captura do celular de Sergio mostra “Inscrição confirmada!” no Amigo Secreto no novo domínio. Confirma essa inscrição. Instalação em modo independente e recebimento com o aplicativo fechado ainda precisam de teste.
+- Última publicação confirmada nesta instância abaixo. O GitHub e o Hosting não tinham sincronização automática. Antes de publicar, conferir a versão ativa e o main mais recente para preservar alterações de outras instâncias. Usar a rotina docs/hosting-ethercraft.md em cópia limpa, somente Hosting do site ethercraftmc. Manter recursos gratuitos. Preferir GitHub e testes locais para ajustes comuns. Reservar Opera para operações complexas como Firebase.
+
+### Interface e avisos
+
+- [Commit 15c30e2](https://github.com/mrserluiz/EtherCraft/commit/15c30e298d34aba3c5f3c96948c5603a554e832b) em js/mobile-app.js. Diálogo centralizado, cabeça da Zio com a textura do evento, fonte EtherCraft Minecraft e botões pixelados inclusive para avisos. Convite no máximo semanal por armazenamento local. Sintaxe e métricas da fonte conferidas. Chromium local indisponível. Publicação dessa mudança no Hosting e conferência visual no celular pendentes nesta instância.
+- Chaves Web Push geradas no Firebase. Cadastro pelo botão do evento e recepção por ether-notify.js. Nunca exibir ou registrar tokens nas memórias. Apenas o último aparelho cadastrado por conta recebe o aviso no desenho atual.
+- Em server/natal-push, atualizar o link antigo para https://ethercraftmc.web.app/js/modules/amigo-secreto/index.html e verificar o emissor privado Node 22, ainda sem operação contínua confirmada. Seguir README, testar apenas a conta autorizada com o aplicativo fechado e conferir chegada e destino ao tocar. Aceitação pelo FCM não comprova entrega. Avisar quando o par estiver disponível.
+
+### Evento e servidor
+
+- Decisão final em horário de Brasília. Formar pares a partir de quatro inscritos, depois a cada dois novos participantes. Revelar o destinatário assim que houver par para escolher três presentes com mensagem de até 120 caracteres por presente. Encerrar inscrições em 24/12/2026 às 23h55. Zio presenteia quem sobrar e completa escolhas faltantes por sorteio. Entrega debaixo da árvore em 25/12 às 00h. Descartar a proposta de só revelar todos os pares às 23h55.
+- Sergio validou a abertura real EXPLOBOOM em Java e Bedrock, com o equipamento surgindo no centro. BetterModel xmas_gift_00 vermelho, 02 verde, 03 azul, 04 roxo e 05 rosa. Tampa a 0,50 s, explosão a 0,90 s e entrega exclusiva a 3 s. Distinguir a prévia distante do BetterModel da abertura pela ZioIA.
+- Artefatos de referência incluem Exploboom-BetterModel.zip (pacote original da conversa), ZioCaixaLab-1.2.0.jar para demonstração, zioia-0.5.6.5-TEST.jar para a nova regra de três presentes e EtherCraft-Amigo-Secreto-2026.zip para divulgação. Conferir links das artes antes de divulgar. A versão 5.6.5 teve simulações. Confirmar JAR ativo, event.enabled, configuração salva no painel e regras compatíveis antes de considerar a entrega tripla validada em produção.
+- Área administrativa restrita. Separar ZioLabs/Eventos-Natal2026AmigoSecreto das consultas em Eventos. Reinício do laboratório deve voltar à primeira etapa sem reentregar presentes nem apagar registros oficiais.
+
 UPDATE > 20/12/26 - K-20261220-hosting-publicado
 
 Sergio escolheu ethercraftmc após a indisponibilidade de ethercraft e autorizou o Cloud Shell. Site adicional ethercraftmc criado no projeto ethercraft-378c3. K publicou 117 arquivos do [commit ae28244](https://github.com/mrserluiz/EtherCraft/commit/ae28244fc03aef0d96b24f6ad41d5ea01fbfe093) apenas no Hosting. Console confirmou release. No Opera, início → Eventos → Amigo Secreto → convite ao login funcionaram sem imagens quebradas detectadas. Preservados o GitHub Pages e o PWA antigo. Ainda falta validar login autenticado, instalação e push na nova origem. Repetir o build e deploy nas atualizações, sem sincronização automática por enquanto. Este registro substitui o endereço proposto e o estado pendente do registro anterior.
