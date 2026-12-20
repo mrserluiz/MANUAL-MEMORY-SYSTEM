@@ -241,3 +241,7 @@ Modelos do pacote `Exploboom-BetterModel.zip` a partir de `Xmas_Gift_open.bbmode
 
 **Próxima etapa.** Confirmar a retirada do complemento temporário após o teste e revisar a configuração de produção e as inscrições. Manter o laboratório administrativo em ZioLabs → Eventos-Natal2026AmigoSecreto e as consultas em Eventos. O teste visual está aprovado. A publicação do evento oficial continua pendente.
 <END UPDATE>
+
+UPDATE > 20/12/2026 - incidente de comando /zio
+Usuário relata que Zio deixou de responder via /zio; captura mostra saudação anterior e entrada /zio perguntar oi, sem comprovar execução ou erro específico. Prioridade: recuperar conversa pública. Verificar versão instalada, registro e aliases de /zio, conflito com outros plugins, permissões, logs, despacho de subcomandos e estado da inferência. Testar /zio oi, /zio perguntar oi e /zioia:zio oi (namespace sujeito ao plugin.yml real), comparar Java/Bedrock. Preservar /zioia administrativo e /ziobot Discord, chat local condicionado à proximidade. Não presumir causa nem alterar versão antes de inspecionar código e logs. Estado: incidente aberto, sem correção aplicada.
+<END UPDATE>
