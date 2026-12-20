@@ -1,3 +1,13 @@
+# EtherCraft — continuidade do site e aplicativo em dois endereços
+
+UPDATE > 20/12/26 - K-20261220-hosting-ethercraft
+
+Sergio decidiu manter https://mrserluiz.github.io/EtherCraft/ e o aplicativo já instalado funcionando, sem redirecionamento obrigatório. Objetivo de divulgação: ethercraft.web.app, se disponível, usando apenas recursos gratuitos. Mesma base de código, Firebase Authentication, Firestore, perfis, vínculos e inscrições. Sessões, instalação e permissão de notificações são específicas de cada origem. Não exigir reinstalação dos usuários antigos.
+
+K preparou o [build separado do Firebase Hosting](https://github.com/mrserluiz/EtherCraft/commit/0225ba6ec97520db5d63a9cdbfe369ea2fcbebcb) para o projeto ethercraft-378c3. Teste local parcial de caminhos, manifesto e sintaxe. Ainda não houve reserva do nome nem implantação. Próxima etapa: criar o site adicional autenticado, publicar e testar login, aplicativo, eventos e avisos nos dois endereços. A sincronização automática permanece pendente. Não divulgar o novo endereço antes da confirmação. Ver [instruções](https://github.com/mrserluiz/EtherCraft/blob/main/docs/hosting-ethercraft.md).
+
+<END UPDATE>
+
 # Handoff — publicação do catálogo na Wiki
 
 UPDATE > 15/12/26 - M002D
