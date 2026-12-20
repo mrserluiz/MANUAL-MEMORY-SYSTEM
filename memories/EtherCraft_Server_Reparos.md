@@ -50,3 +50,9 @@ PARÂMETROS APROVADOS: raio 5 blocos, 8 animais soltos/chunk, 10 minutos, autom�
 REQUISITO CRÍTICO: reconhecer cercados FECHADOS mesmo quando o animal está a mais de 5 blocos de uma cerca; não apagar fazendas grandes, montarias, entidades de plugins, NPCs ou EtherPark. Manter cavalos-esqueleto fora da limpeza; Theosis 1.3 possui montaria Warsteed baseada em SkeletonHorse e cavalos vanilla de tempestade devem ser preservados.
 ENTREGA LOCAL: EtherFauna_preview_v0.2.sk, rascunho conservador SOMENTE PREVIEW (apply bloqueado), analisa apenas world e vaca/ovelha/porco/galinha/cabra/coelho, exclui nomeados e próximos de cerca, calcula excedentes por chunk; NÃO reconhece ainda cercado fechado/GP/PDC, portanto não pode remover entidades. Não foi testado/recarregado no Paper, pode requerer ajuste de sintaxe. Arquivo entregue na conversa, não publicado no repositório nem instalado no servidor. Evitar coexistência com script antigo que registre /faunaclear.
 PRÓXIMOS PASSOS: validar sintaxe no Skript 2.15.2 e log de /sk reload, comparar preview em local real, implementar detecção robusta de cercados fechados e vínculo de plugins, depois homologar apply e ciclo automático.
+
+
+## UPDATE 20/12/2026 — EtherFauna 0.3
+Decisão do administrador que substitui o requisito anterior de recinto fechado. Uma única cerca a até 5 blocos do animal basta, inclusive no cocho. O centro de cercados grandes precisa de cercas próximas. Paredes e telhados sozinhos não garantem proteção. Tutorial da ZIO ainda PENDENTE de criação, inclusão e teste.
+Versão experimental .sk entregue para homologação. Só world, 8 soltos por chunk, claim GP comum informativa, regiões locais WG e claims administrativas preservadas. Preview, teste de uma remoção, apply e ciclo opcional de dez minutos com teto de 60, desligado ao recarregar. Sem bloqueio de cavalos. Não testado no Paper. Conferir FixLag Smart Clear e vínculos externos antes de ativar.
+<END UPDATE>
