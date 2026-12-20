@@ -32,3 +32,13 @@ BASE: conversa de manutenção; Paper 1.21.11, build 46 no log. Configurações 
 - Próximo passo: obter JAR exato do Theosis e arquivos de idioma/receitas; mapear registro de itens, PDC, encaixes, efeitos, comandos e drops; testar em ambiente isolado antes de alterar economia ou produção.
 
 <END UPDATE>
+
+
+## UPDATE — 20/12/2026 — K-20261220-etherfauna
+SESSÃO: retomada EtherCraft, controle de fauna e cavalos-esqueleto.
+OBJETIVO: permitir ClearLaggEnhanced sem prejudicar fazendas, NPCs, montarias ou EtherPark; controlar animais de fazenda soltos e impedir geração artificial excessiva de cavalos-esqueleto sem eliminar a raridade vanilla durante tempestades.
+DECISÕES DO USUÁRIO: preservar cavalo-esqueleto natural de tempestades e geração administrativa; bloquear apenas origem artificial atribuível ao AeternumSeasons após confirmação. NÃO usar skeleton-horse-thunder-spawn-chance: 0.0; NÃO instalar protótipo EtherFauna anterior que bloqueava toda geração.
+PROPOSTA NÃO HOMOLOGADA: EtherFauna com preview/apply, raio inicial 10 blocos de cercas, até 6 animais soltos por chunk, máximo 60 remoções por ciclo, intervalo de 10 minutos e automático desativado. Preservar nomeados/domesticados e entidades de plugins e atrações; validar proteção real antes de exclusão.
+VERIFICADO: repositório MANUAL-MEMORY-SYSTEM e memória canônica do AeternumSeasons-CustomETHER lidos via GitHub; manual do Aeternum descreve engenharia reversa histórica 4.5, não comprova mecanismo de spawn na 4.7. Busca GitHub por SKELETON_HORSE e migration no repositório Aeternum não retornou resultados; ausência não prova inexistência.
+PENDENTE: obter JAR/config efetivos do AeternumSeasons 4.7 e três arquivos ClearLaggEnhanced (config.yml, module/entity-clearing/config.yml, module/mob-limiter/config.yml); localizar origem exata dos cavalos e validar regras no Paper. Não houve modificação no servidor ou teste de execução.
+PRÓXIMA AÇÃO: inspecionar configs e classes de spawn, separar invocação plugin/armadilha vanilla, preparar Skript seguro com preview e testes antes de ativar remoção.
