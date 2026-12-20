@@ -34,3 +34,8 @@ PRÓXIMO PASSO: auditar addon EtherNPCplus e API do NpcPlugin, reproduzir falha 
 - **Dependência:** EtherFauna precisa reconhecer cercados fechados, inclusive animais no centro de recintos grandes, além do raio de 5 blocos de cercas. Validar proteção de claims e integrações antes da limpeza automática.
 - **Parâmetros decididos:** raio 5 blocos; 8 animais soltos por chunk; 10 minutos; preview inicial; limpeza automática somente após homologação.
 - **Consulta futura:** ao perguntar quais tutoriais faltam, incluir este como **pendente**, salvo confirmação posterior de criação, adição e teste.
+
+
+## UPDATE 20/12/2026 — EtherFauna 0.3
+Decisão do administrador que substitui o requisito anterior de recinto fechado. Uma única cerca a até 5 blocos do animal basta, inclusive no cocho. O centro de cercados grandes precisa de cercas próximas. Paredes e telhados sozinhos não garantem proteção. Tutorial da ZIO ainda PENDENTE de criação, inclusão e teste.
+<END UPDATE>
