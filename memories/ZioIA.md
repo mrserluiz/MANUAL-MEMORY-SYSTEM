@@ -222,3 +222,22 @@ Protocolo lúdico de prisão ZioSupport: usuário deseja que Zio convoque guarda
 UPDATE > 14/12/26 - M001I
 Decisão do usuário: X-Ray confirmado deve resultar em Confisco Total de Bens, não apenas dos minérios ilícitos; alternativa ao banimento imediato. Escopo proposto, ainda a aprovar: inventário, armaduras, mão secundária, Ender Chest, mochilas, acessórios e armazenamento comprovadamente exclusivo do infrator; preservar bens de terceiros, emblemas, conquistas, identidade e construções; saldo bancário pendente. Proposta de reincidência: primeiro confisco e advertência, segundo confisco e 15 min calabouço, terceiro confisco e 60 min, quarto confisco e suspensão 24h, quinto revisão humana para ban permanente. Exigir evidência confiável, revisão administrativa antes de confisco total até política explícita de autonomia, backup restaurável privado, auditoria e proteção de bens compartilhados. Não executar por mera suspeita ou alerta isolado. Fala proposta do guarda: 'Você foi condenado por mineração ilícita contra as leis do Reino de EtherCraft. Todos os seus bens serão confiscados.' ZioSupport responsável; nenhum código alterado. Escopo exato, penas progressivas e integrações pendentes de aprovação.
 <END UPDATE>
+
+UPDATE > 20/12/26 - M001J
+
+## EXPLOBOOM aprovada no Java e no Bedrock
+
+Sessão K-20261220-zioia-exploboom · EtherCraft · Amigo Secreto, Natal 2026
+
+**Marco do projeto.** Sergio confirmou em jogo que a abertura real do presente funcionou nas duas plataformas com a ZioIA V5.6.3 (`zioia-0.5.6.3-TEST.jar`). A animação criada no Blockbench chegou ao jogador Bedrock pelo servidor compartilhado com Java. O teste reuniu o móvel do CraftEngine, a animação do BetterModel e a entrega coordenada pela ZioIA, com Geyser e Floodgate no acesso Bedrock.
+
+**O que Sergio validou.** A abertura aconteceu onde a caixa foi colocada. A tampa voou, o som e as partículas acompanharam a explosão, o equipamento surgiu do centro e a recompensa chegou ao inventário da conta destinatária. A caixa verde foi a referência do teste Bedrock. A confirmação cobre a abertura testada. Não houve registro individual de todas as cores nem de tentativa de retirada por terceiro no servidor.
+
+**Referência para futuras animações.** O comando `/bm test <modelo> exploboom <jogador>` serve para visualizar o modelo. O BetterModel v3 consultado posiciona essa prévia dez blocos à frente por padrão. Na abertura real, a ZioIA usa a localização do móvel e ajusta a altura em 0,38 bloco. A sequência prevista lança a tampa em 0,50 s, revela o equipamento em 0,90 s e conclui a entrega em 3 s. Tempos de referência da implementação, sem cronometragem em jogo.
+
+Modelos do pacote `Exploboom-BetterModel.zip` a partir de `Xmas_Gift_open.bbmodel` — vermelho `xmas_gift_00`, verde `xmas_gift_02`, azul `xmas_gift_03`, roxo `xmas_gift_04` e rosa `xmas_gift_05`.
+
+**Como repetir o teste.** K preparou o complemento temporário `ZioCaixaLab-1.0.0.jar` para a versão 0.5.6.3-TEST. Com o debug de eventos ativo e a conta autenticada online, usar `ziocaixa NICK_EXATO` no console. O complemento limita a emissão a uma caixa por UUID e usa o fluxo de abertura da ZioIA sem repetir o sorteio. Colocar a caixa no chão e interagir agachado. O comando antigo `/zioia evento teste` entrega a picareta diretamente e não exercita a abertura.
+
+**Próxima etapa.** Confirmar a retirada do complemento temporário após o teste e revisar a configuração de produção e as inscrições. Manter o laboratório administrativo em ZioLabs → Eventos-Natal2026AmigoSecreto e as consultas em Eventos. O teste visual está aprovado. A publicação do evento oficial continua pendente.
+<END UPDATE>
