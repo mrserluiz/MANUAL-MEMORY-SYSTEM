@@ -1,3 +1,11 @@
+# EtherCraft — site publicado em https://ethercraftmc.web.app/
+
+UPDATE > 20/12/26 - K-20261220-hosting-publicado
+
+Sergio escolheu ethercraftmc após a indisponibilidade de ethercraft e autorizou o Cloud Shell. Site adicional ethercraftmc criado no projeto ethercraft-378c3. K publicou 117 arquivos do [commit ae28244](https://github.com/mrserluiz/EtherCraft/commit/ae28244fc03aef0d96b24f6ad41d5ea01fbfe093) apenas no Hosting. Console confirmou release. No Opera, início → Eventos → Amigo Secreto → convite ao login funcionaram sem imagens quebradas detectadas. Preservados o GitHub Pages e o PWA antigo. Ainda falta validar login autenticado, instalação e push na nova origem. Repetir o build e deploy nas atualizações, sem sincronização automática por enquanto. Este registro substitui o endereço proposto e o estado pendente do registro anterior.
+
+<END UPDATE>
+
 # EtherCraft — continuidade do site e aplicativo em dois endereços
 
 UPDATE > 20/12/26 - K-20261220-hosting-ethercraft
