@@ -24,3 +24,13 @@ DECISÕES E REQUISITOS FUTUROS: refinar EtherNPCplus para separar seleção de a
 PENDENTE: verificar código e versão real do NpcPlugin e do addon; identificar semântica do Target Predicate, prioridade de Goals e formato de persistência. Antes de editar dados, fazer backup e parar servidor; preservar skin, posição e demais configurações. Não há confirmação de recuperação do NPC nesta conversa.
 PRÓXIMO PASSO: auditar addon EtherNPCplus e API do NpcPlugin, reproduzir falha em NPC de teste e validar filtro de hostis, limite territorial, retorno ao posto e ausência de regressão no tutorial em Java/Bedrock.
 <END UPDATE>
+
+
+## PENDÊNCIA DE TUTORIAL — 20/12/2026 — ZIO / FAUNA
+- **Título:** Criação e Migração de Animais — proteção por cercas.
+- **Status:** PENDENTE / NÃO IMPLEMENTADO. Não há confirmação de criação, publicação na Wiki ou instalação em NPC; não marcar como concluído até teste e confirmação.
+- **Mensagem da ZIO:** manter animais de fazenda perto de cercas ou dentro de cercados; telhados, paredes e blocos comuns não garantem proteção contra migração/desaparecimento de fauna excedente. Animais nomeados, domesticados e vinculados a jogadores recebem proteção especial.
+- **Implementação prevista:** tutorial inicial da ZIO no porto e artigo Wiki > Mecânicas; evitar prometer transporte físico de animais, pois remoção por controle populacional não é teleporte.
+- **Dependência:** EtherFauna precisa reconhecer cercados fechados, inclusive animais no centro de recintos grandes, além do raio de 5 blocos de cercas. Validar proteção de claims e integrações antes da limpeza automática.
+- **Parâmetros decididos:** raio 5 blocos; 8 animais soltos por chunk; 10 minutos; preview inicial; limpeza automática somente após homologação.
+- **Consulta futura:** ao perguntar quais tutoriais faltam, incluir este como **pendente**, salvo confirmação posterior de criação, adição e teste.
