@@ -1,5 +1,15 @@
 # ZioIA / Zio.Bot-DSEth — memória de continuidade
 
+UPDATE > 22/12/26 - K-20261222-site-zio
+
+## Divisão de responsabilidades aprovada por Sergio
+
+- A Wiki do EtherCraft é a biblioteca da ZioIA. Ela consulta as mecânicas e a história do mundo para explicar aos jogadores, com a voz da personagem, como jogar. Se faltar informação, sinalizar a lacuna para revisão da Wiki e evitar inventar regras.
+- O site executa as regras de eventos e sorteios em código simples, independente do Minecraft e da IA. Cuida de inscrições, prazos, sorteios e definição de recompensas. Ambos os domínios devem consultar o mesmo registro no Firebase. Um evento tem um único resultado compartilhado.
+- A ZioIA lê o resultado autorizado, confere o destinatário e o UUID, entrega no servidor e registra a entrega ou pendência para evitar duplicação. Se faltar resultado, aguarda. Não sorteia, refaz pares, decide prêmios nem controla o calendário. Reservar seus recursos para interação e tarefas próprias do servidor.
+- Esta decisão substitui orientações anteriores que atribuíam o sorteio à ZioIA. No Natal, a Zio pode figurar como remetente na história mesmo quando o site define o presente.
+- Estado em 22/12/2026 — [PR #2](https://github.com/mrserluiz/EtherCraft/pull/2) em rascunho. A versão 0.5.6.5 examinada ainda contém sorteio em Natal.fetch. Pendente validar a versão instalada, adaptar o plugin, validar regras e ativar a execução do site sem dois sorteadores simultâneos. Não considerar a migração publicada.
+
 UPDATE > 14/12/26 - M001A
 SESSÃO: K-20261214-zioia
 BASE: mrserluiz/Zio.Bot-DSEth, branch zioia-engine, árvore 902ac7c9df13516ab15b31f38641da262475f69f. POM e plugin.yml confirmam 0.5.3-TEST.
