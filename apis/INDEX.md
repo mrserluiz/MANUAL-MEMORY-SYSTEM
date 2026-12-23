@@ -39,3 +39,11 @@ Para inventários extensos, utilizar o catálogo privado de APIs da biblioteca d
 
 ## Dependências legadas
 - **MyPet 3.15.0 — LEGADO (19/12/2026):** preservar assinaturas e referências históricas somente para pesquisa/migração. Não adotar MyPet 4 como dependência nem incluir MyPet em novas integrações do EtherCraft; priorizar soluções próprias. [Decisão do projeto](../memories/EtherCraft_Site.md).
+
+
+## BetterHud — fonte oficial viva (23/12/2026)
+- [Repositório oficial — toxicity188/BetterHud](https://github.com/toxicity188/BetterHud): fonte primária para consulta da API, código e contratos.
+- [Wiki oficial](https://github.com/toxicity188/BetterHud/wiki) e [releases oficiais](https://github.com/toxicity188/BetterHud/releases).
+- Consultar a versão/tag correspondente ao plugin instalado; não exigir novo JAR para consultas cobertas pela fonte oficial. Solicitar artefato apenas quando necessário para verificar divergências de build ou comportamento.
+- Aplicação inicial: EtherUI HUD, barra sazonal do AeternumSeasons, moedas à direita, campo esquerdo reservado, mana futura e integração CraftEngine/Geyser.
+- Status: referência oficial cadastrada; contratos específicos, compatibilidade e runtime Java/Bedrock ainda não validados.
