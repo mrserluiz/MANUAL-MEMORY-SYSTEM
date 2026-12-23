@@ -1,5 +1,29 @@
 # ZioIA / Zio.Bot-DSEth — memória de continuidade
 
+UPDATE > 22/12/2026 — K-20261222-zioia-validacao
+
+## Relatório para a instância ZioIA • 0.5.7.1-TEST
+
+**Parecer: validação parcial.** A versão declarada no [módulo zioia](https://github.com/mrserluiz/Zio.Bot-DSEth/tree/zioia-engine/zioia) coincide no pom.xml e no src/main/resources/plugin.yml. O projeto da raiz é outro bot. Não há confirmação de qual JAR está ativo hoje. Referências dos blobs revisados em src/main/java/br/ethercraft/zioia: Wiki.java dcc8ec93b655c1b02c9fc4dca2ce174049ddbcae, EventService.java 2f14eb89f4685f5deceb757ea38639241327a513.
+
+### Incidente e regressão da Wiki
+
+- Em 20/12, latest(20261220-215552).log, Paper 26.3 build 273, Java 25: PlugManX falhou ao habilitar 0.5.7-TEST às 18h53 e 18h54. URI.create recebeu null em Wiki.base:18 via construtor:17 e Engine.onEnable:127. A chave de origem não foi identificada. O erro de pintura do CraftEngine é independente.
+- Na 0.5.7.1, o construtor fornece padrões para as duas URLs. Teste isolado do método base extraído do fonte em Java 21: 10/10. Null, vazio, espaços, HTTP, HTTPS incompleto, credenciais, consulta e fragmento retornaram o padrão. Os dois endereços HTTPS válidos mantiveram o caminho sem barra final. Isso cobre a exceção observada nesse método. Não houve build integral, acesso real à Wiki ou execução no Paper nesta revisão.
+- Próximo teste: iniciar em homologação com configuração anterior e com URLs ausentes. Conferir /zioia status e /zio oi sem OP. Simular indisponibilidade de ethercraftmc.web.app, testar mrserluiz.github.io/EtherCraft por categoria e cache com ambos indisponíveis.
+
+### Eventos e entrega
+
+- EventService.java restringe a ação sortear examinada a depuração com permissão administrativa. O fluxo de entrega lê sorteado e sorteadoUid. Isso não certifica todos os caminhos do plugin. Não foi possível verificar Natal.java no caminho consultado.
+- **Pendência de produção:** o fluxo eventRewards ainda escolhe PICARETA quando finalizado é falso. Conferir se pode reservar antes da decisão do site. Pela divisão aprovada, aguardar o prêmio explícito do site, inclusive quando ele aplicar um padrão. Testar resultado ausente, escolha pendente, UUID divergente, inventário cheio e repetição após reinício. Exigir zero entrega antecipada e uma única entrega válida. Não habilitar dois sorteadores.
+
+### Prova e novas builds
+
+- Boletim relatado da V5.7.0: 8/10. Meta 9/10 por disciplina. A nota da 0.5.7.1 permanece em aberto. Repetir perguntas inéditas sobre montagem do barril, envase, envelhecimento e como conferir o ponto da bebida. Conferir a Wiki antes de dar prazos ou ingredientes. Registrar lacunas e testar seguimentos em Java e Bedrock.
+- Em cada nova build registrar versão declarada, commit, hash do JAR efetivamente instalado, ambiente, resultados acima e decisão de homologação. Anexar apenas evidência sem credenciais ou dados pessoais. Priorizar o teste de recompensa pendente antes da liberação de Natal.
+
+<END UPDATE>
+
 UPDATE > 22/12/26 - K-20261222-site-zio
 
 ## Divisão de responsabilidades aprovada por Sergio
