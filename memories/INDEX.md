@@ -41,6 +41,7 @@ Para registrar ou retomar uma conversa, use o [protocolo de sessões](../PROTOCO
 | EtherCraft — Lore & Mitologia | [EtherCraft_Lore](EtherCraft_Lore.md) | Cânone, Valquírias, deuses, tradições e história do universo |
 
 | EtherCraft — EtherDragon e Natal 2026 | [EtherDragon_Natal_2026](EtherDragon_Natal_2026.md) | Evento multiplayer, BetterModel, Blockbench, partículas e planejamento natalino |
+| Trailer 02 — EtherCraft: Aventuras são melhores juntos | [Storyboard](Trailer_02_Aventuras_sao_melhores_juntos.md) | Campanha de 30 segundos; roteiro, cenas, narração da Zio e checklist de produção |
 
 | Zio.Bot-WAEth | [Memória Zio.Bot-WAEth](Zio.Bot-WAEth.md) | Agente de anúncios WhatsApp; GitHub + SQLite; planejamento |
 
