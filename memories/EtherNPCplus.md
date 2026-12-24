@@ -51,3 +51,15 @@ PRÓXIMO PASSO: com backup e servidor parado, retirar JAR EtherGuardNorth antigo
 VÍNCULOS: [Tutorial da Zio](Zio_Tutorial.md), registro M001B, que preserva incidente anterior distinto.
 
 <END UPDATE>
+
+UPDATE > 24/12/26 - 11:56 BRT - M001B
+SESSÃO: K-20261224-retorno-adm-cerimonia
+PROJETO E OBJETIVO: proposta de recepção temporária para uma antiga administradora que retorna ao EtherCraft; desfile entre via principal de Armênia e castelo com soldados, estandartes e fogos.
+BASE: EtherNPCplus M001A; contexto relatado pelo usuário nesta sessão. Sem acesso direto ao servidor ou mapa da avenida.
+AUTORIA E ORIGEM: usuário solicitou a cerimônia e exigiu remoção completa após o evento; planejamento técnico proposto por Kaelon, ainda não instalado nem validado.
+DECISÕES E MOTIVOS: usar montagem transitória com NPCs marcados como exclusivos do evento, fileiras de guardas, estandartes rastreáveis e salvas de fogos disparadas ao longo do percurso. Preservar NPCs e construções existentes, decorações sazonais e demais mundos; incluir limpeza pontual e reversão segura. É uma proposta de implementação, ainda sujeita à aprovação do desenho exato.
+VALIDADO: memória EtherNPCplus 1.3.0 descreve integração NpcPlugin-Paper, orientação individual e comandos existentes; não confirma instalação atual no servidor. Nenhum comando foi executado in-game.
+PENDENTE: saber nome/apelido para anúncio, posições da via principal e do castelo, número/posições de guardas e cores heráldicas; verificar versão dos plugins instalados e mecanismo efetivo de spawn, fogos e remoção sem apagar entidades preexistentes.
+PRÓXIMO PASSO: mapear portão, avenida e entrada do castelo; definir evento nomeado e preparar sequência de montagem, início e desmontagem testável, preferencialmente em lote e com backup de blocos alterados.
+VÍNCULOS: EtherNPCplus M001A; Servidor_Reparos.md (precauções WorldEdit).
+<END UPDATE>
