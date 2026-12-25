@@ -6,7 +6,7 @@ Zio: voz feminina jovem, PT-BR, gamer, expressiva. K-aura: responsável pelas di
 
 ## Dicionário ElevenLabs
 
-Grafias do teste aprovadas pelo usuário, exceto Minecraft:
+Dicionário V1.0 — grafias aprovadas pelo usuário:
 
 | Original | Síntese |
 |---|---|
@@ -19,8 +19,9 @@ Grafias do teste aprovadas pelo usuário, exceto Minecraft:
 | Bedrock | Bédrock |
 | Java | Djáva |
 | Frosty Foxes | Frósti Fóksiz |
+| Minecraft | Minecraft |
 
-Minecraft: pendente. Maincréft produziu som de 'mãe crefte'. Usuário testará grafia original repetida: `[excited] Três novas capas chegando no Minecraft, **Minecraft**, **Minecraft**.` Aguardar retorno antes de homologar.
+Minecraft: grafia original homologada pelo usuário. Não usar Maincréft, que produziu som de 'mãe crefte', nem outras adaptações.
 
 ## Fluxo
 
