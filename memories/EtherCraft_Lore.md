@@ -2,6 +2,12 @@
 
 ## UPDATES
 
+UPDATE > 26/12/26 - M031-WIKI-MITOLOGIA
+
+DIRETRIZ DO USUÁRIO: substituir a categoria principal Economia da Wiki por Mitologia e transferir os artigos econômicos para Mecânicas, na área/subcategoria Mecânicas de Economia. Estrutura mitológica sugerida e recebida positivamente: Primordiais, Deuses da Natureza, Deuses da Humanidade, Campeões Divinos, Valquírias, Povos Originários, Crônicas e Lendas, Cultos e Santuários, Relíquias Divinas. Campeões podem ter ficha narrativa em Mitologia e ficha de combate no Bestiário, interligadas por artigos relacionados; evitar spoilers. Nenhum artigo, código ou categoria efetivamente alterado nesta sessão.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - M030-ERAS-SANDBOX
 
 APROVAÇÃO DO USUÁRIO: gostou da divisão narrativa em etapas, exigindo alinhamento ao estilo sandbox do Minecraft. Proposta de organização: I Era dos Aventureiros (povos, reinos, tradições); II Laços Divinos (amizades, festivais); III Campeões (semideuses e gemas); IV Ecos do Passado (ruínas, relíquias, pistas); V Guerras Esquecidas (revelações, expedições e acontecimentos coletivos); VI Última Memória (ato final de Odin, muito distante). Eras como progressão narrativa global, não sequência rígida de missões individuais. Sugestões de design: exploração em qualquer ordem quando coerente; missões e cultos opcionais, múltiplos meios de descobrir pistas, respeitar quebra/construção e liberdade dos templos (M007/M008), preservar a jogabilidade de quem ignora a narrativa e acesso tardio a memórias/cinemáticas; usar pré-requisitos apenas onde causalidade narrativa exigir. Não estabelecer datas, requisitos obrigatórios, quantidade de missões, tecnologia ou eventos implementados. Nenhuma alteração de código.
