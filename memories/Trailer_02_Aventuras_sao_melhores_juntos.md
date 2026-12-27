@@ -160,3 +160,17 @@ porto e chegada são nomes arbitrários. Selecionar região do trigger via World
 6. Gravar sequência pescadora/navio/Zio e montar transição para portões.
 
 <END UPDATE>
+
+
+## UPDATE — 2026-12-27 — EtherStudio v0.3.6 homologação
+
+- v0.3.3-anglefix: usuário confirmou que goto reproduz exatamente o ângulo registrado, mas preview ainda divergia. Captura/armazenamento validados; falha isolada na reprodução.
+- v0.3.4-previewfix: leitura/aplicação direta de yaw/pitch via Bukkit durante interpolação e uso da localização original nos pontos. Usuário aprovou o resultado do preview. Catmull-Rom preservado. Esta versão é a referência funcional do motor cinematográfico.
+- v0.3.5-smartchat: adicionou menu suggest_command, tooltips e autocompletar contextual via TabCompleteEvent/skript-reflect. Teste visual mostrou tags <suggest command:...> impressas literalmente, ocupando espaço excessivo; tooltips funcionavam.
+- v0.3.6-compactchat: substituiu formatação do menu por tellraw nativo, comandos ocultos, preenchimento sem execução automática, botões agrupados em quatro linhas. Usuário aprovou o resultado (“perfeito”). Preservar motor v0.3.4 e interface v0.3.6 nas próximas builds.
+- Menu: CAM N — Editor; [Visualizar] [Reposicionar] [Ângulo]; Rotação: [Smooth] [Lock] [Late] [Early]; [Permanência] [Preview] [Finalizar].
+- Autocompletar contextual previsto para rotas, pontos, triggers, jogadores e modos. Não há confirmação específica de todos os casos de TAB; testar separadamente.
+- Arquivo de referência entregue: EtherStudio-v0.3.6-compactchat/EtherStudio.sk. Este UPDATE documenta o histórico, não versiona o código-fonte.
+- Próximo passo: validar trigger com ator e cameraman independentes, delay e filmagem definitiva; gravar pescadora/navio/Zio. Não alterar motor homologado sem necessidade.
+
+<END UPDATE>
