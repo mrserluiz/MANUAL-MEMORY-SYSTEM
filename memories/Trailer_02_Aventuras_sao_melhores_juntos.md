@@ -108,3 +108,55 @@ A narrativa começa com solidão e nostalgia, transforma-se em convite com a abe
 **Filmagens:** a executar/selecionar.  
 **Narração:** texto definido; geração e revisão por cena.  
 **Observação:** os links de referência visual são ilustrativos e não representam assets finais nem cenas já gravadas no servidor.
+
+
+## UPDATE — 2026-12-27 — EtherStudio e revisão de direção
+
+### Produção
+- EtherPark: estúdio permanente em cópia isolada de Armênia, sem alterar parque original. Duas instâncias Java: ator e câmera; OBS captura câmera. F3+P aprovado para evitar pausa ao perder foco.
+- Preservar casa com lareira, raposa dormindo e chuva na janela. Na manhã seguinte a pescadora vai pescar; vê navio ao longe; câmera gira gradualmente para água, atravessa oceano e revela Zio NPC no convés. Transição aos portões feita na edição. Fala sugerida pelo diretor: “Então... uma nova oportunidade te espera!”; “Venha comigo!” é complemento sugerido, não aprovação final. Duração final alvo 30s; redistribuição ainda pendente.
+- Voz Zio — EtherCraft no ElevenLabs; narração separada, trilha instrumental e efeitos ambientais. Teaser de bastidores: fala inicial interrompida por alçapão, corte do diretor e resmungo da Zio.
+
+### EtherStudio — documentação operacional
+Ferramenta genérica, sem personagens ou coordenadas fixos, inicialmente restrita ao EtherPark. Paper 26.3, Skript, skript-reflect, WorldEdit, NpcPlugin-Paper 3.6.4. 
+- v0.1.x: chuva artificial e gotas lentas em vidro, eixo X/Z, velocidade padrão 0.3 bloco/s, regiões por seleção WorldEdit. Chuva aprovada; validação completa das gotas não documentada.
+- v0.2.0: raposa NPC dormindo, resultado visual aprovado. UUID de teste 62f06199-ae84-485f-9620-73ce57ccfe6f. UUID NPC não é reconhecido pelo comando vanilla data get entity. Persistência e Bedrock pendentes. Assinaturas da API NPC relatadas anteriormente, não revalidadas neste registro.
+- v0.3.0: trajetórias Catmull-Rom, yaw/pitch, triggers, delay, debug.
+- v0.3.1: editor de rotas numeradas, item_display com cabeça personalizada de câmera, text_display e faixa vermelha. Movimento espacial suave e aparência aprovados pelo usuário. Limite informado de 64 pontos.
+- v0.3.2: interação por entidade interaction, menu de comandos no chat (observado em captura), edição criativo, filmagem espectador, preview com retorno ao editor, atribuição ator/cameraman, modos smooth/early/late/lock, ajuste individual de posição e ângulo. Nem todos os recursos foram homologados.
+- v0.3.3-anglefix: arquivo entregue; captura e aplicação de localização/rotação via Bukkit direto, diagnóstico yaw/pitch. Ainda NÃO homologado. Não alterar interpolação espacial aprovada. Problema observado: ângulo reproduzido diverge do registrado mesmo após edição; não presumir que mais pontos resolvam. Testar goto isoladamente antes de preview.
+
+### Comandos de referência
+```text
+/sk reload EtherStudio
+/studio create rotaCam chegada
+/studio camera point 1
+/studio camera point 2
+/studio camera edit chegada
+/studio camera goto 2
+/studio camera position 2
+/studio camera angle 2
+/studio camera rotation 2 late
+/studio camera holdpoint 2 3
+/studio camera duration chegada 10
+/studio camera preview
+/studio camera finish
+/studio trigger create porto
+/studio trigger actor porto NICK_ATOR
+/studio trigger camera porto NICK_CAMERA
+/studio trigger path porto chegada
+/studio trigger delay porto 3
+/studio trigger arm porto
+/studio trigger reset porto
+```
+porto e chegada são nomes arbitrários. Selecionar região do trigger via WorldEdit. Pontos salvos ao registrar; finish encerra edição e oculta marcadores. Ator livre para sentar e lançar vara; cameraman aguarda no espectador. F1 manual. Preview e filmagem definitiva têm comportamentos distintos; marcadores não devem reaparecer ao final da filmagem.
+
+### Próximos passos
+1. Homologar anglefix: edit chegada, goto 2, olhar água, angle 2, olhar céu, goto 2; comparar ângulo visual e yaw/pitch. Depois preview.
+2. Se divergência persistir, investigar captura, aplicação e sincronização cliente, sem mudar Catmull-Rom.
+3. Smart Chat Editor: suggest_command com tooltip e preenchimento contextual; tab completion Vanilla para rotas, pontos, triggers, jogadores e modos. Ainda pendente.
+4. GUI de inventário, duplicação/reordenação/exclusão individual, destaque dourado, foco dinâmico NPC, pausa/loop/timeline avançada: pendentes.
+5. Validar trigger e temporizador, limpeza de displays, persistência e filmagem real.
+6. Gravar sequência pescadora/navio/Zio e montar transição para portões.
+
+<END UPDATE>
