@@ -1,5 +1,17 @@
 # EtherCraft — site publicado em https://ethercraftmc.web.app/
 
+UPDATE > 30/12/26 - K-20261230-redes-sociais
+
+DESENVOLVIMENTO — Sergio solicitou gestão de @ethercraft.oficial pelo login individual EtherCraft. [Branch isolada e relatório](https://github.com/mrserluiz/EtherCraft/tree/dev/redes-sociais-20261230/lab/social), revisão adc11d5. Aba pages/admin.html#redes, prévia JPEG, legenda, rascunho, aprovação, publicação simulada e histórico volátil. Worker separado com entrada inativa 503. Node 24 passou em oito operações fictícias, incluindo negativa ao jogador, revogação, uma reserva entre duas concorrentes e oito registros. DOM simulado passou em edição, revogação e clique repetido. Chromium local indisponível, sem validação visual.
+
+DECISÕES — Firebase atual e Workers Free, KV apenas em avaliação para JPEG temporário. Consultar cargo e concessões separadas por UID e operação no servidor sem cache, pois perfil permite edição de outros campos. Reserva transacional e auditoria no backend. Segredos exclusivamente no backend. Sem cookies compartilhados.
+
+HOMOLOGAÇÃO — Pendente conta profissional e app Meta com Instagram Login, callback e Worker seguro, validação visual, Firebase real, leitura, revogação e concorrência distribuída. Solicitar autorização específica antes de uma publicação real. Sem solicitar credenciais no chat.
+
+PRODUÇÃO — Nenhum deploy, merge, cobrança ou alteração das regras. Expansão só após homologação e aprovação de Sergio.
+
+<END UPDATE>
+
 UPDATE > 22/12/26 - K-20261222-site-zio
 
 ## Divisão de responsabilidades aprovada por Sergio
