@@ -1,5 +1,17 @@
 # EtherCraft — site publicado em https://ethercraftmc.web.app/
 
+UPDATE > 30/12/26 - K-20261230-redes-sociais-v02
+
+DESENVOLVIMENTO — [V0.2 isolada](https://github.com/mrserluiz/EtherCraft/tree/dev/redes-sociais-20261230/lab/social). Aba pages/admin.html#redes com conexão opcional ao Worker api.mjs, desativada por padrão. Firestore REST com transação, conferência de sessão, cargo e concessões por UID, revisão pelo hash da foto e legenda, reserva e auditoria. Foto permanece local. Consulta opcional da identidade na Meta exige nome e ID corretos. Sem endpoint de publicação.
+
+TESTES LOCAIS — Node 24 api-test.mjs e ui-test.mjs passaram com DOM e respostas externas simulados. Incluídos perfil comum, sessão revogada, alteração da legenda, tentativa concorrente, conflito durante revogação, recuperação da revisão e ID Instagram divergente. Seis arquivos conferidos no GitHub.
+
+HOMOLOGAÇÃO — Pendentes configuração segura e avaliação IAM da identidade dedicada, emulador de regras, CPU e cotas Free, validação visual, autorização do titular no aplicativo Meta, OAuth, leitura e testes reais. Não pedir segredos pelo chat. Publicação de teste depende de autorização para conteúdo específico.
+
+PRODUÇÃO — Sem merge, deploy, cobranças ou mudanças no Firebase. Não expandir antes da validação e da aprovação de Sergio.
+
+<END UPDATE>
+
 UPDATE > 30/12/26 - K-20261230-redes-sociais
 
 DESENVOLVIMENTO — Sergio solicitou gestão de @ethercraft.oficial pelo login individual EtherCraft. [Branch isolada e relatório](https://github.com/mrserluiz/EtherCraft/tree/dev/redes-sociais-20261230/lab/social), revisão adc11d5. Aba pages/admin.html#redes, prévia JPEG, legenda, rascunho, aprovação, publicação simulada e histórico volátil. Worker separado com entrada inativa 503. Node 24 passou em oito operações fictícias, incluindo negativa ao jogador, revogação, uma reserva entre duas concorrentes e oito registros. DOM simulado passou em edição, revogação e clique repetido. Chromium local indisponível, sem validação visual.
