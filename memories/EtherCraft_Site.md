@@ -1,5 +1,11 @@
 # EtherCraft — site publicado em https://ethercraftmc.web.app/
 
+UPDATE > 31/12/26 - K-social-portfolio
+
+HOMOLOGAÇÃO — Titular autorizou criar portfólio EtherCraft. Meta confirmou a criação e liberou a configuração unificada do EtherCraft Social. Verificação empresarial adiada. Modelo sugerido inclui anúncios e token sem expiração, não ativado. Convite de Testador do Instagram enviado exclusivamente a @ethercraft.oficial, status Pendente. Titular deve aceitar em https://www.instagram.com/accounts/manage_access/ e depois conferir leitura mínima. Nenhum token gerado e nenhum post. Produção inalterada.
+
+<END UPDATE>
+
 UPDATE > 31/12/26 - K-20261231-social-meta
 
 HOMOLOGAÇÃO — Confirmado no Opera o app EtherCraft Social 4615552765357417, não publicado, com caso de uso Instagram. Adicionada somente instagram_business_basic, status Pronto para teste. A tela de login unificado exige portfólio empresarial. Diálogo Meta Business Suite ofereceu somente Criar nova conta. Aguardar decisão do titular sobre criação ou uso de portfólio existente. Não confundir com Página do Facebook. Sem autorização da conta Instagram, token ou teste de leitura real. Produção inalterada.
