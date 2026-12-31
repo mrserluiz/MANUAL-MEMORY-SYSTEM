@@ -1,5 +1,11 @@
 # EtherCraft — site publicado em https://ethercraftmc.web.app/
 
+UPDATE > 31/12/26 - K-20261231-social-meta
+
+HOMOLOGAÇÃO — Confirmado no Opera o app EtherCraft Social 4615552765357417, não publicado, com caso de uso Instagram. Adicionada somente instagram_business_basic, status Pronto para teste. A tela de login unificado exige portfólio empresarial. Diálogo Meta Business Suite ofereceu somente Criar nova conta. Aguardar decisão do titular sobre criação ou uso de portfólio existente. Não confundir com Página do Facebook. Sem autorização da conta Instagram, token ou teste de leitura real. Produção inalterada.
+
+<END UPDATE>
+
 UPDATE > 31/12/26 - K-20261231-social-lab
 
 HOMOLOGAÇÃO — Cloudflare Workers, serviço isolado ethercraft-social-lab.mrserluiz.workers.dev. Implantado lab/social/api.mjs de dev/redes-sociais-20261230, código conferido antes do deploy, versão observada 6ac508fa antes das configurações. Logs do Worker desativados e MODE=lab verificado. Sem SITE_ORIGIN, credenciais ou ligação ao painel. Sem teste real de leitura. Meta for Developers com cadastro disponível, criação de EtherCraft Social iniciada com o caso Gerenciar mensagens e conteúdo no Instagram, sem portfólio. Meta solicitou reconfirmação de senha pelo titular. Verificar se o app foi criado antes de repetir. Não solicitar senhas nem tokens no chat.
