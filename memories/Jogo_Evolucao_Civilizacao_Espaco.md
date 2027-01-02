@@ -6,6 +6,25 @@ Projeto independente de EtherCraft e dos plugins Minecraft.
 UPDATES
 ================================
 
+UPDATE > 01/01/27 - horário não aferido - M001B
+
+[FLUXO DE DESENVOLVIMENTO — GITHUB + CODEX LOCAL + UNITY/BLENDER]
+
+SESSÃO: K-20270101-fluxo-hibrido-github-codex
+AUTORIA E ORIGEM: preferência explicitamente definida por Sérgio nesta conversa.
+DECISÕES E MOTIVOS: adotar trabalho híbrido via GitHub, inclusive para tarefas fáceis. K prepara código, scripts e instruções no repositório correto; o Codex local busca as mudanças e concentra o trabalho em importar/integrar na Unity, executar criação por scripts no Blender e realizar validação local. Evitar que o agente local reprojete ou reescreva o que já foi preparado. Distribuir frentes independentes por arquivos/tarefas delimitados, com responsáveis e dependências claros; não editar os mesmos arquivos simultaneamente.
+ECONOMIA DE USO: preferir entregas pequenas e completas, comandos reproduzíveis, critérios de conclusão e retorno curto com commit, arquivos alterados, resultado e erros relevantes. Evitar ciclos longos sem resultado, buscas repetidas e testes redundantes. Fazer validação proporcional e necessária. A economia é objetivo operacional, sem garantia de redução de cota ou de limites independentes entre superfícies.
+LIMITES: GitHub transporta e versiona código, tarefas e resultados; não controla sozinho o PC. Execução local deve ser acionada pelo usuário até existir automação específica configurada e autorizada. Nenhum acesso remoto, MCP ou executor automático foi configurado por este registro.
+VALIDADO: divisão de trabalho aprovada pelo usuário; integração prática entre os ambientes ainda não testada.
+BASE: memória inicial M001A e conversa posterior sobre beta e acesso aos aplicativos.
+AMBIENTE RELATADO: usuário informou ter Blender, Unity, VS Code e Codex instalados no PC. Captura mostra atalho Blender 5.2 e Unity Hub; versão do Unity Editor, caminhos, licenciamento, funcionamento e permissões do Codex ainda não foram diagnosticados.
+APLICAÇÃO AO JOGO: manter escopo e memória aqui; código e tarefas em repositório próprio do jogo, ainda não identificado/criado. K prepara C#, scripts de editor Unity e Python para Blender conforme tarefas aprovadas; Codex local sincroniza, executa, integra e relata resultados. O fluxo também se aplica a tarefas fáceis. Registrar commit de entrada e saída para evitar versões divergentes; preservar mudanças locais e interromper em conflitos em vez de sobrescrevê-las.
+PENDENTE: diagnóstico local, repositório do jogo, versão da engine, primeira tarefa aprovada e teste completo da ponte.
+PRÓXIMO PASSO: confirmar ambiente local e repositório, então preparar uma primeira tarefa pequena com entrada, saída e critério de conclusão. Esta gravação não inicia uma build.
+VÍNCULOS: M001A; [preferência geral](CHAT_PERFIL.md).
+
+<END UPDATE>
+
 UPDATE > 01/01/27 - horário não aferido - M001A
 SESSÃO: K-20270101-jogo-evolucao-escopo-inicial
 PROJETO E OBJETIVO: preservar o conceito de um sucessor espiritual de Spore, com identidade própria, evolução aquática completa, civilizações de várias espécies e engenharia espacial.
