@@ -5,6 +5,21 @@ UPDATES
 ================================ 
 >> Adicinar novos updates apartir daqui:
 
+UPDATE > 01/01/27 - horário não aferido - M001T
+
+[PREFERÊNCIA GERAL — TRABALHO HÍBRIDO E ECONOMIA DO PLANO]
+
+SESSÃO: K-20270101-fluxo-hibrido-github-codex
+AUTORIA E ORIGEM: preferência explicitamente definida por Sérgio nesta conversa.
+DECISÕES E MOTIVOS: adotar trabalho híbrido via GitHub, inclusive para tarefas fáceis. K prepara código, scripts e instruções no repositório correto; o Codex local busca as mudanças e concentra o trabalho em importar/integrar na Unity, executar criação por scripts no Blender e realizar validação local. Evitar que o agente local reprojete ou reescreva o que já foi preparado. Distribuir frentes independentes por arquivos/tarefas delimitados, com responsáveis e dependências claros; não editar os mesmos arquivos simultaneamente.
+ECONOMIA DE USO: preferir entregas pequenas e completas, comandos reproduzíveis, critérios de conclusão e retorno curto com commit, arquivos alterados, resultado e erros relevantes. Evitar ciclos longos sem resultado, buscas repetidas e testes redundantes. Fazer validação proporcional e necessária. A economia é objetivo operacional, sem garantia de redução de cota ou de limites independentes entre superfícies.
+LIMITES: GitHub transporta e versiona código, tarefas e resultados; não controla sozinho o PC. Execução local deve ser acionada pelo usuário até existir automação específica configurada e autorizada. Nenhum acesso remoto, MCP ou executor automático foi configurado por este registro.
+VALIDADO: divisão de trabalho aprovada pelo usuário; integração prática entre os ambientes ainda não testada.
+APLICAÇÃO: usar este padrão em projetos compatíveis e tarefas simples quando houver acesso e autorização ao repositório. Registrar estados técnicos na memória própria de cada projeto. A preferência não autoriza por si só modificações futuras de código ou publicação.
+PRÓXIMO PASSO: ao iniciar uma tarefa autorizada, preparar uma entrega concreta no GitHub e instrução curta para execução local.
+
+<END UPDATE>
+
 UPDATE > 17/12/26 - horário não aferido - M001S
 
 SESSÃO: K-20261217-retomada-ethercraft
