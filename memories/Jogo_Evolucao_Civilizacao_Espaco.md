@@ -1,0 +1,170 @@
+# Jogo de evolução, civilização e exploração espacial
+Memória canônica de planejamento. Nome definitivo ainda não escolhido.
+Projeto independente de EtherCraft e dos plugins Minecraft.
+
+================================
+UPDATES
+================================
+
+UPDATE > 01/01/27 - horário não aferido - M001A
+SESSÃO: K-20270101-jogo-evolucao-escopo-inicial
+PROJETO E OBJETIVO: preservar o conceito de um sucessor espiritual de Spore, com identidade própria, evolução aquática completa, civilizações de várias espécies e engenharia espacial.
+BASE: histórico visível desta conversa; busca por Spore no repositório sem resultados e ausência de entrada correspondente no índice consultado. Não foi identificado repositório de código canônico do jogo.
+AUTORIA E ORIGEM: Sérgio propôs o jogo, prioridade de acessibilidade de hardware, ramificação aquática, civilização inspirada em Civilization, espaço inspirado em Kerbal Space Program e coexistência de espécies inteligentes. Kaelon propôs a organização em sete estágios e alternativas de arquitetura, ecossistema e otimização; essas propostas não equivalem a decisões técnicas aprovadas.
+DECISÕES E MOTIVOS: discutir escopo, recursos e engine antes de iniciar uma build; buscar amplo alcance em computadores; preservar continuidade entre corpo, habitat, cultura e exploração espacial. Unity/URP é recomendação inicial, ainda sem seleção definitiva ou versão fixada.
+VALIDADO: somente a existência das ideias e preferências no histórico. Não há teste de desempenho, editor 3D, geração de anatomia ou simulação validado para o jogo.
+PENDENTE: nome, engine, máquina mínima, mecânicas de evolução, controle temporal, realismo espacial e primeiro escopo jogável.
+PRÓXIMO PASSO: detalhar o editor e a evolução corporal, separando liberdade de montagem, restrições de anatomia e orçamento de desempenho; então definir um teste técnico pequeno, antes de autorizar produção.
+<END UPDATE>
+
+## 1. Visão e limites de autoria
+Criar um sucessor espiritual do nicho de Spore (Maxis), ampliando a profundidade e a ligação entre fases. Spore, Civilization e Kerbal Space Program são referências de experiência; nomes, personagens, assets e identidade do novo jogo serão próprios.
+
+O nome ORIGEM foi sugerido pelo assistente em um protótipo prematuro e NÃO foi aprovado como nome oficial.
+
+## 2. Requisitos e intenções expressos por Sérgio
+- Jornada evolutiva com melhorias em relação à referência.
+- Rodar em amplo conjunto de computadores, priorizando acessibilidade de hardware.
+- Estágio de criatura com ramificação aquática que possa seguir aos estágios sociais, civilização e espaço em ecossistema subaquático.
+- Civilização extensa com profundidade estratégica inspirada em Civilization.
+- Era espacial com construção/engenharia e exploração inspiradas em Kerbal Space Program.
+- Diferentes espécies no mesmo planeta durante a civilização.
+- Editor que permita muitas peças sem tornar o mundo pesado ao carregar criaturas.
+- Planejamento de recursos e engine antes de build. A criação desta memória autoriza documentação; não autoriza retomar implementação do jogo.
+
+## 3. Estrutura de estágios proposta por Kaelon
+A divisão abaixo organiza a visão, mas ainda precisa de revisão e aprovação detalhada.
+
+| Estágio | Núcleo | Ideias propostas |
+| --- | --- | --- |
+| 1. Vida microscópica | Sobrevivência e adaptação celular | Luz, temperatura, correntes, fontes de energia, predação, filtragem, fotossíntese e simbiose |
+| 2. Organismo multicelular | Formação de corpo funcional | Especialização de funções, digestão, percepção, defesa e locomoção; águas rasas como possibilidade de transição |
+| 3. Criatura e ecossistema | Exploração, reprodução e nichos | Caminhos aquático, terrestre e anfíbio; ninhos, migração, ciclos de vida e cadeias alimentares |
+| 4. Cultura e comunidade | Aprendizado coletivo | Ferramentas, costumes e conhecimento entre gerações influenciados pela anatomia e habitat |
+| 5. Civilizações | Estratégia e sociedades | Cidades, economia, pesquisa, diplomacia, territórios, conflitos e povos multiespécies |
+| 6. Era planetária e sistema natal | Preparação e programa espacial | Indústria, infraestrutura, montagem de veículos, órbita, sondas, estações e bases |
+| 7. Expansão interestelar | Exploração e contato | Colonização, pesquisa, diplomacia, biosferas e civilizações com trajetórias próprias |
+
+Princípios propostos:
+- Transições graduais; sistemas anteriores continuam relevantes.
+- Evolução não precisa ser uma escada obrigatória rumo à inteligência.
+- Anatomia influencia ferramentas, arquitetura, transporte e suporte de vida.
+- Escolhas com vantagens e custos: massa, energia, proteção e mobilidade.
+- Erros podem abrir alternativas de recuperação, migração e adaptação.
+- Escala de controle pode crescer do organismo ao grupo, sociedade e presença espacial.
+
+## 4. Caminho aquático
+Pedido central: permanecer na água deve permitir uma jornada completa, não apenas uma fase curta antes da terra.
+
+Ideias de Kaelon para avaliar:
+- Habitats costeiros, recifes, cavernas, oceano aberto e profundezas.
+- Passagem entre água e terra condicionada a respiração, sustentação, locomoção e reprodução.
+- Ramificações da mesma linhagem podem originar povos diferentes.
+- Construção com organismos cultivados, estruturas minerais e materiais biológicos.
+- Energia de correntes, diferenças térmicas e regiões hidrotermais.
+- Comunicação por som, luz, sinais químicos ou contato.
+- Agricultura de algas, filtradores e outras espécies.
+- Indústria com processos químicos/biológicos e instalações secas ou pressurizadas posteriores.
+- Plataformas de superfície e instalações costeiras para acesso ao espaço.
+- Espécies aquáticas no espaço exigem habitats e controle da água; massa e suporte de vida afetam engenharia.
+
+Questão de design aberta: como desenvolver indústria subaquática sem uma progressão inicial dependente do fogo. As alternativas acima são hipóteses de jogo, não soluções científicas demonstradas.
+
+## 5. Espécies e civilizações
+Pedido de Sérgio: diversas espécies inteligentes no mesmo planeta.
+
+Propostas de Kaelon:
+- Espécie não equivale a país: uma espécie pode ter várias civilizações, e uma civilização pode reunir várias espécies.
+- Habitat e anatomia não determinam moralidade ou personalidade.
+- Cidades multiespécies precisam de infraestrutura para diferentes necessidades.
+- Territórios sobrepostos: superfície/ilha e fundo do mar com interesses sobre pesca, mineração e poluição.
+- Comércio e tecnologias complementares, migração, cidadania, alianças, federações e programas espaciais conjuntos.
+- Espécies podem atingir estágios sociais em épocas diferentes.
+- Origem por história evolutiva do planeta ou configuração ao iniciar diretamente na civilização.
+- Controle centrado em uma civilização que pode se tornar multiespécie: sugestão, ainda não definida.
+
+## 6. Civilização e espaço
+Civilização — propostas:
+- Exploração territorial, recursos, cidades especializadas, rotas e infraestrutura.
+- Pesquisa com caminhos alternativos conforme habitat e anatomia.
+- Política, comércio, diplomacia, guerras, independências e impacto ambiental.
+- Superfície e regiões submarinas conectadas.
+- Tempo contínuo com pausa/velocidades foi sugerido; turnos continuam alternativa em aberto.
+
+Espaço — propostas:
+- Veículos modulares com motores, tanques, estágios, carga e habitats.
+- Testes, lançamentos, satélites, manobras, pousos, encontros orbitais e retorno.
+- Estações, bases e abastecimento.
+- Pilotagem direta e/ou automação de missões já demonstradas: decisão aberta.
+- Nível de realismo e assistência configurável: sugestão em aberto.
+- Física detalhada do veículo ativo e modelos simplificados para veículos distantes.
+- Aceleração temporal e transição da exploração local para a interestelar ainda precisam de design.
+
+## 7. Engine, hardware e arquitetura
+Unity com URP foi recomendada por Kaelon como base inicial. Engine própria foi desaconselhada nesta fase pelo custo de construir ferramentas e infraestrutura. Nada disso foi homologado; Unreal e outras alternativas não foram descartadas por teste.
+
+Metas propostas, não requisitos mínimos comprovados:
+- PC Windows como plataforma inicial.
+- Incluir computadores com vídeo integrado nos testes.
+- Buscar 30 FPS estáveis em máquina mínima a definir e 60 FPS em máquinas mais capazes.
+- Visual 3D estilizado, formas expressivas, texturas leves e configurações escaláveis.
+- Carregar mundo por regiões.
+- Separar lógica de simulação da apresentação.
+- Avaliar Jobs/Burst e ECS somente onde medições justificarem.
+- Definir CPU, GPU, RAM, resolução e cenário de referência antes de prometer alcance de hardware.
+
+Riscos identificados: não apenas renderização; IA, caminhos, física, animação de anatomias variadas, geração/carregamento de recursos e memória também podem causar engasgos.
+
+Simulação proposta:
+- Perto: indivíduos completos.
+- Distância intermediária: comportamento/animação menos frequentes.
+- Fora da região ativa: populações e recursos em dados agregados.
+- Preservar coerência da jogabilidade entre configurações gráficas; validar aproximações e transições.
+
+## 8. Editor de criaturas e otimização
+Pergunta mais recente de Sérgio: como muitas peças não pesariam ao carregar no mundo.
+
+Proposta arquitetural de Kaelon, ainda sem implementação:
+1. Editor mantém peças editáveis; representação em jogo é preparada e otimizada.
+2. Salvar receita corporal: peças, posições, escalas, cores, hierarquia e articulações.
+3. Preparar malha/esqueleto/locomoção após edição e guardar em cache.
+4. Compartilhar geometria, materiais e recursos compatíveis entre indivíduos da mesma espécie, preservando dados individuais.
+5. Combinar geometria decorativa compatível; não prometer que uma única malha resolve tudo.
+6. Pintura e detalhes pequenos por texturas/material quando adequado; reduzir materiais.
+7. Ossos apenas para articulações necessárias; evitar física ou script individual por peça.
+8. Colisores simples para volumes principais.
+9. Orçamento de complexidade por triângulos, materiais, ossos e partes móveis, não somente número de peças.
+10. LODs de geometria e animação, preservando silhueta e características essenciais.
+11. Preparação antecipada e trabalho distribuído, sem regenerar corpo a cada nascimento.
+12. Testar separadamente muitos indivíduos iguais e muitas espécies diferentes.
+
+Direção sugerida: corpo contínuo deformável, membros articulados e peças de acabamento.
+Não estão definidos: algoritmo de malha, rig procedural, limites, materiais, persistência, invalidação do cache, compatibilidade entre versões e representação de danos.
+
+## 9. Estado real de implementação e aprendizado de colaboração
+O assistente iniciou antes da hora um protótipo web de célula, com título ORIGEM, por Sites. Houve criação de registro de Site e escrita de HTML/JS de demonstração na sessão antiga. A tentativa de checagem sintática falhou por uso de stdin; um serviço de preview informou início. Não houve validação funcional por navegador nem evidência de publicação concluída.
+
+Sérgio interrompeu essa direção e esclareceu que queria discutir recursos e engine antes de build. O assistente aceitou parar. Esse experimento:
+- não é a implementação 3D planejada;
+- não valida Unity, desempenho, editor corporal ou escopo;
+- não estabelece nome oficial;
+- não deve ser retomado como base sem novo alinhamento.
+Disponibilidade atual de arquivos locais ou preview antigo não foi verificada nesta gravação. Não foi identificado repositório canônico do código do jogo.
+
+## 10. Pendências para próxima sessão
+- Escolher nome provisório com aprovação do usuário.
+- Definir máquina mínima e orçamento de desempenho.
+- Escolher engine e versão após comparação/teste direcionado.
+- Decidir evolução por edição livre, gerações ou sistema híbrido.
+- Detalhar editor, anatomia, locomoção e limites de complexidade.
+- Validar profundidade e transições dos sete estágios.
+- Decidir turnos versus tempo contínuo na civilização.
+- Definir pilotagem, automação e realismo espacial.
+- Estabelecer primeiro recorte jogável e critérios de sucesso antes de implementação.
+- Não assumir multiplayer, cronograma, equipe, orçamento ou recursos já implementados: não foram definidos.
+
+## 11. Protocolo de continuidade
+Fonte deste primeiro registro: conversa visível; não constitui transcrição completa.
+Manter futuros UPDATEs incrementais e separar intenção do usuário, sugestão do assistente, decisão, implementação e teste.
+Reabrir esta memória antes de retomar o projeto e conferir novos registros.
+Autorização desta tarefa: criar a memória do jogo no MANUAL-MEMORY-SYSTEM e vinculá-la ao índice.
