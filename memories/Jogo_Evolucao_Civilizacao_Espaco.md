@@ -1,10 +1,67 @@
-# Jogo de evolução, civilização e exploração espacial
-Memória canônica de planejamento. Nome definitivo ainda não escolhido.
+# EVORA — Jogo de evolução, civilização e exploração espacial
+Memória canônica de planejamento. Nome em uso: EVORA; disponibilidade comercial ainda não verificada.
 Projeto independente de EtherCraft e dos plugins Minecraft.
 
 ================================
 UPDATES
 ================================
+
+UPDATE > 02/01/27 - horário não aferido - M001C
+
+SESSÃO: K-20270102-evora-vida-primordial-percepcao
+PROJETO E OBJETIVO: EVORA; consolidar identidade visual, editor celular, árvore de evolução sensorial e tutorial do berçário.
+BASE: M001B; conversa visível posterior, incluindo relatos de diagnóstico do Codex local e artes conceituais.
+AUTORIA E ORIGEM: Sérgio definiu aparência editável, progressão por descobertas, toque inicial, percepção química e berçário. Kaelon criou as artes e propôs detalhes complementares explicitamente separados abaixo.
+
+DEFINIÇÕES DO USUÁRIO:
+- EVORA é o nome em uso escolhido para a capa e para a pasta local. Disponibilidade comercial/marca não foi pesquisada; não declarar exclusividade.
+- Aparência celular: corpos gelatinosos deformáveis; possibilidade de um ou vários flagelos, tentáculos, espinhos, jatos, coroas, pseudonadadeiras e estruturas relacionadas a esporos. Usuário quer liberdade de forma e montagem.
+- Referências de Spore ilustram liberdade de edição. Os olhos grandes pertencem à referência; usuário prefere descobrir/aprimorar funções em uma árvore de evolução, em vez de iniciar com esses olhos.
+- Sentidos abrem novas informações: contato/vibração, possíveis especializações posteriores em audição/ecolocalização; estímulos luminosos e ramificações de visão, incluindo cores e olhos compostos. Isto é direção de game design, não uma sequência biológica universal.
+- Início: jogador é um pequeno cilindro, visível em um mar preto. Único sentido inicial: toque.
+- Ao colidir, aparece apenas um pequeno trecho branco no local de contato, irregular/deformado e incompleto. Nunca revelar automaticamente o contorno inteiro nem a identidade do objeto.
+- Antes da percepção química, jogador não sabe se o contato é alimento, outro organismo ou obstáculo; aprende tentando consumir e observando consequências.
+- Primeira evolução prevista: percepção química após a experiência inicial de consumo. O mundo permanece escuro; aproximar-se passa a revelar fragmentos/manchas coloridas, ainda deformados e parciais, sem exigir colisão.
+- As cores da percepção química são uma tradução visual de sinais químicos para o jogador; não significam que a criatura ganhou visão.
+- Tutorial: nascer em um berçário temporário, com alimento próximo, permanecendo nessa introdução até adquirir percepção química para explorar.
+- Haverá outro organismo próximo que foge se o jogador o morder.
+- Pedra/superfície inerte e áreas de contato no ambiente foram cogitadas pelo usuário, mas continuam ideias a desenvolver; não tratá-las como aprovadas.
+
+PROPOSTAS DE KAELON AINDA EM AVALIAÇÃO:
+- Sinais táteis desaparecem gradualmente; deslocar-se sobre uma superfície revela trechos sucessivos, sem completar automaticamente o objeto. Marcas não rastreiam um animal que se afastou.
+- Cores representam pistas químicas aprendidas, não rótulos garantidos de comida/amigo/inimigo.
+- Alimento, organismo reativo e grão mineral como três encontros introdutórios. Grão mineral foi sugerido para adequar a escala.
+- Condicionar saída do berçário a aprendizado, com tempo mínimo, em vez de somente cronômetro; critérios e duração não definidos.
+- Limites suaves por correntes, preservação de alimento após evolução para comparar percepções, ausência de morte punitiva no tutorial.
+- Divisão/reprodução como momento de incorporar adaptação; seleção de variações hereditárias, custos de energia/espaço e desbloqueio gradual. Não foi escolhido formalmente entre gerações, edição livre e sistema híbrido.
+- Estratégias inspiradas em absorção, fotossíntese, decomposição, quimiossíntese, predação e simbiose; grupos de organismos não são classes evolutivas intercambiáveis nem uma escada obrigatória.
+- Editor: pontos de controle no corpo; partes fixadas à superfície deformável; ajustar tamanho, espessura, orientação, quantidade; simetria bilateral/radial ou assimetria; pigmentos, transparência e interior.
+- Apresentação de jogo vista de cima com modelos 3D e rotação no editor; câmera ainda não aprovada.
+- Funções e posicionamento podem influenciar movimento, alimentação e defesa, com aproximações e balanceamento.
+- Materiais gelatinosos com simulação visual de espessura, LODs, animação procedural agrupada e orçamento de complexidade. Qualidade das artes é referência aspiracional, não desempenho comprovado.
+- Teste técnico sugerido: uma célula deformável, interior visível, três flagelos e membrana lateral, antes de testar populações maiores. Não iniciado.
+
+IDENTIDADE VISUAL E ARTEFATOS:
+- Capa original EVORA gerada por Kaelon a pedido do usuário, recebida com aprovação estética entusiasmada. Paleta turquesa/índigo/âmbar, letra O com motivo orbital, jornada microscópica, criatura costeira, civilização subaquática e espaço.
+- Conceito EVORA — Vida Primordial gerado por Kaelon: oito organismos fictícios com corpos translúcidos, vesículas internas, cílios, flagelos, pseudópodes, jatos, espinhos, brotamento/dispersão e colônia.
+- Artes são conceito ilustrativo, não capturas de gameplay nem modelos 3D. Assets de Spore e diagramas enviados são referências, não assets de produção.
+- Capa disponível no histórico como “EVORA: Da vida às estrelas.png”; conceito como “EVORA: Vida Primordial em Evolução.png”. Não houve inclusão dos binários no repositório do jogo; este registro documenta sua existência, sem presumir caminhos locais persistentes.
+- Frase “Da primeira vida às estrelas” foi proposta por Kaelon; não houve aprovação explícita como slogan oficial.
+
+AMBIENTE LOCAL — RELATO TRAZIDO PELO USUÁRIO:
+- Pasta D:\Evora; criação/exclusão de evora_access_test.tmp concluída; pasta sem projeto Unity.
+- Git 2.55.0.windows.4, executável C:\Program Files\Git\cmd\git.exe.
+- Diagnóstico posterior confirmou Blender 5.2.0 e Unity Hub 2.4.4; Unity Editor não localizado. Caminho do Blender não foi informado aqui.
+- Extensão oficial Codex instalada no VS Code; resposta de diagnóstico local apresentada pelo usuário valida operações relatadas, não controle desta conversa sobre o PC.
+- Tentativa de instalar Unity Hub 4.0.4 via MSIX falhou com 0x8007007E, falha ao carregar DLL de extensão/módulo não encontrado. DLL específica e causa não diagnosticadas.
+- Foi solicitado diagnóstico de Windows, logs AppXDeploymentServer e DesktopAppInstaller via Codex local; resultado ainda não recebido.
+- Unity 6.3 LTS/URP foi recomendação da sessão; nenhum Editor instalado ou versão fixada foi confirmado.
+
+VALIDADO: registro das definições e artes no histórico e relatos locais acima. Nenhum editor celular 3D, shader, gameplay sensorial, berçário ou benchmark implementado/testado.
+PENDENTE: recuperação da instalação Unity; repositório de código do EVORA; regras e duração do berçário; controles de toque/consumo; efeito de consumo inválido; linguagem de sinais e cores; critérios de desbloqueio; limites do editor e teste visual/performance.
+PRÓXIMO PASSO: detalhar o fluxo toque → consumo → primeira adaptação → percepção química no mesmo berçário, com critérios de conclusão; paralelamente retomar o diagnóstico de instalação quando o usuário trouxer resultado. Implementação somente dentro de tarefa aprovada.
+VÍNCULOS: M001A e M001B.
+<END UPDATE>
 
 UPDATE > 01/01/27 - horário não aferido - M001B
 
