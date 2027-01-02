@@ -6,6 +6,7 @@ Para registrar ou retomar uma conversa, use o [protocolo de sessões](../PROTOCO
 
 | Projeto | Memória | Referência |
 | --- | --- | --- |
+| Jogo de evolução, civilização e espaço (nome a definir) | [Memória do jogo](Jogo_Evolucao_Civilizacao_Espaco.md) | Planejamento; inspiração em Spore, Civilization e Kerbal Space Program; sem engine homologada |
 | O Rato Misterioso (TikTok / radionovelas investigativas) | [O_Rato_Misterioso](O_Rato_Misterioso.md) | Pauta, roteiro, narração, bordão, verificação e produção audiovisual |
 | EtherMagica (bosses e rituais) | [Memória EtherMagica](EtherMagica.md) | [Repositório de código privado](https://github.com/mrserluiz/EtherMagica) — requer acesso autorizado |
 | Diagnóstico Android / adware via ADB | [Android_Adware_ADB](Android_Adware_ADB.md) | Casos Xiaomi, evidências, comandos e pendências |
