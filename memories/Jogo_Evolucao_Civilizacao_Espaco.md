@@ -6,6 +6,28 @@ Projeto independente de EtherCraft e dos plugins Minecraft.
 UPDATES
 ================================
 
+UPDATE > 02/01/27 - horário não aferido - M001D
+
+SESSÃO: K-20270102-evora-hud-camera-25d
+PROJETO E OBJETIVO: fixar a direção visual aprovada para HUD e enquadramento do estágio celular com visão.
+AUTORIA E ORIGEM: Kaelon gerou os conceitos; Sérgio aprovou explicitamente a HUD do último conceito e definiu a combinação desejada de arte e arquitetura da cena.
+DECISÕES DO USUÁRIO:
+- HUD do conceito mais recente aprovada como referência visual: acabamento orgânico elegante em dourado/ivório sobre tons profundos de verde-petróleo; tipografia serifada; elementos discretos e integrados à cena.
+- Preservar barras orgânicas de integridade/energia no canto inferior esquerdo, medalhões orgânicos de habilidades na base, árvore/emblema “Adaptar” no inferior direito, objetivo discreto no alto esquerdo e informações sensoriais/geração no alto direito como referência de composição. A aprovação estética não fixa habilidades, teclas, números nem regras mostradas no mockup.
+- Mesclar a qualidade artística orgânica, translúcida e gelatinosa do último conceito com o enquadramento de gameplay do conceito simplificado anterior.
+- Câmera mais distante; criatura menor na tela; maior área de navegação e leitura de outros organismos.
+- Visão aproximadamente 2,5D, elevada e voltada para baixo. Fundo, sedimentos e minerais vistos por cima/com faces superiores visíveis; evitar enquadramento lateral cinematográfico.
+- Conservar detalhe e identidade dos materiais, sem regressar à aparência genérica e plana de jogo de navegador.
+REFERÊNCIAS NO HISTÓRICO:
+1. Conceito simplificado: câmera distante, espaço de navegação e distribuição legível; aparência artística rejeitada pelo usuário como simplista. Arquivo local da geração: generated_images/exec-2b2e2362-93e8-420e-bf43-bcdf65f3785c.png.
+2. Conceito orgânico mais recente: HUD aprovada e arte desejada; câmera precisa afastar e orientar mais para o topo. Arquivo local da geração: generated_images/exec-b13ad562-64b9-4754-9d3c-c3c640b54b17.png.
+Os caminhos são breadcrumbs de geração da sessão e podem ser transitórios. Imagens geradas foram exibidas na conversa; não foram incorporadas como binários ao GitHub nesta atualização. Preservar os originais disponíveis no histórico; não declarar que o asset gráfico foi enviado ao repositório.
+VALIDADO: aprovação estética explícita e requisitos de enquadramento; nenhum gameplay/renderizador funcional ou benchmark.
+PENDENTE: produzir um conceito que reúna ambas as referências; definir inclinação, projeção, zoom e tamanho em tela por testes. “2,5D” descreve aqui o resultado visual desejado, não uma implementação técnica já escolhida.
+PRÓXIMO PASSO: compor gameplay com câmera elevada mais distante e objetos orientados para leitura superior, mantendo a HUD aprovada e os materiais orgânicos.
+VÍNCULOS: M001C.
+<END UPDATE>
+
 UPDATE > 02/01/27 - horário não aferido - M001C
 
 SESSÃO: K-20270102-evora-vida-primordial-percepcao
